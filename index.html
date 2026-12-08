@@ -393,7 +393,7 @@
                         <p class="text-xs text-slate-500 font-medium">ข้อมูล BOT ทั้งหมด</p>
                         <p class="text-sm font-bold text-violet-700 font-heading flex items-center gap-1.5">
                             <span>BOT HUB</span>
-                            <span class="text-[10px] font-semibold bg-violet-100 text-violet-800 px-1.5 py-0.5 rounded-md">เปิดเมนู</span>
+                            <span class="text-[10px] font-semibold bg-violet-100 text-violet-800 px-1.5 py-0.5 rounded-md">17 บอท • เปิดเมนู</span>
                         </p>
                     </div>
                 </div>
@@ -569,133 +569,220 @@
 
     <!-- BOT Hub Modal -->
     <div id="bot-modal" onclick="handleBotModalBackdrop(event)"
-        class="fixed inset-0 bg-brand-950/50 backdrop-blur-sm z-50 flex items-center justify-center hidden p-4">
+        class="fixed inset-0 bg-brand-950/55 backdrop-blur-sm z-50 flex items-center justify-center hidden p-3 sm:p-5">
         <div id="bot-modal-card"
-            class="bg-white rounded-3xl max-w-xl w-full p-6 sm:p-7 shadow-2xl border border-emerald-100 relative max-h-[90vh] flex flex-col">
-            <button onclick="toggleBotModal()" class="absolute top-5 right-5 text-slate-400 hover:text-slate-600 p-1.5 rounded-xl hover:bg-slate-100 transition-all duration-200 hover:rotate-90 active:scale-95"
+            class="bg-white rounded-3xl max-w-5xl w-full p-5 sm:p-7 shadow-2xl border border-emerald-100 relative max-h-[92vh] flex flex-col">
+            <button onclick="toggleBotModal()" class="absolute top-4 right-4 sm:top-5 sm:right-5 text-slate-400 hover:text-slate-600 p-1.5 rounded-xl hover:bg-slate-100 transition-all duration-200 hover:rotate-90 active:scale-95"
                 title="ปิด">
                 <i data-lucide="x" class="w-5 h-5"></i>
             </button>
 
             <!-- Modal Header -->
-            <div class="flex items-center space-x-3.5 mb-5 shrink-0">
-                <div class="w-12 h-12 bg-gradient-to-br from-violet-600 to-indigo-700 text-white rounded-2xl flex items-center justify-center shadow-lg shadow-violet-500/25 shrink-0">
-                    <i data-lucide="bot" class="w-6 h-6"></i>
-                </div>
-                <div>
-                    <h3 class="font-bold text-lg text-slate-900 font-heading flex items-center gap-2">
-                        ข้อมูล BOT ทั้งหมด
-                        <span class="text-[11px] font-semibold bg-violet-100 text-violet-800 px-2.5 py-0.5 rounded-full">ME RICH BOT HUB</span>
-                    </h3>
-                    <p class="text-xs text-slate-500">รวมศูนย์ระบบบอทภายในองค์กร แบ่งตามประเภทการใช้งาน</p>
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-4 shrink-0 pr-8">
+                <div class="flex items-center space-x-3.5">
+                    <div class="w-12 h-12 bg-gradient-to-br from-violet-600 to-indigo-700 text-white rounded-2xl flex items-center justify-center shadow-lg shadow-violet-500/25 shrink-0">
+                        <i data-lucide="bot" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-base sm:text-lg text-slate-900 font-heading flex flex-wrap items-center gap-2">
+                            <span>ข้อมูล BOT ทั้งหมด</span>
+                            <span class="text-[11px] font-semibold bg-violet-100 text-violet-800 px-2.5 py-0.5 rounded-full">ME RICH BOT HUB</span>
+                            <span class="text-[11px] font-semibold bg-emerald-100 text-emerald-800 px-2.5 py-0.5 rounded-full">17 บอท & เซอร์วิส</span>
+                        </h3>
+                        <p class="text-xs text-slate-500">คู่มือไทม์ไลน์ 24 ชม. ขั้นตอนการทำงาน Source / Filter / Storage และช่องทางแจ้งซ่อมบอท</p>
+                    </div>
                 </div>
             </div>
 
             <!-- Segmented Control Tabs (BOT APP & BOT SUPPORT) -->
-            <div class="flex bg-slate-100/90 p-1 rounded-2xl border border-slate-200/80 mb-5 shrink-0">
+            <div class="flex bg-slate-100/90 p-1 rounded-2xl border border-slate-200/80 mb-4 shrink-0">
                 <button id="bot-tab-app-btn" onclick="switchBotTab('app')"
-                    class="flex-1 py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center space-x-2 bg-white text-violet-900 shadow-sm border border-slate-200/60">
-                    <i data-lucide="smartphone" class="w-4 h-4 text-violet-600"></i>
+                    class="flex-1 py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 flex items-center justify-center space-x-2 bg-white text-violet-900 shadow-sm border border-slate-200/60">
+                    <i data-lucide="cpu" class="w-4 h-4 text-violet-600"></i>
                     <span>BOT APP</span>
-                    <span class="text-[10px] bg-violet-100 text-violet-800 px-2 py-0.5 rounded-full font-bold">แอปพลิเคชัน</span>
+                    <span class="text-[10px] bg-violet-100 text-violet-800 px-2 py-0.5 rounded-full font-bold">ข้อมูลบอท & ตารางเวลา</span>
                 </button>
                 <button id="bot-tab-support-btn" onclick="switchBotTab('support')"
-                    class="flex-1 py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center space-x-2 text-slate-600 hover:text-slate-900">
+                    class="flex-1 py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 flex items-center justify-center space-x-2 text-slate-600 hover:text-slate-900">
                     <i data-lucide="headphones" class="w-4 h-4 text-emerald-600"></i>
                     <span>BOT SUPPORT</span>
-                    <span class="text-[10px] bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full font-bold">แจ้งซ่อม/บริการ</span>
+                    <span class="text-[10px] bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full font-bold">แจ้งซ่อม & คู่มือ SOP</span>
                 </button>
             </div>
 
             <!-- Scrollable Content Section -->
-            <div class="overflow-y-auto pr-1 space-y-3.5 flex-1 max-h-[60vh]">
+            <div class="overflow-y-auto pr-1 space-y-4 flex-1">
                 <!-- Tab Content: BOT APP -->
-                <div id="bot-tab-app" class="space-y-3">
-                    <div class="bg-violet-50/60 border border-violet-100 rounded-2xl p-4 flex items-start space-x-3.5 hover:border-violet-300 transition">
-                        <div class="w-10 h-10 rounded-xl bg-violet-600 text-white flex items-center justify-center shrink-0 shadow-sm">
-                            <i data-lucide="cpu" class="w-5 h-5"></i>
+                <div id="bot-tab-app" class="space-y-4">
+                    <!-- Controls Bar inside BOT APP -->
+                    <div class="bg-slate-50/90 border border-slate-200/80 rounded-2xl p-3 space-y-3">
+                        <div class="flex flex-col sm:flex-row gap-2.5 items-stretch sm:items-center justify-between">
+                            <!-- Search Bot Input -->
+                            <div class="relative flex-1">
+                                <i data-lucide="search" class="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-slate-400"></i>
+                                <input type="text" id="bot-search-input" oninput="handleBotSearch()"
+                                    placeholder="ค้นหาชื่อบอท, เวลาทำงาน, แผนก, Path (เช่น 22:00, JST, BC, OneCall)..."
+                                    class="w-full pl-9 pr-8 py-2 bg-white border border-slate-200 rounded-xl text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-violet-500/30 focus:border-violet-500 transition">
+                                <button id="clear-bot-search" onclick="clearBotSearch()"
+                                    class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600">
+                                    <i data-lucide="x" class="w-3.5 h-3.5"></i>
+                                </button>
+                            </div>
+
+                            <!-- Sub-View Switcher (Cards vs Timeline & Master Schedule) -->
+                            <div class="flex items-center gap-1.5 shrink-0">
+                                <div class="flex bg-slate-200/80 p-1 rounded-xl border border-slate-200">
+                                    <button id="bot-view-cards-btn" onclick="setBotViewMode('cards')"
+                                        class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-violet-900 shadow-sm transition flex items-center gap-1.5">
+                                        <i data-lucide="layout-grid" class="w-3.5 h-3.5"></i>
+                                        <span>รายละเอียดบอท</span>
+                                    </button>
+                                    <button id="bot-view-schedule-btn" onclick="setBotViewMode('schedule')"
+                                        class="px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition flex items-center gap-1.5">
+                                        <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                                        <span>ไทม์ไลน์ & ตารางเวลา</span>
+                                    </button>
+                                </div>
+                                <button id="toggle-all-bots-btn" onclick="toggleAllBotDetails()"
+                                    class="px-2.5 py-2 bg-white hover:bg-violet-50 text-violet-700 border border-violet-200 rounded-xl text-xs font-semibold transition flex items-center gap-1 shrink-0"
+                                    title="ขยายหรือย่อรายละเอียดบอททั้งหมด">
+                                    <i data-lucide="chevrons-down" class="w-3.5 h-3.5"></i>
+                                    <span class="hidden md:inline">ขยายทั้งหมด</span>
+                                </button>
+                            </div>
                         </div>
-                        <div class="flex-1 min-w-0">
-                            <div class="flex items-center justify-between gap-2 mb-1">
-                                <h4 class="font-bold text-slate-900 text-sm font-heading">MR24 Automation App Bot</h4>
-                                <span class="text-[10px] px-2 py-0.5 rounded-full bg-violet-100 text-violet-800 font-semibold border border-violet-200 shrink-0">BOT APP</span>
-                            </div>
-                            <p class="text-xs text-slate-600 leading-relaxed mb-3">ระบบบอทสั่งการและประมวลผลคำสั่งงานอัตโนมัติสำหรับแอปพลิเคชันภายในองค์กร</p>
-                            <div class="flex items-center space-x-2">
-                                <a href="https://booking.merich24.com/salesupport/" target="_blank" rel="noopener noreferrer"
-                                    class="px-3 py-1.5 bg-violet-600 hover:bg-violet-700 text-white rounded-lg text-xs font-semibold transition flex items-center space-x-1.5 shadow-sm">
-                                    <span>เปิดใช้งานระบบ</span>
-                                    <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-                                </a>
-                            </div>
+
+                        <!-- Category Filter Pills (shown in cards mode) -->
+                        <div id="bot-category-pills" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+                            <!-- Dynamically Rendered -->
                         </div>
                     </div>
 
-                    <div class="bg-violet-50/60 border border-violet-100 rounded-2xl p-4 flex items-start space-x-3.5 hover:border-violet-300 transition">
-                        <div class="w-10 h-10 rounded-xl bg-violet-600 text-white flex items-center justify-center shrink-0 shadow-sm">
-                            <i data-lucide="bell-ring" class="w-5 h-5"></i>
-                        </div>
-                        <div class="flex-1 min-w-0">
-                            <div class="flex items-center justify-between gap-2 mb-1">
-                                <h4 class="font-bold text-slate-900 text-sm font-heading">E-Commerce & Orders Alert Bot</h4>
-                                <span class="text-[10px] px-2 py-0.5 rounded-full bg-violet-100 text-violet-800 font-semibold border border-violet-200 shrink-0">BOT APP</span>
-                            </div>
-                            <p class="text-xs text-slate-600 leading-relaxed mb-3">บอทแจ้งเตือนคำสั่งซื้อ ยอดขาย และสถานะสินค้าอัตโนมัติ เชื่อมต่อกับระบบ ERP และแพลตฟอร์มออนไลน์</p>
-                            <div class="flex items-center space-x-2">
-                                <a href="https://asia-web.jsterp.com/Org/Account/Login/index" target="_blank" rel="noopener noreferrer"
-                                    class="px-3 py-1.5 bg-violet-600 hover:bg-violet-700 text-white rounded-lg text-xs font-semibold transition flex items-center space-x-1.5 shadow-sm">
-                                    <span>เปิดระบบ E-Commerce</span>
-                                    <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-                                </a>
-                            </div>
-                        </div>
+                    <!-- View 1: Bot Detail Cards -->
+                    <div id="bot-cards-view" class="space-y-3">
+                        <!-- Dynamically Rendered Bot Cards -->
+                    </div>
+
+                    <!-- View 2: 24-Hour Timeline & Master Schedule Table -->
+                    <div id="bot-schedule-view" class="hidden space-y-5">
+                        <!-- Dynamically Rendered Timeline & Master Table -->
                     </div>
                 </div>
 
                 <!-- Tab Content: BOT SUPPORT -->
-                <div id="bot-tab-support" class="space-y-3 hidden">
-                    <!-- LINE MR24-HELPDESK -->
-                    <div class="bg-emerald-50/60 border border-emerald-100 rounded-2xl p-4 flex items-start space-x-3.5 hover:border-emerald-300 transition">
-                        <div class="w-10 h-10 rounded-xl bg-[#06c755] text-white flex items-center justify-center shrink-0 shadow-sm">
-                            <i data-lucide="message-circle" class="w-5 h-5"></i>
-                        </div>
-                        <div class="flex-1 min-w-0">
-                            <div class="flex items-center justify-between gap-2 mb-1">
-                                <h4 class="font-bold text-slate-900 text-sm font-heading">LINE แจ้งซ่อม MR24-HELPDESK</h4>
-                                <span class="text-[10px] px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-semibold border border-emerald-200 shrink-0">BOT SUPPORT</span>
+                <div id="bot-tab-support" class="space-y-4 hidden">
+                    <!-- Quick Support Channels -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                        <!-- LINE MR24-HELPDESK -->
+                        <div class="bg-emerald-50/60 border border-emerald-100 rounded-2xl p-4 flex items-start space-x-3.5 hover:border-emerald-300 transition">
+                            <div class="w-10 h-10 rounded-xl bg-[#06c755] text-white flex items-center justify-center shrink-0 shadow-sm">
+                                <i data-lucide="message-circle" class="w-5 h-5"></i>
                             </div>
-                            <p class="text-xs text-slate-600 leading-relaxed mb-3">LINE Official Account แจ้งซ่อมอุปกรณ์ ปัญหาเทคนิค และติดตามสถานะงานซ่อมผ่าน LINE (LINE ID: <strong>@078hkdgk</strong>)</p>
-                            <div class="flex flex-wrap items-center gap-2">
-                                <a href="https://line.me/R/ti/p/%40078hkdgk" target="_blank" rel="noopener noreferrer"
-                                    class="px-3 py-1.5 bg-[#06c755] hover:bg-[#05b34c] text-white rounded-lg text-xs font-semibold transition flex items-center space-x-1.5 shadow-sm">
-                                    <span>💬 เพิ่มเพื่อน LINE</span>
-                                    <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-                                </a>
-                                <a href="https://booking.merich24.com/rp/line-guide/" target="_blank" rel="noopener noreferrer"
-                                    class="px-3 py-1.5 bg-white border border-emerald-200 text-emerald-800 hover:bg-emerald-50 rounded-lg text-xs font-semibold transition flex items-center space-x-1.5">
-                                    <span>📖 คู่มือการใช้งาน</span>
-                                </a>
+                            <div class="flex-1 min-w-0">
+                                <div class="flex items-center justify-between gap-2 mb-1">
+                                    <h4 class="font-bold text-slate-900 text-sm font-heading">LINE แจ้งซ่อม MR24-HELPDESK</h4>
+                                    <span class="text-[10px] px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-semibold border border-emerald-200 shrink-0">BOT SUPPORT</span>
+                                </div>
+                                <p class="text-xs text-slate-600 leading-relaxed mb-3">LINE Official Account แจ้งซ่อมอุปกรณ์ ปัญหาเทคนิค และแจ้งบอทค้าง/รับผล Monitor ผ่าน LINE (LINE ID: <strong>@078hkdgk</strong>)</p>
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <a href="https://line.me/R/ti/p/%40078hkdgk" target="_blank" rel="noopener noreferrer"
+                                        class="px-3 py-1.5 bg-[#06c755] hover:bg-[#05b34c] text-white rounded-lg text-xs font-semibold transition flex items-center space-x-1.5 shadow-sm">
+                                        <span>💬 เพิ่มเพื่อน LINE</span>
+                                        <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                                    </a>
+                                    <a href="https://booking.merich24.com/rp/line-guide/" target="_blank" rel="noopener noreferrer"
+                                        class="px-3 py-1.5 bg-white border border-emerald-200 text-emerald-800 hover:bg-emerald-50 rounded-lg text-xs font-semibold transition flex items-center space-x-1.5">
+                                        <span>📖 คู่มือการใช้งาน</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- IT Request & Repair Web -->
+                        <div class="bg-emerald-50/60 border border-emerald-100 rounded-2xl p-4 flex items-start space-x-3.5 hover:border-emerald-300 transition">
+                            <div class="w-10 h-10 rounded-xl bg-teal-600 text-white flex items-center justify-center shrink-0 shadow-sm">
+                                <i data-lucide="life-buoy" class="w-5 h-5"></i>
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <div class="flex items-center justify-between gap-2 mb-1">
+                                    <h4 class="font-bold text-slate-900 text-sm font-heading">แจ้งซ่อมเว็บ RP & ขอสิทธิ์ IT</h4>
+                                    <span class="text-[10px] px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-semibold border border-emerald-200 shrink-0">BOT SUPPORT</span>
+                                </div>
+                                <p class="text-xs text-slate-600 leading-relaxed mb-3">แจ้งปัญหาระบบบอท เว็บ RP ขอสิทธิ์ Network Share หรือปรับแก้บัญชีผู้ใช้งาน ERP กับทีม IT</p>
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <a href="https://booking.merich24.com/rp/index.php" target="_blank" rel="noopener noreferrer"
+                                        class="px-3 py-1.5 bg-teal-700 hover:bg-teal-800 text-white rounded-lg text-xs font-semibold transition flex items-center space-x-1.5 shadow-sm">
+                                        <span>🔧 แจ้งซ่อม (เว็บ RP)</span>
+                                        <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                                    </a>
+                                    <a href="https://booking.merich24.com/it/" target="_blank" rel="noopener noreferrer"
+                                        class="px-3 py-1.5 bg-white border border-teal-200 text-teal-800 hover:bg-teal-50 rounded-lg text-xs font-semibold transition flex items-center space-x-1.5">
+                                        <span>🔑 ขอสิทธิ์ IT Request</span>
+                                    </a>
+                                </div>
                             </div>
                         </div>
                     </div>
 
-                    <!-- IT Support & Helpdesk -->
-                    <div class="bg-emerald-50/60 border border-emerald-100 rounded-2xl p-4 flex items-start space-x-3.5 hover:border-emerald-300 transition">
-                        <div class="w-10 h-10 rounded-xl bg-teal-600 text-white flex items-center justify-center shrink-0 shadow-sm">
-                            <i data-lucide="life-buoy" class="w-5 h-5"></i>
+                    <!-- Troubleshooting SOP & Maintenance Section -->
+                    <div class="bg-slate-50 border border-slate-200/80 rounded-2xl p-4 sm:p-5 space-y-3">
+                        <div class="flex items-center justify-between">
+                            <h4 class="font-bold text-slate-900 text-sm font-heading flex items-center gap-2">
+                                <i data-lucide="wrench" class="w-4 h-4 text-brand-700"></i>
+                                <span>คู่มือการแก้ไขปัญหาและการบำรุงรักษาบอท (Troubleshooting SOP)</span>
+                            </h4>
+                            <span class="text-[10px] font-semibold bg-slate-200 text-slate-700 px-2 py-0.5 rounded-full">IT & Operator Guide</span>
                         </div>
-                        <div class="flex-1 min-w-0">
-                            <div class="flex items-center justify-between gap-2 mb-1">
-                                <h4 class="font-bold text-slate-900 text-sm font-heading">IT Request & User Support</h4>
-                                <span class="text-[10px] px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-semibold border border-emerald-200 shrink-0">BOT SUPPORT</span>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
+                            <!-- SOP 1 -->
+                            <div class="bg-white rounded-xl p-3.5 border border-amber-200/70 space-y-1.5">
+                                <div class="font-bold text-amber-800 flex items-center gap-1.5">
+                                    <i data-lucide="key-round" class="w-3.5 h-3.5 text-amber-600"></i>
+                                    <span>1. Session Business Central หมดอายุ (FAILED)</span>
+                                </div>
+                                <p class="text-slate-600"><strong>อาการ:</strong> บอท AR / Shipping / Outbound BC แจ้งเตือนเข้าหน้า Login</p>
+                                <p class="text-slate-700 bg-amber-50/70 p-2 rounded-lg border border-amber-100">
+                                    <strong>วิธีแก้ไข:</strong> ดับเบิลคลิก <code class="font-mono font-semibold">Login-First-Time.bat</code> เพื่อล็อกอิน Microsoft Azure AD & OTP ครั้งเดียว แล้วปิดเบราว์เซอร์ ระบบจะอัปเดตไฟล์ <code class="font-mono">.auth/business-central.json</code> ให้อัตโนมัติ
+                                </p>
                             </div>
-                            <p class="text-xs text-slate-600 leading-relaxed mb-3">ช่องทางแจ้งขอสิทธิ์การใช้งานระบบ บัญชีผู้ใช้ และประสานงานทีมไอทีซัพพอร์ต</p>
-                            <div class="flex items-center space-x-2">
-                                <a href="https://booking.merich24.com/it/" target="_blank" rel="noopener noreferrer"
-                                    class="px-3 py-1.5 bg-teal-700 hover:bg-teal-800 text-white rounded-lg text-xs font-semibold transition flex items-center space-x-1.5 shadow-sm">
-                                    <span>ยื่นคำขอสิทธิ์</span>
-                                    <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-                                </a>
+
+                            <!-- SOP 2 -->
+                            <div class="bg-white rounded-xl p-3.5 border border-blue-200/70 space-y-1.5">
+                                <div class="font-bold text-blue-800 flex items-center gap-1.5">
+                                    <i data-lucide="network" class="w-3.5 h-3.5 text-blue-600"></i>
+                                    <span>2. สิทธิ์ Network Share หลุด (Permission Denied)</span>
+                                </div>
+                                <p class="text-slate-600"><strong>อาการ:</strong> บอทไม่สามารถเขียนไฟล์ลง Server หรืออ่านโฟลเดอร์แชร์</p>
+                                <p class="text-slate-700 bg-blue-50/70 p-2 rounded-lg border border-blue-100">
+                                    <strong>วิธีแก้ไข:</strong> ตรวจสอบการเชื่อมต่อ LAN ไปยัง <code class="font-mono font-semibold">\\192.168.100.6</code> และ <code class="font-mono font-semibold">\\192.168.100.100</code> และบันทึกสิทธิ์ User Write/Modify ใน Windows Credential Manager
+                                </p>
+                            </div>
+
+                            <!-- SOP 3 -->
+                            <div class="bg-white rounded-xl p-3.5 border border-violet-200/70 space-y-1.5">
+                                <div class="font-bold text-violet-800 flex items-center gap-1.5">
+                                    <i data-lucide="bug" class="w-3.5 h-3.5 text-violet-600"></i>
+                                    <span>3. หน้าเว็บ JST ERP ปรับเปลี่ยน / UI Timeout</span>
+                                </div>
+                                <p class="text-slate-600"><strong>อาการ:</strong> บอทหาปุ่ม Export หรือช่องวันที่ไม่พบหลังเว็บอัปเดต</p>
+                                <p class="text-slate-700 bg-violet-50/70 p-2 rounded-lg border border-violet-100">
+                                    <strong>วิธีแก้ไข:</strong> ตรวจภาพแคปหน้าจอ Error ในโฟลเดอร์ <code class="font-mono font-semibold">debug/</code> (<code class="font-mono">.png</code>, <code class="font-mono">.html</code>) ปรับ UI Selector ในโค้ด แล้วรัน <code class="font-mono">build.bat</code> หรือ <code class="font-mono">npm run build</code>
+                                </p>
+                            </div>
+
+                            <!-- SOP 4 -->
+                            <div class="bg-white rounded-xl p-3.5 border border-emerald-200/70 space-y-1.5">
+                                <div class="font-bold text-emerald-800 flex items-center gap-1.5">
+                                    <i data-lucide="archive" class="w-3.5 h-3.5 text-emerald-600"></i>
+                                    <span>4. นโยบายเก็บไฟล์ & แจ้งเตือน (Retention & Alerts)</span>
+                                </div>
+                                <p class="text-slate-600"><strong>ระบบล้างไฟล์อัตโนมัติ:</strong></p>
+                                <ul class="text-slate-700 bg-emerald-50/70 p-2 rounded-lg border border-emerald-100 space-y-0.5">
+                                    <li>• <strong>Reconcile:</strong> เหลือล่าสุด 1 ไฟล์ | <strong>DailyWEB/EveryHour:</strong> ลบ > 7 วัน</li>
+                                    <li>• <strong>Outbound Backlog:</strong> ลบ > 15 วัน | <strong>TrackingDrop JSON:</strong> เก็บ 30 วัน</li>
+                                    <li>• <strong>dtac OneCall:</strong> ลบไฟล์เสียง > 6 เดือน (PDPA) | แจ้งผลผ่าน Telegram & LINE</li>
+                                </ul>
                             </div>
                         </div>
                     </div>
@@ -703,10 +790,10 @@
             </div>
 
             <!-- Footer note in modal -->
-            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+            <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 shrink-0">
                 <span class="flex items-center gap-1.5 text-violet-700 font-medium">
                     <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
-                    ME RICH BOT Intelligence Hub
+                    ME RICH BOT Intelligence Hub • Enterprise RPA Ecosystem
                 </span>
                 <button onclick="toggleBotModal()" class="px-4 py-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-lg font-medium transition">
                     ปิดหน้าต่าง
@@ -919,6 +1006,7 @@
 
             renderCategories();
             renderSystems();
+            initBotHub();
             updateTime();
             setInterval(updateTime, 1000);
             lucide.createIcons();
@@ -1456,6 +1544,924 @@
             renderSystems();
         }
 
+        // =========================================================================
+        // BOT HUB MASTER DATA (17 Bots & Services across 4 Categories + 24h Timeline)
+        // =========================================================================
+        const botCategories = [
+            { id: 'all', label: 'ทั้งหมด', icon: 'bot' },
+            { id: 'erp', label: 'บัญชี & ERP ส่วนกลาง', icon: 'landmark' },
+            { id: 'ops', label: 'คลัง, ขนส่ง & ฝ่ายขาย', icon: 'package' },
+            { id: 'infra', label: 'เสียง & IT Monitor/CCTV', icon: 'shield-check' },
+            { id: 'workstation', label: 'ผู้ช่วยหน้าจอ (Realtime)', icon: 'monitor' }
+        ];
+
+        const botsData = [
+            {
+                id: 'business-central-bot',
+                order: 1,
+                name: 'BusinessCentralBot (AR BC Bot)',
+                catKey: 'erp',
+                catLabel: 'บัญชี & ERP ส่วนกลาง',
+                groupType: 'Fixed Task',
+                groupBadge: 'bg-violet-100 text-violet-800 border-violet-200',
+                icon: 'landmark',
+                schedule: '22:00 น. (ทุกคืน)',
+                frequency: 'วันละ 1 รอบ',
+                runMethod: 'Windows Task Scheduler (Task: AR BC Bot)',
+                department: 'บัญชี / การเงิน — ดึงยอดลูกหนี้คงค้าง AR เข้า Dashboard',
+                tech: 'Node.js + Playwright (Headless Chromium)',
+                location: 'D:\\BOT_MR24\\BusinessCentralBot (Run-Bot-NewPC.bat / Run-Bot.bat)',
+                source: 'Microsoft Dynamics 365 Business Central Cloud (Company: LIVE, Page 25 — Customer Ledger Entries)',
+                filters: [
+                    'กรองบริษัท: LIVE',
+                    "Posting Date = '01/10/2025..today' และ Remaining Amt. (LCY) <> 0 (Open Entries)",
+                    'ใช้ Session ล็อกอินที่บันทึกไว้ใน app/.auth/business-central.json'
+                ],
+                destination: '\\\\192.168.100.6\\Customer Ledger Entries\\Customer Ledger Entries.xlsx (และ \\\\192.168.100.6\\c\\xampp\\htdocs\\ar\\Customer Ledger Entries\\)',
+                postProcess: 'Trigger API: http://192.168.100.6/ar/api/sync.php นำเข้า Dashboard AR ตอน 22:30 น. + แจ้งผล Telegram + Debug Dump (.png/.html) เมื่อ Error',
+                steps: [
+                    'Task Scheduler รัน Run-Bot-NewPC.bat ทุกคืนเวลา 22:00 น.',
+                    'ตรวจสอบการเชื่อมต่อไปยังแชร์ \\\\192.168.100.6\\Customer Ledger Entries',
+                    'เปิด Chromium แบบ Headless ด้วย Playwright โหลด Session สิทธิ์ Business Central',
+                    'นำทางไปหน้า Customer Ledger Entries (Page 25) และใส่ฟิลเตอร์ Open Entries',
+                    'กดปุ่ม Share > Open in Excel เพื่อส่งออกไฟล์',
+                    'บันทึกทับไฟล์ Customer Ledger Entries.xlsx และยิง Sync API เข้า Dashboard AR'
+                ]
+            },
+            {
+                id: 'cod-receipt-bot',
+                order: 2,
+                name: 'COD Receipt Bot v16 (MERICH COD Receipt Bot)',
+                catKey: 'erp',
+                catLabel: 'บัญชี & ERP ส่วนกลาง',
+                groupType: 'Fixed Task',
+                groupBadge: 'bg-violet-100 text-violet-800 border-violet-200',
+                icon: 'wallet',
+                schedule: '19:00 น. (Monitor 19:10 น.)',
+                frequency: 'วันละ 1 รอบ',
+                runMethod: 'Windows Task Scheduler (แจ้งเตือนผ่าน LINE)',
+                department: 'บัญชี / การเงิน — ลงสมุดรายวันรับเงิน COD (NO POST)',
+                tech: 'Windows DPAPI Credential + Business Central Cloud Automation',
+                location: 'C:\\ProgramData\\MERICH\\CODReceiptBot-ParallelProduction (ซอร์ส: D:\\BOT_MR24\\CODReceiptBot_v16_READY_20261030)',
+                source: 'แชร์ส่วนกลางแผนกบัญชี \\\\192.168.100.100\\Department\\Accounting\\COD\\ (Import COD MR.xlsx และ Import COD PP9.xlsx)',
+                filters: [
+                    'ตรวจสอบความถูกต้องของคอลัมน์: เลขที่บิล, บัญชีรับเงิน, ยอดเงิน COD',
+                    'มีระบบ Checkpoint & Error Guard ป้องกันการลงรายการบัญชีซ้ำ',
+                    'โหมดทำงาน: Import Only (NO POST)'
+                ],
+                destination: 'Business Central Cloud สมุดรายวันรับเงิน (Cash Receipt Journal): ไฟล์ MR ➔ Template ATB-RV-MR | ไฟล์ PP9 ➔ Template ATB-RV-PP2',
+                postProcess: 'Task Monitor เวลา 19:10 น. ตรวจผลความสำเร็จและรายงานสรุปยอดเงิน/จำนวนบิลผ่าน LINE Notify',
+                steps: [
+                    'Task Scheduler รันเวลา 19:00 น. อ่านไฟล์ Excel จากโฟลเดอร์แชร์ของแผนกบัญชี',
+                    'กรองข้อมูลและตรวจสอบความถูกต้องของคอลัมน์และยอดเงิน COD',
+                    'ล็อกอินเข้า Business Central ด้วย Windows DPAPI Credential',
+                    'นำเข้าข้อมูลลงสมุดรายวันรับเงินตาม Template ของบริษัท MR และ PP9',
+                    'Task Monitor เวลา 19:10 น. เช็คผลความสำเร็จและส่งรายงานสรุปเข้า LINE Notify'
+                ]
+            },
+            {
+                id: 'bot-jst-return',
+                order: 3,
+                name: 'BOT_JST_Return (Aftersale Bot)',
+                catKey: 'erp',
+                catLabel: 'บัญชี & ERP ส่วนกลาง',
+                groupType: 'Fixed Task',
+                groupBadge: 'bg-violet-100 text-violet-800 border-violet-200',
+                icon: 'rotate-ccw',
+                schedule: 'นาทีที่ :05 ของทุกชั่วโมง (00:05, 01:05 ...)',
+                frequency: 'ทุก 1 ชม. (วันละ 24 รอบ)',
+                runMethod: 'Windows Task Scheduler (Web Server ดึงต่อทุก 10 นาที)',
+                department: 'CS / หลังการขาย — ดึงงานคืนสินค้า/เคลม',
+                tech: 'Aftersales.exe + Puppeteer (BOT_EveryHour Pipeline)',
+                location: 'D:\\BOT_MR24\\BOT_JST_Return_NewPC (run_aftersale_bot_newpc.bat) / BOT_EveryHour (bots/return.js)',
+                source: 'JST ERP Cloud (https://asia-web.jsterp.com/) เมนู บริการหลังการขาย / จัดการรายการหลังการขาย',
+                filters: [
+                    'กรองรายการคืนสินค้า/เคลมทุกสถานะที่มีการอัปเดต',
+                    'โหมด EveryHour: ประเภทเวลา "เวลาที่แก้ไข" ย้อนหลัง 1 วัน (Today - 1) 00:00:00–23:59:59 ที่มา "กำลังสร้างจากการสแกน"'
+                ],
+                destination: '\\\\192.168.100.6\\NEXRICH SALE\\Aftersale\\ (Aftersale_*.xlsx / AftersaleOrderDetail_*.xlsx)',
+                postProcess: 'Web Server รัน auto_import_aftersale.php ทุก 10 นาที อัปเดต warehouse_status ในตาราง orders_YYYY + ส่งแจ้งเตือน Telegram',
+                steps: [
+                    'Task Scheduler รันทุก 1 ชั่วโมง (นาทีที่ :05) เรียก run_aftersale_bot_newpc.bat',
+                    'เรียกโปรแกรม Aftersales.exe ล็อกอินเข้าสู่ระบบ JST ERP',
+                    'ตั้งตัวกรองรายการหลังการขายและสั่งส่งออกไฟล์ Excel ล่าสุด',
+                    'ย้ายไฟล์ไปยังแชร์ \\\\192.168.100.6\\NEXRICH SALE\\Aftersale',
+                    'บันทึก Heartbeat Log และส่งแจ้งเตือนสถานะเข้า Telegram'
+                ]
+            },
+            {
+                id: 'bot-outbound-backlog',
+                order: 4,
+                name: 'BOT Outbound Delivery Backlog',
+                catKey: 'erp',
+                catLabel: 'บัญชี & ERP ส่วนกลาง',
+                groupType: 'Fixed Task',
+                groupBadge: 'bg-violet-100 text-violet-800 border-violet-200',
+                icon: 'package-search',
+                schedule: '08:55 น.',
+                frequency: 'วันละ 1 รอบ',
+                runMethod: 'Windows Task Scheduler (Task: Outbound Backlog)',
+                department: 'ปฏิบัติการ / คลังสินค้า — ดึงออเดอร์สะสมทั้งหมดจาก JST',
+                tech: 'Browser RPA + FileExportHistory Polling',
+                location: 'D:\\BOT_MR24\\BOT_Outbound Delivery Backlog\\run.bat',
+                source: 'JST ERP Cloud (https://asia-web.jsterp.com/) เมนู จัดการคำสั่งซื้อ',
+                filters: [
+                    'ช่วงวันที่: 10/08/2026 ถึง เมื่อวาน (Today - 1) เวลา 23:59:59',
+                    'ตัวกรอง: คำสั่งซื้อ: ทั้งหมด | สถานะ: ทั้งหมด | แพลตฟอร์ม: ทั้งหมด | เวลา: เวลาสั่งซื้อ',
+                    'รายงาน: "ดาวน์โหลดคำสั่งซื้อ(รายละเอียดทั้งหมด)"'
+                ],
+                destination: 'D:\\DATA FILE\\Outbound Delivery Backlog\\ดาวน์โหลดคำสั่งซื้อ(รายละเอียดทั้งหมด)_*.xlsx',
+                postProcess: 'ระบบลบไฟล์เก่าเกิน 15 วันอัตโนมัติ + ส่งข้อความสรุปพร้อมขนาดไฟล์เข้า Telegram',
+                steps: [
+                    'รันอัตโนมัติทุกวันเวลา 08:55 น. ผ่าน Windows Task Scheduler',
+                    'เข้าสู่ JST ERP หน้าจัดการคำสั่งซื้อ และตั้งค่าตัวกรองตามเงื่อนไข',
+                    'กดส่งออก "ดาวน์โหลดคำสั่งซื้อ(รายละเอียดทั้งหมด)"',
+                    'รอที่หน้าประวัติการส่งออก (FileExportHistory) จนไฟล์สร้างเสร็จแล้วดาวน์โหลด',
+                    'ลบไฟล์เก่าเกิน 15 วัน และส่งสรุปผลพร้อมขนาดไฟล์เข้า Telegram'
+                ]
+            },
+            {
+                id: 'bot-saleorder-outbound',
+                order: 5,
+                name: 'BOT Sales Order Outbound',
+                catKey: 'erp',
+                catLabel: 'บัญชี & ERP ส่วนกลาง',
+                groupType: 'Daily Shift',
+                groupBadge: 'bg-emerald-100 text-emerald-800 border-emerald-200',
+                icon: 'file-spreadsheet',
+                schedule: '09:10 น.',
+                frequency: 'วันละ 1 รอบ',
+                runMethod: 'รันตามรอบประจำวัน (Task หรือ run.bat)',
+                department: 'ฝ่ายขาย / แอดมิน — ดึงคำสั่งขายจาก BC',
+                tech: 'Business Central Cloud Automation (Share > Open in Excel)',
+                location: 'D:\\BOT_MR24\\BOT_SaleOrderOutbround\\run.bat',
+                source: 'Microsoft Dynamics 365 Business Central Cloud — เมนู Sales Orders',
+                filters: [
+                    'เปิดแผง Filter Pane (Shift+F3)',
+                    'ฟิลเตอร์ Order Date ตั้งแต่ {start_date} ถึง วันที่ปัจจุบัน (Today)'
+                ],
+                destination: 'D:\\DATA FILE\\SaleOrderOutbound\\',
+                postProcess: 'บันทึกไฟล์ Excel ลงโฟลเดอร์ปลายทางและส่งสรุปผลเข้า Telegram',
+                steps: [
+                    'ล็อกอินเข้าสู่ระบบ Microsoft Dynamics 365 Business Central Cloud',
+                    'เปิดหน้าเมนู Sales Orders',
+                    'เปิดแผง Filter Pane (Shift+F3) และกรอกช่วง Order Date ถึงวันปัจจุบัน',
+                    'คลิกเมนู Share > "Open in Excel" เพื่อดึงไฟล์รายงาน',
+                    'บันทึกไฟล์ลง D:\\DATA FILE\\SaleOrderOutbound\\ และส่งแจ้งเตือนเข้า Telegram'
+                ]
+            },
+            {
+                id: 'bot-posted-invoice-outbound',
+                order: 6,
+                name: 'BOT Posted Sales Invoice Lines Outbound',
+                catKey: 'erp',
+                catLabel: 'บัญชี & ERP ส่วนกลาง',
+                groupType: 'Daily Shift',
+                groupBadge: 'bg-emerald-100 text-emerald-800 border-emerald-200',
+                icon: 'receipt',
+                schedule: '09:00 น.',
+                frequency: 'วันละ 1 รอบ',
+                runMethod: 'รันตามรอบประจำวัน (Task หรือ run.bat)',
+                department: 'ฝ่ายขาย / บัญชี — ดึง Invoice Backlog จาก BC',
+                tech: 'Business Central Cloud Automation (Share > Open in Excel)',
+                location: 'D:\\BOT_MR24\\BOT_Posted Sales Invoice Lines Outbround\\run.bat',
+                source: 'Microsoft Dynamics 365 Business Central Cloud — เมนู Posted Sales Invoice Lines',
+                filters: [
+                    'เลือกมุมมอง (Saved View): Outbound Delivery Backlog',
+                    'ฟิลเตอร์ Posting Date ถึง วันที่ปัจจุบัน (Today)'
+                ],
+                destination: 'D:\\DATA FILE\\PostedSalesInvoiceLinesOutbound\\',
+                postProcess: 'บันทึกไฟล์ Excel ลงโฟลเดอร์ปลายทางและส่งสรุปผลเข้า Telegram',
+                steps: [
+                    'ล็อกอินเข้าสู่ระบบ Business Central Cloud',
+                    'เปิดหน้า Posted Sales Invoice Lines และสลับมุมมองเป็น Outbound Delivery Backlog',
+                    'เปิด Filter Pane (Shift+F3) กรอกช่วง Posting Date ถึงวันปัจจุบัน',
+                    'คลิกเมนู Share > "Open in Excel" เพื่อส่งออกไฟล์',
+                    'บันทึกไฟล์ลง D:\\DATA FILE\\PostedSalesInvoiceLinesOutbound\\ และแจ้งผล Telegram'
+                ]
+            },
+            {
+                id: 'bot-bc-shipping',
+                order: 7,
+                name: 'BOT_BC_Shipping',
+                catKey: 'ops',
+                catLabel: 'คลัง, ขนส่ง & ฝ่ายขาย',
+                groupType: 'DailyWEB',
+                groupBadge: 'bg-teal-100 text-teal-800 border-teal-200',
+                icon: 'truck',
+                schedule: '08:00 - 08:30 น. (ช่วงเช้า)',
+                frequency: 'วันละ 1-2 รอบ',
+                runMethod: 'รันก่อนเริ่มงานเช้า (รันคู่ auto_sync_shipping.bat)',
+                department: 'ขนส่ง / โลจิสติกส์ — คำนวณ Dashboard ค่าส่ง',
+                tech: 'Node.js + Playwright (รวมในชุด BOT_DailyWEB)',
+                location: 'D:\\BOT_MR24\\BOT_BC_Shipping (BOT_BC_Shipping.bat / auto_sync_shipping.bat)',
+                source: 'Business Central Cloud (Company: LIVE, Page 516 = Sales Lines)',
+                filters: [
+                    'Posting Date = yesterday - 14 .. yesterday (ย้อนหลัง 14 วัน ถึงเมื่อวาน รูปแบบ d/M/yyyy)',
+                    'ใช้ Session ล็อกอินจาก .auth/business-central.json'
+                ],
+                destination: '\\\\192.168.100.6\\c\\ShippingData\\Sales Lines.xlsx (Drive X:\\ShippingData\\Sales Lines.xlsx)',
+                postProcess: 'auto_sync_shipping.bat เรียก PHP สแกนและจับคู่บิลค่าขนส่งเข้า Dashboard + ลบไฟล์ processed เกิน 7 วัน',
+                steps: [
+                    'โหลดการตั้งค่าจาก config/jobs.json และตรวจสอบ Session ใน .auth/business-central.json',
+                    'เข้า Business Central Page 516 (Sales Lines) และกรอง Posting Date ย้อนหลัง 14 วัน',
+                    'กด Share > Open in Excel ดักจับ Download Event บันทึกทับ Sales Lines.xlsx บน Server',
+                    'สคริปต์ auto_sync_shipping.bat เรียก PHP จับคู่บิลค่าขนส่งเข้า Dashboard ทันที',
+                    'ย้ายไฟล์ที่ประมวลผลแล้วและลบไฟล์เก่าเกิน 7 วัน พร้อมแจ้งผลผ่าน Telegram'
+                ]
+            },
+            {
+                id: 'bot-nextrich',
+                order: 8,
+                name: 'BOT_NEXTRICH',
+                catKey: 'ops',
+                catLabel: 'คลัง, ขนส่ง & ฝ่ายขาย',
+                groupType: 'DailyWEB',
+                groupBadge: 'bg-teal-100 text-teal-800 border-teal-200',
+                icon: 'shopping-cart',
+                schedule: '08:00 - 08:45 น. (ช่วงเช้า)',
+                frequency: 'วันละ 1 รอบ',
+                runMethod: 'รันก่อนเริ่มงานเช้า (รันคู่ auto_import_nextrich.bat)',
+                department: 'ฝ่ายขาย (Sale Support) — ดึงคำสั่งซื้อเมื่อวานเข้าเว็บ',
+                tech: 'Node.js + Playwright (รวมในชุด BOT_DailyWEB)',
+                location: 'D:\\BOT_MR24\\BOT_NEXTRICH (BOT_NEXTRICH.bat / auto_import_nextrich.bat)',
+                source: 'JST ERP Cloud หน้าจัดการคำสั่งซื้อ (Sales Order Details)',
+                filters: [
+                    'ช่วงวันที่: 2026-09-01 00:00:00 ถึง เมื่อวาน 23:59:59',
+                    'กดย้ำตัวเลือก "ทั้งหมด" ทั้ง 2 แถว และส่งออก "ดาวน์โหลดคำสั่งซื้อ(รายละเอียดทั้งหมด)"'
+                ],
+                destination: '\\\\192.168.100.6\\d\\RPAMR\\downloads\\ (Drive W:\\RPAMR\\downloads\\)',
+                postProcess: 'สคริปต์ nextrich_salesorder.php นำเข้าเว็บ Sale Support แล้วย้ายไป processed (ลบไฟล์เก่าเกิน 7 วัน)',
+                steps: [
+                    'เปิด Chromium ล็อกอินเข้า JST ERP และปิด Popup แจ้งเตือน',
+                    'ไปเมนู จัดการคำสั่งซื้อ ตั้งช่วงเวลา 2026-09-01 ถึงเมื่อวาน 23:59:59',
+                    'สั่ง Export "ดาวน์โหลดคำสั่งซื้อ(รายละเอียดทั้งหมด)" และกดยืนยัน',
+                    'เฝ้าหน้าประวัติการส่งออกข้อมูลบันทึก รีเซ็ตทุก 30 วินาทีจนปุ่มดาวน์โหลดพร้อม',
+                    'วางไฟล์ที่แชร์ Server และเรียก nextrich_salesorder.php นำเข้าเว็บ salesupport'
+                ]
+            },
+            {
+                id: 'bot-nextrich-reconcile',
+                order: 9,
+                name: 'BOT_NEXTRICH_Raconcile ⭐',
+                catKey: 'ops',
+                catLabel: 'คลัง, ขนส่ง & ฝ่ายขาย',
+                groupType: 'Daily Shift',
+                groupBadge: 'bg-indigo-100 text-indigo-800 border-indigo-200',
+                icon: 'scale',
+                schedule: '13:00 - 15:00 น. (หรือรอบสรุป)',
+                frequency: 'วันละ 1 รอบ',
+                runMethod: 'รันตามรอบ Reconcile (ดับเบิลคลิก JSTERP_Bot.exe)',
+                department: 'ฝ่ายขาย / ตรวจสอบ — กระทบยอดออเดอร์มีปัญหา',
+                tech: 'Node.js + puppeteer-core + Chrome DevTools Protocol (CDP)',
+                location: 'C:\\Users\\it\\Documents\\BOT_NEXTRICH_Raconcile\\JSTERP_Bot.exe (Code/nextrich.js)',
+                source: 'JST ERP Cloud หน้าจัดการคำสั่งซื้อ',
+                filters: [
+                    'วันที่สิ้นสุด: เมื่อวาน (Yesterday) เวลา 23:59:59',
+                    'เงื่อนไขคำสั่งซื้อ: "รอดึงข้อมูลขนส่ง" | เงื่อนไขผิดปกติ: "สินค้าหมด"',
+                    'รูปแบบไฟล์: AllLiteDetailOrderYYYYMMDDHHMMSSxxx.Csv'
+                ],
+                destination: '\\\\192.168.100.6\\c\\xampp\\htdocs\\salesupport\\NEXRICH SALE\\Reconcile',
+                postProcess: 'Auto-Cleanup: cleanupOldFiles() ลบไฟล์เก่าทั้งหมด เหลือเฉพาะไฟล์ล่าสุด 1 ไฟล์ + แจ้งผล Telegram',
+                steps: [
+                    'เปิด Google Chrome และตั้งค่า CDP Redirect ดาวน์โหลดตรงไปยังโฟลเดอร์ Reconcile บน Server',
+                    'ล็อกอิน JST ERP เข้าหน้าจัดการคำสั่งซื้อ ตั้งวันที่สิ้นสุดเป็นเมื่อวาน 23:59:59',
+                    'เลือกตัวกรอง "รอดึงข้อมูลขนส่ง" และ "สินค้าหมด" แล้วกดค้นหา',
+                    'สั่ง Export "ดาวน์โหลดคำสั่งซื้อ(รายละเอียดทั้งหมด)"',
+                    'เฝ้าหน้า Export History กดรีเซ็ตทุก 30 วินาที (รองรับรอสูงสุด 2 ชม.) แล้วดาวน์โหลด',
+                    'รัน cleanupOldFiles() ลบไฟล์เก่าทิ้ง เหลือไว้เฉพาะไฟล์ใหม่ล่าสุด 1 ไฟล์ พร้อมแจ้ง Telegram'
+                ]
+            },
+            {
+                id: 'bot-stock',
+                order: 10,
+                name: 'BOT_Stock',
+                catKey: 'ops',
+                catLabel: 'คลัง, ขนส่ง & ฝ่ายขาย',
+                groupType: 'EveryHour Pipeline',
+                groupBadge: 'bg-emerald-100 text-emerald-800 border-emerald-200',
+                icon: 'boxes',
+                schedule: '09:00 น. (เช้า) และ 17:30 น. (เย็น)',
+                frequency: 'วันละ 2 รอบ',
+                runMethod: 'รันสรุปสต็อกหัว-ท้ายวัน (BOT_Stock.bat)',
+                department: 'Planning & ฝ่ายขาย — อัปเดตสต็อกคงเหลือเปิด/ปิดกะ',
+                tech: 'Node.js + Puppeteer (รวมใน BOT_EveryHour / bots/stock.js)',
+                location: 'D:\\BOT_MR24\\BOT_Stock\\BOT_Stock.bat',
+                source: 'JST ERP Cloud เมนู คลังสินค้า ➔ "สินค้าคงคลัง" (SkuInventory*.xlsx) และ "คลังสินค้าคงคลัง" (warehouseInventory_*.xlsx)',
+                filters: [
+                    'ส่วนที่ 1: สินค้าคงคลัง ➔ ดาวน์โหลดข้อมูลสินค้าทุกรายการ',
+                    'ส่วนที่ 2: คลังสินค้าคงคลัง ➔ เลือก "คลังสินค้าทั้งหมด"'
+                ],
+                destination: '2 ปลายทางพร้อมกัน: 1) \\\\192.168.100.6\\c\\xampp\\htdocs\\salesupport\\NEXRICH SALE | 2) \\\\192.168.100.6\\c\\xampp\\htdocs\\planning\\pl',
+                postProcess: 'Sale Support รัน auto_import_warehouse.php และ Planning รัน import_excel.php นำเข้าฐานข้อมูลพร้อมกัน',
+                steps: [
+                    'ล็อกอิน JST ERP เข้าเมนู คลังสินค้า > สินค้าคงคลัง กดค้นหาและดาวน์โหลด SkuInventory*.xlsx',
+                    'เข้าเมนู คลังสินค้า > คลังสินค้าคงคลัง เลือกคลังสินค้าทั้งหมด และดาวน์โหลด warehouseInventory_*.xlsx',
+                    'นำไฟล์ส่งไปยังแชร์ Server ส่วน Sale Support (NEXRICH SALE)',
+                    'คัดลอกไฟล์ SkuInventory ไปยังแชร์ Server ฝ่าย Planning (planning/pl) เพิ่มเติม',
+                    'สคริปต์ PHP ทั้ง 2 ฝั่งนำเข้าสต็อกลงฐานข้อมูลเพื่อใช้วิเคราะห์พร้อมกัน'
+                ]
+            },
+            {
+                id: 'bot-inputstock',
+                order: 11,
+                name: 'BOT_INPUTSTOCK',
+                catKey: 'ops',
+                catLabel: 'คลัง, ขนส่ง & ฝ่ายขาย',
+                groupType: 'EveryHour Pipeline',
+                groupBadge: 'bg-emerald-100 text-emerald-800 border-emerald-200',
+                icon: 'package-plus',
+                schedule: '16:00 - 17:00 น. (ช่วงเย็น)',
+                frequency: 'วันละ 1 รอบ',
+                runMethod: 'รันหลังตรวจรับของเสร็จ (BOT_INPUTSTOCK.bat / .exe)',
+                department: 'Planning & คลังสินค้า — สรุปใบรับสินค้าเข้าคลัง 3 คลัง',
+                tech: 'Node.js + Puppeteer (รวมใน BOT_EveryHour / bots/input_stock.js)',
+                location: 'D:\\BOT_MR24\\BOT_INPUTSTOCK\\BOT_INPUTSTOCK.bat',
+                source: 'JST ERP Cloud เมนู คลังสินค้า ➔ การจัดการใบรับสินค้าเข้าคลัง',
+                filters: [
+                    'วนลูปดาวน์โหลดแยก 3 รอบ: คลัง 59, คลัง 61 และ คลัง 75',
+                    'ไฟล์: purchaseinDetail_*.xlsx (ป้องกันชื่อซ้ำด้วย getUniqueFilePath)'
+                ],
+                destination: '1) \\\\192.168.100.6\\c\\xampp\\htdocs\\salesupport\\NEXRICH SALE\\การจัดการใบรับสินค้าเข้าคลัง | 2) \\\\192.168.100.6\\c\\xampp\\htdocs\\planning\\pl',
+                postProcess: 'Sale Support รัน auto_import_purchasein.php และ Planning รัน import_receipts.php ลงตาราง sku_receipts',
+                steps: [
+                    'ล็อกอิน JST ERP เข้าเมนู คลังสินค้า > การจัดการใบรับสินค้าเข้าคลัง',
+                    'วนลูปค้นหาและส่งออกไฟล์ Excel ทีละคลัง: รอบที่ 1 คลัง 59, รอบที่ 2 คลัง 61, รอบที่ 3 คลัง 75',
+                    'พักไฟล์ในโฟลเดอร์ temp เพื่อตรวจสอบความสมบูรณ์ของการดาวน์โหลด',
+                    'กระจายไฟล์ไปยังปลายทางฝั่ง Sale Support และ Planning พร้อมกัน'
+                ]
+            },
+            {
+                id: 'bot-jst-packing',
+                order: 12,
+                name: 'BOT_JST_Packing',
+                catKey: 'ops',
+                catLabel: 'คลัง, ขนส่ง & ฝ่ายขาย',
+                groupType: 'EveryHour Pipeline',
+                groupBadge: 'bg-emerald-100 text-emerald-800 border-emerald-200',
+                icon: 'package-check',
+                schedule: '10:00 น. (เช้า) และ 14:00 น. (บ่าย)',
+                frequency: 'วันละ 2 รอบ',
+                runMethod: 'รันตามรอบตัดกะแพ็กของ (BOT_JST_Packing.bat)',
+                department: 'แผนกแพ็กสินค้า (WH) — ดึงบิล 35 คอลัมน์ไปแพ็กของ',
+                tech: 'Node.js + Puppeteer + ExcelJS Validation (bots/jstbot.js)',
+                location: 'D:\\BOT_MR24\\BOT_JST_Packing\\BOT_JST_Packing.bat',
+                source: 'JST ERP Cloud หน้าจัดการคำสั่งซื้อ (แท็บ "รอจัดส่ง")',
+                filters: [
+                    'รายงาน 35 คอลัมน์: "ดาวน์โหลดคำสั่งซื้อ(รายละเอียดทั้งหมด)"',
+                    'ตรวจ Header บังคับ: เลขพัสดุ, รหัสสินค้า, สินค้า, ยอด COD, วิธีการชำระเงิน',
+                    'บล็อกคอลัมน์ต้องห้าม: สถานะขนส่ง, เวลาชำระเงิน (หากพบจะถูกปฏิเสธทันที)',
+                    'เทียบ Tracking Number กับ local_cache/ เพื่อส่งต่อเฉพาะเมื่อมีออเดอร์ใหม่'
+                ],
+                destination: '\\\\192.168.100.6\\d\\MT\\AllLiteDetailOrder*.xlsx (Staging: finalfile/, Log: comparison_log.txt)',
+                postProcess: 'สคริปต์ฝั่ง WH: cron_auto_import.php นำเข้าไฟล์จาก D:\\MT เข้าตาราง daily_orders',
+                steps: [
+                    'ล็อกอิน JST ERP เข้าหน้าจัดการคำสั่งซื้อ เลือกแท็บ "รอจัดส่ง" และกดค้นหา',
+                    'สั่ง Export "ดาวน์โหลดคำสั่งซื้อ(รายละเอียดทั้งหมด)" (บิล 35 คอลัมน์)',
+                    'ตรวจสอบโครงสร้าง Header บังคับ และคัดกรองว่าไม่มีคอลัมน์ต้องห้ามปนมา',
+                    'เปรียบเทียบเลขพัสดุกับไฟล์แคชใน local_cache/ หากพบงานใหม่จึงย้ายเข้า \\\\192.168.100.6\\d\\MT',
+                    'ฝั่ง WH รัน cron_auto_import.php นำข้อมูลเข้าตาราง daily_orders พร้อมแพ็กสินค้าทันที'
+                ]
+            },
+            {
+                id: 'bot-trackingdrop',
+                order: 13,
+                name: 'BOT TrackingDrop (COPY & CUT)',
+                catKey: 'ops',
+                catLabel: 'คลัง, ขนส่ง & ฝ่ายขาย',
+                groupType: 'Logistics Suite',
+                groupBadge: 'bg-amber-100 text-amber-800 border-amber-200',
+                icon: 'truck-electric',
+                schedule: 'ตามรอบรับคืน / Task Scheduler',
+                frequency: 'ตามรอบ / ต่อเนื่อง',
+                runMethod: 'TrackingDrop_COPY.exe & TrackingDrop_CUT.exe',
+                department: 'คลังรับคืน / Sale Support — จัดการไฟล์ Return 6 ขนส่ง',
+                tech: 'Python 3 / PyInstaller (Dynamic Couriers via config.ini)',
+                location: 'C:\\Users\\it\\Documents\\BOT TrackingDrop\\ (TrackingDrop_COPY.exe / TrackingDrop_CUT.exe)',
+                source: '\\\\MR24-NAS\\Department\\Sales Support\\1.Return\\&lt;ชื่อขนส่ง&gt; (FLASH, J&T, KEX, LEX, SPX, ไปรษณีย์ไทย)',
+                filters: [
+                    'ค้นหาไฟล์ .xlsx ในทุกโฟลเดอร์ย่อย (rglob) ของทั้ง 6 บริษัทขนส่ง',
+                    'โหมด COPY: คัดลอกโดยไม่ลบต้นฉบับ (อิงค่า overwrite ใน config.ini)',
+                    'โหมด CUT (MOVE): ลบไฟล์เดิมปลายทาง (unlink) แล้วตัดย้ายไฟล์เข้าแทนที่ให้ต้นทางว่าง'
+                ],
+                destination: '\\\\192.168.100.6\\BOT Retrun\\&lt;ชื่อขนส่ง&gt;\\',
+                postProcess: 'Sync Logs ไปที่ \\\\192.168.100.6\\d\\TrackingDrop logs + เก็บสถิติ JSON 30 วัน (history_copy/move.json) ส่งสรุป 7 วันเข้า Telegram',
+                steps: [
+                    'สแกนไฟล์ .xlsx ของ 6 ขนส่ง (FLASH, J&T, KEX, LEX, SPX, Thailand Post) บน MR24-NAS',
+                    'คัดลอก (COPY) หรือย้าย (CUT) ไปยัง Server ปลายทางโดยรักษาโครงสร้างโฟลเดอร์ย่อย',
+                    'บันทึกประวัติสถิติย้อนหลัง 30 วันลง history_copy.json / history_move.json',
+                    'ซิงค์ไฟล์ Log และ JSON ไปสำรองที่ \\\\192.168.100.6\\d\\TrackingDrop logs',
+                    'ส่งสรุปยอดไฟล์ย้อนหลัง 7 วันเข้ากลุ่ม Telegram แบบ Real-time'
+                ]
+            },
+            {
+                id: 'bot-onecall',
+                order: 14,
+                name: 'BOT_OneCallVoiceRecord (DTAC All-in-One)',
+                catKey: 'infra',
+                catLabel: 'เสียง & IT Monitor/CCTV',
+                groupType: 'Daily Shift',
+                groupBadge: 'bg-rose-100 text-rose-800 border-rose-200',
+                icon: 'headphones',
+                schedule: '17:30 - 18:00 น. (ช่วงเย็น)',
+                frequency: 'วันละ 1 รอบ',
+                runMethod: 'รันหลังทีมวางสายปิดกะ (DTAC_BOT_ALL.exe / .bat)',
+                department: 'ฝ่ายขาย / Telesale / CS — ดาวน์โหลดเสียงบันทึกการโทร',
+                tech: 'Python / PyInstaller & Playwright (Fault-Tolerant Dual Account)',
+                location: 'D:\\BOT_MR24\\BOT_OneCallVoiceRecord\\BOT_OneCallVoiceRecord.bat (DTAC_BOT_ALL.exe)',
+                source: 'Web Portal dtac OneCall (onecallvoicerecord.dtac.co.th) 2 บัญชี: บัญชี 1 CS (+66626511269) & บัญชี 2 TELESALE (+66990543999)',
+                filters: [
+                    'ติดตามวันที่โหลดล่าสุดแยกบัญชีใน last_downloaded_date_CS.txt และ _TELESALE.txt (รองรับโหลดย้อนหลัง)',
+                    'ช่วงเวลาค้นหา: 23:59:59 วันก่อนหน้า ถึง 23:59:59 วันเป้าหมาย',
+                    'Fault Isolation: หากบัญชีใดพัง จะแจ้ง Telegram แล้วข้ามไปทำอีกบัญชีต่อทันที'
+                ],
+                destination: 'CS: \\\\192.168.100.100\\Department\\Sales Support\\Record-DTAC\\CS\\ | TELESALE: ...\\Record-DTAC\\TELESALE\\',
+                postProcess: 'แตกไฟล์ .zip เป็นไฟล์เสียงจริง, ลบไฟล์ .zip ทิ้ง และลบไฟล์เสียงเก่าเกิน 6 เดือนอัตโนมัติ (PDPA Retention)',
+                steps: [
+                    'ตรวจสอบวันที่โหลดสำเร็จล่าสุดจากไฟล์ Tracking ของบัญชี CS และ TELESALE',
+                    'ล็อกอิน dtac OneCall ทีละบัญชี (รัน CS ก่อนแล้วต่อด้วย TELESALE แบบแยกอิสระ)',
+                    'Export query results และดาวน์โหลดไฟล์เสียง .zip มาแตกไฟล์เก็บแยกตามโฟลเดอร์แผนก',
+                    'ลบไฟล์เสียงที่เก่าเกิน 6 เดือนบน Share Storage ตามนโยบาย PDPA',
+                    'อัปเดตวันที่ล่าสุดในไฟล์ Tracking และแจ้งสรุปผลเข้า Telegram'
+                ]
+            },
+            {
+                id: 'bot-daily-job',
+                order: 15,
+                name: 'BOT Daily JOB v2.0.0 (Monitor System & CCTV)',
+                catKey: 'infra',
+                catLabel: 'เสียง & IT Monitor/CCTV',
+                groupType: 'Daily Audit',
+                groupBadge: 'bg-purple-100 text-purple-800 border-purple-200',
+                icon: 'shield-alert',
+                schedule: 'ประจำวัน (Daily IT Audit)',
+                frequency: 'วันละ 1 รอบ (--monitor / --cctv)',
+                runMethod: 'dailyjob.exe (Unified Console / CLI)',
+                department: 'แผนก IT — ตรวจระบบ 46 จุด & กล้อง CCTV 11 NVR (90+ กล้อง)',
+                tech: 'Python + Microsoft Graph API + Selenium + OpenCV/ISAPI/RTSP',
+                location: 'BOT_DailyJOB_v2.0.0\\dailyjob.exe (bots/monitor_bot.py & bots/cctv_bot.py)',
+                source: 'ICMP Ping 35 จุด + Web GET 9 URL + BC Job Queue Errors + Firewall HQ/WH + 11 เครื่องบันทึก Hikvision NVR',
+                filters: [
+                    'Monitor System (46 จุด): ตรวจ Ping, Web, BC Job Queue (User: ADMINBC 1), Firewall HQ & WH',
+                    'CCTV Bot (11 จุด NVR): ดึงภาพ Snapshot Multi-threading ตรวจสอบภาพไม่มืด/ไม่ค้าง แล้วรวมเป็น Video Wall Grid JPEG',
+                    'จุดกล้อง: B23/F2, B22/F2, B20/F2, MKT, AdminSale, 108L, WH59, WH60, WH61 (16CH & 8CH), WH75'
+                ],
+                destination: 'SharePoint Online (https://mrrich24.sharepoint.com/sites/IT-IE) -> DAILY JOB/MonitorSystem/ และ DAILY JOB/Check CCTV/',
+                postProcess: 'อัปเดต Excel CheckList อัตโนมัติ (ü เขียว / û แดง), สำรองภาพ Video Wall รายวัน + รายงาน Telegram',
+                steps: [
+                    'รัน Monitor System ตรวจสอบ 46 จุด (Ping 35, Web 9, BC Job Queue, Firewall)',
+                    'รัน CCTV Bot ดึงภาพ Snapshot ผ่าน ISAPI HTTP / RTSP Fallback จาก 11 NVR',
+                    'ประมวลผลรวมภาพกล้องแต่ละจุดเป็น Video Wall Grid JPEG ลงโฟลเดอร์ temp/{DDMMYY}/',
+                    'เชื่อมต่อ Microsoft Graph API อัปเดตไฟล์ System Monitor CheckList.xlsx และ Check List CCTV.xlsx บน SharePoint',
+                    'ส่งสรุปจำนวนจุด OK/NOTOK และสถานะการอัปโหลด Cloud เข้า Telegram'
+                ]
+            },
+            {
+                id: 'bot-got',
+                order: 16,
+                name: 'BOT_GOT',
+                catKey: 'workstation',
+                catLabel: 'ผู้ช่วยหน้าจอ (Realtime)',
+                groupType: 'Realtime Assistant',
+                groupBadge: 'bg-sky-100 text-sky-800 border-sky-200',
+                icon: 'mouse-pointer-click',
+                schedule: 'ทำงานตลอดเวลา (Realtime)',
+                frequency: 'ต่อเนื่อง (สแกนทุก 0.5 วินาที)',
+                runMethod: 'START_BOT.bat (กด F9 เพื่อเริ่ม / หยุด)',
+                department: 'ปฏิบัติการ / Dev Workstation — กดปุ่ม Submit อัตโนมัติ',
+                tech: 'Python Multi-Scale Template Matching Screen Bot',
+                location: 'D:\\TOOL\\BOT_GOT\\START_BOT.bat',
+                source: 'หน้าจอคอมพิวเตอร์: หน้าต่างถามสิทธิ์ของ Antigravity ("Allow running this command?")',
+                filters: [
+                    'สแกนหน้าจอทุก 0.5 วินาที',
+                    'ค้นหาปุ่มสีน้ำเงิน Submit ด้วยเทคนิค Multi-Scale Template Matching'
+                ],
+                destination: 'คลิกปุ่ม Submit บนหน้าจอให้อัตโนมัติทันที + ส่งเสียง Beep เตือน + เขียน Log',
+                postProcess: 'ควบคุมเปิด/หยุดการทำงานได้ทันทีด้วยคีย์ลัด F9',
+                steps: [
+                    'เปิดบอทผ่าน D:\\TOOL\\BOT_GOT\\START_BOT.bat และกดปุ่ม F9 เพื่อเริ่มทำงาน',
+                    'ระบบเฝ้าสแกนหน้าจอคอมพิวเตอร์ทุกๆ 0.5 วินาทีแบบ Realtime',
+                    'เมื่อตรวจพบหน้าต่างถามสิทธิ์และปุ่มสีน้ำเงิน Submit จะคลิกยืนยันให้อัตโนมัติ',
+                    'ส่งเสียง Beep แจ้งเตือนสั้นๆ และบันทึก Log การทำงาน'
+                ]
+            },
+            {
+                id: 'bot-accept-task',
+                order: 17,
+                name: 'BOT_ACCEPT_TASK',
+                catKey: 'workstation',
+                catLabel: 'ผู้ช่วยหน้าจอ (Realtime)',
+                groupType: 'Realtime Assistant',
+                groupBadge: 'bg-sky-100 text-sky-800 border-sky-200',
+                icon: 'check-square',
+                schedule: 'ทำงานตลอดเวลา (Realtime)',
+                frequency: 'ต่อเนื่อง (สแกนทุก 1 วินาที)',
+                runMethod: 'START_ACCEPT_TASK.bat (กด F10 เพื่อเริ่ม / หยุด)',
+                department: 'ปฏิบัติการ / Dev Workstation — สลับห้องกดรับงาน Proceed',
+                tech: 'Python UI Visual Recognition Screen Bot',
+                location: 'D:\\TOOL\\BOT_GOT\\START_ACCEPT_TASK.bat',
+                source: 'หน้าจอคอมพิวเตอร์: แถบ Projects Sidebar ด้านซ้ายของหน้าต่างงาน',
+                filters: [
+                    'สแกน Sidebar ด้านซ้ายทุก 1 วินาที',
+                    'ค้นหาไอคอนโฟลเดอร์ที่มี "จุดสีฟ้า" (Notification Badge) และปุ่ม Proceed / รับงาน'
+                ],
+                destination: 'คลิกสลับห้องโปรเจกต์ที่มีแจ้งเตือน และคลิกปุ่ม Proceed เพื่อรับงานต่อเนื่อง',
+                postProcess: 'ควบคุมเปิด/หยุดการทำงานได้ทันทีด้วยคีย์ลัด F10',
+                steps: [
+                    'เปิดบอทผ่าน D:\\TOOL\\BOT_GOT\\START_ACCEPT_TASK.bat และกด F10 เพื่อเริ่มทำงาน',
+                    'เฝ้าสแกนแถบ Projects Sidebar ด้านซ้ายทุกๆ 1 วินาที',
+                    'เมื่อพบไอคอนโฟลเดอร์มีจุดสีฟ้าแจ้งเตือน บอทจะคลิกสลับเข้าไปในห้องโปรเจกต์นั้น',
+                    'ตรวจหาและคลิกปุ่ม Proceed / รับงานให้อัตโนมัติเพื่อให้งานดำเนินต่อไม่สะดุด'
+                ]
+            }
+        ];
+
+        const botTimelineItems = [
+            { time: '00:05 น.', title: 'BOT_JST_Return', desc: 'รันซ้ำทุก 1 ชั่วโมง ที่นาทีที่ :05 ตลอด 24 ชม. (Aftersale / คืนสินค้า)', color: 'bg-rose-500', badge: 'ทุก 1 ชม.' },
+            { time: '08:00 - 08:30 น.', title: 'BOT_BC_Shipping', desc: 'ดึงค่าขนส่งย้อนหลัง 14 วันจาก Business Central Page 516 ก่อนเริ่มงาน', color: 'bg-blue-500', badge: 'DailyWEB' },
+            { time: '08:00 - 08:45 น.', title: 'BOT_NEXTRICH', desc: 'ดึงคำสั่งซื้อเมื่อวานจาก JST ERP เข้าเว็บ salesupport', color: 'bg-teal-500', badge: 'DailyWEB' },
+            { time: '08:55 น.', title: 'BOT Outbound Delivery Backlog', desc: 'ดึงออเดอร์สะสมทั้งหมดจาก JST ERP (ลบไฟล์เก่า > 15 วัน)', color: 'bg-amber-500', badge: 'Fixed Task' },
+            { time: '09:00 - 10:00 น.', title: 'Posted Sales Invoice (09:00) & SaleOrderOutbound (09:10)', desc: 'ดึง Invoice Backlog และคำสั่งขายจาก Business Central Cloud', color: 'bg-indigo-500', badge: 'Daily Shift' },
+            { time: '09:00 น. / 17:30 น.', title: 'BOT_Stock', desc: 'อัปเดตสต็อกคงเหลือเปิดกะเช้า (09:00) และสรุปปิดกะเย็น (17:30)', color: 'bg-emerald-500', badge: 'วันละ 2 รอบ' },
+            { time: '10:00 น. / 14:00 น.', title: 'BOT_JST_Packing', desc: 'ดึงบิลรอจัดส่ง 35 คอลัมน์ตามรอบตัดกะแพ็กของเช้า-บ่าย เข้า D:\\MT', color: 'bg-green-600', badge: 'วันละ 2 รอบ' },
+            { time: '13:00 - 15:00 น.', title: 'BOT_NEXTRICH_Raconcile ⭐', desc: 'ดึงออเดอร์ "รอดึงข้อมูลขนส่ง" + "สินค้าหมด" ไปกระทบยอด Reconcile', color: 'bg-violet-600', badge: 'Daily Shift' },
+            { time: '16:00 - 17:00 น.', title: 'BOT_INPUTSTOCK', desc: 'สรุปใบรับสินค้าเข้าคลัง 59, 61, 75 ประจำวันส่ง Planning & Sale Support', color: 'bg-purple-500', badge: 'EveryHour' },
+            { time: '17:30 - 18:00 น.', title: 'BOT_OneCallVoiceRecord', desc: 'ดึงไฟล์เสียง dtac OneCall ทั้งบัญชี CS และ TELESALE หลังปิดกะ', color: 'bg-pink-600', badge: 'PDPA 6 ด.' },
+            { time: '19:00 น.', title: 'COD Receipt Bot v16', desc: 'นำเข้ายอดเงิน COD (MR / PP9) เข้าสมุดรายวันรับเงิน BC (Monitor 19:10 น.)', color: 'bg-amber-600', badge: 'Fixed Task' },
+            { time: '22:00 น.', title: 'BusinessCentralBot (AR BC Bot)', desc: 'ดึงยอดลูกหนี้คงค้าง AR จาก BC Page 25 เข้า Dashboard ตอน 22:30 น.', color: 'bg-brand-700', badge: 'Fixed Task' },
+            { time: 'ประจำวัน (IT Audit)', title: 'BOT Daily JOB v2.0.0 & TrackingDrop', desc: 'ตรวจสุขภาพ 46 ระบบ + CCTV 11 จุดขึ้น SharePoint และย้ายไฟล์คืน 6 ขนส่ง', color: 'bg-slate-600', badge: 'Audit & NAS' },
+            { time: 'ตลอดเวลา (Realtime)', title: 'BOT_GOT (0.5s / F9) & BOT_ACCEPT_TASK (1s / F10)', desc: 'ผู้ช่วยบนหน้าจอ คอยกด Submit และสลับห้องรับงาน Proceed อัตโนมัติ', color: 'bg-sky-500', badge: 'Realtime' }
+        ];
+
+        // BOT Hub State
+        let botSearchQuery = '';
+        let botCurrentCategory = 'all';
+        let botViewMode = 'cards'; // 'cards' or 'schedule'
+        let expandedBots = new Set();
+
+        function initBotHub() {
+            renderBotCategoryPills();
+            renderBotCards();
+            renderBotScheduleView();
+        }
+
+        function escapeBotHTML(str) {
+            return String(str)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;');
+        }
+
+        function renderBotCategoryPills() {
+            const container = document.getElementById('bot-category-pills');
+            if (!container) return;
+            container.innerHTML = botCategories.map(cat => {
+                const isActive = botCurrentCategory === cat.id;
+                const count = cat.id === 'all' ? botsData.length : botsData.filter(b => b.catKey === cat.id).length;
+                const activeCls = isActive
+                    ? 'bg-violet-700 text-white shadow-sm font-semibold'
+                    : 'bg-white text-slate-600 hover:bg-violet-50 border border-slate-200 font-medium';
+                const badgeCls = isActive ? 'bg-violet-800 text-violet-100' : 'bg-slate-100 text-slate-500';
+                return `
+                    <button onclick="setBotCategory('${cat.id}')"
+                        class="px-3 py-1.5 rounded-xl text-xs whitespace-nowrap transition-all flex items-center gap-1.5 shrink-0 ${activeCls}">
+                        <i data-lucide="${cat.icon}" class="w-3.5 h-3.5"></i>
+                        <span>${cat.label}</span>
+                        <span class="text-[10px] px-1.5 py-0.5 rounded-full ${badgeCls}">${count}</span>
+                    </button>
+                `;
+            }).join('');
+            lucide.createIcons();
+        }
+
+        function setBotCategory(catId) {
+            botCurrentCategory = catId;
+            if (botViewMode !== 'cards') setBotViewMode('cards');
+            renderBotCategoryPills();
+            renderBotCards();
+        }
+
+        function handleBotSearch() {
+            const input = document.getElementById('bot-search-input');
+            const clearBtn = document.getElementById('clear-bot-search');
+            botSearchQuery = (input ? input.value : '').trim().toLowerCase();
+            if (clearBtn) {
+                clearBtn.classList.toggle('hidden', botSearchQuery.length === 0);
+            }
+            if (botViewMode === 'cards') {
+                renderBotCards();
+            } else {
+                renderBotScheduleView();
+            }
+        }
+
+        function clearBotSearch() {
+            const input = document.getElementById('bot-search-input');
+            if (input) input.value = '';
+            handleBotSearch();
+        }
+
+        function setBotViewMode(mode) {
+            botViewMode = mode;
+            const cardsView = document.getElementById('bot-cards-view');
+            const scheduleView = document.getElementById('bot-schedule-view');
+            const cardsBtn = document.getElementById('bot-view-cards-btn');
+            const scheduleBtn = document.getElementById('bot-view-schedule-btn');
+            const pills = document.getElementById('bot-category-pills');
+            const toggleAllBtn = document.getElementById('toggle-all-bots-btn');
+
+            if (mode === 'cards') {
+                cardsView.classList.remove('hidden');
+                scheduleView.classList.add('hidden');
+                pills.classList.remove('hidden');
+                if (toggleAllBtn) toggleAllBtn.classList.remove('hidden');
+                cardsBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-violet-900 shadow-sm transition flex items-center gap-1.5';
+                scheduleBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition flex items-center gap-1.5';
+                renderBotCards();
+            } else {
+                cardsView.classList.add('hidden');
+                scheduleView.classList.remove('hidden');
+                pills.classList.add('hidden');
+                if (toggleAllBtn) toggleAllBtn.classList.add('hidden');
+                scheduleBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-violet-900 shadow-sm transition flex items-center gap-1.5';
+                cardsBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition flex items-center gap-1.5';
+                renderBotScheduleView();
+            }
+            lucide.createIcons();
+        }
+
+        function toggleBotDetails(botId) {
+            if (expandedBots.has(botId)) {
+                expandedBots.delete(botId);
+            } else {
+                expandedBots.add(botId);
+            }
+            renderBotCards();
+        }
+
+        function toggleAllBotDetails() {
+            const btn = document.getElementById('toggle-all-bots-btn');
+            const filtered = getFilteredBots();
+            const allExpanded = filtered.length > 0 && filtered.every(b => expandedBots.has(b.id));
+            if (allExpanded) {
+                expandedBots.clear();
+                if (btn) btn.innerHTML = '<i data-lucide="chevrons-down" class="w-3.5 h-3.5"></i><span class="hidden md:inline">ขยายทั้งหมด</span>';
+            } else {
+                filtered.forEach(b => expandedBots.add(b.id));
+                if (btn) btn.innerHTML = '<i data-lucide="chevrons-up" class="w-3.5 h-3.5"></i><span class="hidden md:inline">ย่อทั้งหมด</span>';
+            }
+            renderBotCards();
+        }
+
+        function getFilteredBots() {
+            return botsData.filter(bot => {
+                const matchCat = botCurrentCategory === 'all' || bot.catKey === botCurrentCategory;
+                if (!botSearchQuery) return matchCat;
+                const haystack = [
+                    bot.name, bot.catLabel, bot.groupType, bot.schedule, bot.frequency,
+                    bot.runMethod, bot.department, bot.tech, bot.location, bot.source,
+                    bot.destination, bot.postProcess, ...(bot.filters || []), ...(bot.steps || [])
+                ].join(' ').toLowerCase();
+                return matchCat && haystack.includes(botSearchQuery);
+            });
+        }
+
+        function copyBotPath(text, event) {
+            if (event) event.stopPropagation();
+            copyToClipboard(text, event);
+        }
+
+        function renderBotCards() {
+            const container = document.getElementById('bot-cards-view');
+            if (!container) return;
+            const filtered = getFilteredBots();
+
+            if (filtered.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-12 bg-slate-50 rounded-2xl border border-dashed border-slate-300">
+                        <i data-lucide="bot" class="w-10 h-10 text-slate-400 mx-auto mb-2"></i>
+                        <p class="text-sm font-semibold text-slate-700">ไม่พบข้อมูลบอทที่ตรงกับคำค้นหา "${escapeBotHTML(botSearchQuery)}"</p>
+                        <button onclick="clearBotSearch()" class="mt-3 px-4 py-1.5 bg-violet-600 text-white rounded-lg text-xs font-semibold hover:bg-violet-700 transition">ล้างการค้นหา</button>
+                    </div>
+                `;
+                lucide.createIcons();
+                return;
+            }
+
+            container.innerHTML = filtered.map(bot => {
+                const isExpanded = expandedBots.has(bot.id);
+                const destRaw = bot.destination.replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+                return `
+                    <div class="bg-white border ${isExpanded ? 'border-violet-300 shadow-md ring-1 ring-violet-100' : 'border-slate-200/90 hover:border-violet-300'} rounded-2xl overflow-hidden transition-all duration-200">
+                        <!-- Card Summary Header (Clickable) -->
+                        <div onclick="toggleBotDetails('${bot.id}')" class="p-4 cursor-pointer flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-violet-50/30 transition">
+                            <div class="flex items-start space-x-3.5 min-w-0">
+                                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-violet-600 to-indigo-600 text-white flex items-center justify-center shrink-0 shadow-sm mt-0.5">
+                                    <i data-lucide="${bot.icon}" class="w-5 h-5"></i>
+                                </div>
+                                <div class="min-w-0 flex-1">
+                                    <div class="flex flex-wrap items-center gap-1.5 mb-1">
+                                        <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-slate-100 text-slate-600">#${bot.order}</span>
+                                        <h4 class="font-bold text-slate-900 text-sm font-heading">${escapeBotHTML(bot.name)}</h4>
+                                        <span class="text-[10px] px-2 py-0.5 rounded-full font-semibold border ${bot.groupBadge}">${escapeBotHTML(bot.groupType)}</span>
+                                    </div>
+                                    <p class="text-xs text-slate-600">${escapeBotHTML(bot.department)}</p>
+                                    <div class="flex flex-wrap items-center gap-2 mt-2 text-[11px]">
+                                        <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-amber-50 text-amber-800 border border-amber-200/70 font-medium">
+                                            <i data-lucide="clock" class="w-3 h-3"></i>
+                                            ${escapeBotHTML(bot.schedule)}
+                                        </span>
+                                        <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-800 border border-emerald-200/70 font-medium">
+                                            <i data-lucide="repeat" class="w-3 h-3"></i>
+                                            ${escapeBotHTML(bot.frequency)}
+                                        </span>
+                                        <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-slate-100 text-slate-700 font-medium">
+                                            <i data-lucide="terminal" class="w-3 h-3"></i>
+                                            ${escapeBotHTML(bot.runMethod)}
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-end shrink-0">
+                                <span class="inline-flex items-center gap-1 text-xs font-semibold px-3 py-1.5 rounded-xl ${isExpanded ? 'bg-violet-600 text-white' : 'bg-violet-50 text-violet-700 hover:bg-violet-100'} transition">
+                                    <span>${isExpanded ? 'ซ่อนรายละเอียด' : 'ดูขั้นตอน & Path'}</span>
+                                    <i data-lucide="${isExpanded ? 'chevron-up' : 'chevron-down'}" class="w-3.5 h-3.5"></i>
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Collapsible Full Details Drawer -->
+                        <div class="${isExpanded ? 'block' : 'hidden'} border-t border-slate-100 bg-slate-50/70 p-4 space-y-3 text-xs tab-fade-in">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                                <!-- Left Col: Source & Filters -->
+                                <div class="space-y-2.5">
+                                    <div class="bg-white p-3 rounded-xl border border-slate-200/80">
+                                        <div class="font-bold text-slate-800 mb-1 flex items-center gap-1.5">
+                                            <i data-lucide="globe" class="w-3.5 h-3.5 text-violet-600"></i>
+                                            <span>แหล่งข้อมูลต้นทาง (Source)</span>
+                                        </div>
+                                        <p class="text-slate-600 leading-relaxed break-words">${bot.source}</p>
+                                    </div>
+
+                                    <div class="bg-white p-3 rounded-xl border border-slate-200/80">
+                                        <div class="font-bold text-slate-800 mb-1 flex items-center gap-1.5">
+                                            <i data-lucide="filter" class="w-3.5 h-3.5 text-amber-600"></i>
+                                            <span>การฟิลเตอร์ / เงื่อนไขกรองข้อมูล</span>
+                                        </div>
+                                        <ul class="space-y-1 text-slate-600 list-disc list-inside">
+                                            ${bot.filters.map(f => `<li>${escapeBotHTML(f)}</li>`).join('')}
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <!-- Right Col: Destination & Storage Location -->
+                                <div class="space-y-2.5">
+                                    <div class="bg-white p-3 rounded-xl border border-slate-200/80">
+                                        <div class="flex items-center justify-between gap-2 mb-1">
+                                            <span class="font-bold text-slate-800 flex items-center gap-1.5">
+                                                <i data-lucide="folder-output" class="w-3.5 h-3.5 text-emerald-600"></i>
+                                                <span>ไฟล์ & ปลายทางจัดเก็บ (Destination)</span>
+                                            </span>
+                                            <button onclick="copyBotPath(this.dataset.path, event)" data-path="${escapeBotHTML(destRaw)}"
+                                                class="text-[11px] px-2 py-0.5 rounded bg-emerald-50 hover:bg-emerald-100 text-emerald-700 font-semibold transition flex items-center gap-1 shrink-0"
+                                                title="คัดลอก Path ปลายทาง">
+                                                <i data-lucide="copy" class="w-3 h-3"></i>
+                                                <span>คัดลอก</span>
+                                            </button>
+                                        </div>
+                                        <p class="font-mono text-[11px] bg-slate-900 text-emerald-300 p-2 rounded-lg break-all select-all">${bot.destination}</p>
+                                        <p class="text-slate-600 mt-1.5 leading-relaxed"><strong>ต่อยอด / แจ้งเตือน:</strong> ${escapeBotHTML(bot.postProcess)}</p>
+                                    </div>
+
+                                    <div class="bg-white p-3 rounded-xl border border-slate-200/80">
+                                        <div class="font-bold text-slate-800 mb-1 flex items-center gap-1.5">
+                                            <i data-lucide="hard-drive" class="w-3.5 h-3.5 text-blue-600"></i>
+                                            <span>ที่เก็บบอท & เทคโนโลยี (${escapeBotHTML(bot.tech)})</span>
+                                        </div>
+                                        <p class="font-mono text-[11px] text-slate-700 bg-slate-100 p-2 rounded-lg break-all select-all">${escapeBotHTML(bot.location)}</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Step-by-Step Workflow -->
+                            <div class="bg-white p-3.5 rounded-xl border border-violet-200/70">
+                                <div class="font-bold text-violet-900 mb-2 flex items-center gap-1.5">
+                                    <i data-lucide="list-ordered" class="w-4 h-4 text-violet-600"></i>
+                                    <span>ขั้นตอนการทำงาน (Step-by-Step)</span>
+                                </div>
+                                <ol class="space-y-1.5 text-slate-700">
+                                    ${bot.steps.map((step, i) => `
+                                        <li class="flex items-start gap-2">
+                                            <span class="w-5 h-5 rounded-full bg-violet-100 text-violet-800 font-bold text-[10px] flex items-center justify-center shrink-0 mt-0.5">${i + 1}</span>
+                                            <span class="leading-relaxed">${escapeBotHTML(step)}</span>
+                                        </li>
+                                    `).join('')}
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+            lucide.createIcons();
+        }
+
+        function renderBotScheduleView() {
+            const container = document.getElementById('bot-schedule-view');
+            if (!container) return;
+
+            const filteredSchedule = botsData.filter(bot => {
+                if (!botSearchQuery) return true;
+                const haystack = [bot.name, bot.schedule, bot.frequency, bot.runMethod, bot.department, bot.groupType].join(' ').toLowerCase();
+                return haystack.includes(botSearchQuery);
+            });
+
+            container.innerHTML = `
+                <!-- 3 Execution Patterns Summary -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
+                    <div class="bg-violet-50/80 border border-violet-200 rounded-2xl p-3.5">
+                        <div class="font-bold text-violet-900 mb-1 flex items-center gap-1.5">
+                            <i data-lucide="calendar-clock" class="w-4 h-4 text-violet-600"></i>
+                            <span>1. Fixed Scheduled Tasks (4 บอท)</span>
+                        </div>
+                        <p class="text-slate-600 leading-relaxed">รันตรงเวลาเป๊ะทุกวันผ่าน Task Scheduler: <strong>BOT_JST_Return</strong> (:05 ทุกชม.), <strong>Outbound Backlog</strong> (08:55), <strong>COD Receipt v16</strong> (19:00), <strong>BusinessCentralBot</strong> (22:00)</p>
+                    </div>
+                    <div class="bg-emerald-50/80 border border-emerald-200 rounded-2xl p-3.5">
+                        <div class="font-bold text-emerald-900 mb-1 flex items-center gap-1.5">
+                            <i data-lucide="sunrise" class="w-4 h-4 text-emerald-600"></i>
+                            <span>2. Daily Shifts & Suites (11 บอท/ระบบ)</span>
+                        </div>
+                        <p class="text-slate-600 leading-relaxed">รันตามกะงานเช้า-บ่าย-เย็น: <strong>DailyWEB</strong> (Shipping, NEXTRICH), <strong>EveryHour</strong> (Packing, Stock, INPUTSTOCK), <strong>Reconcile</strong>, <strong>OneCall</strong>, <strong>TrackingDrop</strong> และ <strong>DailyJOB v2</strong></p>
+                    </div>
+                    <div class="bg-sky-50/80 border border-sky-200 rounded-2xl p-3.5">
+                        <div class="font-bold text-sky-900 mb-1 flex items-center gap-1.5">
+                            <i data-lucide="monitor-play" class="w-4 h-4 text-sky-600"></i>
+                            <span>3. Realtime Assistants (2 บอท)</span>
+                        </div>
+                        <p class="text-slate-600 leading-relaxed">ทำงานเบื้องหลังตลอดเวลา: <strong>BOT_GOT</strong> (สแกนทุก 0.5s กด Submit / คีย์ลัด F9) และ <strong>BOT_ACCEPT_TASK</strong> (สแกนทุก 1s สลับห้องกด Proceed / คีย์ลัด F10)</p>
+                    </div>
+                </div>
+
+                <!-- 24-Hour Schedule Timeline -->
+                <div class="bg-white border border-slate-200/90 rounded-2xl p-4 sm:p-5">
+                    <h4 class="font-bold text-slate-900 text-sm font-heading mb-3 flex items-center gap-2">
+                        <i data-lucide="clock" class="w-4 h-4 text-violet-600"></i>
+                        <span>ไทม์ไลน์การทำงานตลอดวัน (24-Hour Schedule Timeline)</span>
+                    </h4>
+                    <div class="relative pl-5 border-l-2 border-violet-200 space-y-3 text-xs">
+                        ${botTimelineItems.map(item => `
+                            <div class="relative">
+                                <span class="w-3 h-3 rounded-full ${item.color} ring-4 ring-white absolute -left-[27px] top-1"></span>
+                                <div class="flex flex-wrap items-baseline gap-2">
+                                    <span class="font-mono font-bold text-violet-800 bg-violet-50 px-2 py-0.5 rounded-md border border-violet-100">${escapeBotHTML(item.time)}</span>
+                                    <span class="font-bold text-slate-900">${escapeBotHTML(item.title)}</span>
+                                    <span class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-slate-100 text-slate-600">${escapeBotHTML(item.badge)}</span>
+                                </div>
+                                <p class="text-slate-600 mt-0.5">${escapeBotHTML(item.desc)}</p>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+
+                <!-- Master Schedule Table -->
+                <div class="bg-white border border-slate-200/90 rounded-2xl overflow-hidden">
+                    <div class="px-4 py-3 bg-slate-50 border-b border-slate-200 flex items-center justify-between">
+                        <h4 class="font-bold text-slate-900 text-sm font-heading flex items-center gap-2">
+                            <i data-lucide="table" class="w-4 h-4 text-emerald-600"></i>
+                            <span>ตารางสรุปเวลาทำงานของบอททั้งหมด (Master Schedule Table)</span>
+                        </h4>
+                        <span class="text-[11px] font-semibold text-slate-500">${filteredSchedule.length} รายการ</span>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left text-xs border-collapse">
+                            <thead class="bg-slate-100/80 text-slate-700 font-heading">
+                                <tr>
+                                    <th class="p-2.5 border-b border-slate-200 text-center w-10">#</th>
+                                    <th class="p-2.5 border-b border-slate-200">ชื่อ BOT</th>
+                                    <th class="p-2.5 border-b border-slate-200">เวลาทำงาน / ช่วงเวลารัน</th>
+                                    <th class="p-2.5 border-b border-slate-200">ความถี่</th>
+                                    <th class="p-2.5 border-b border-slate-200">รูปแบบการสั่งรัน</th>
+                                    <th class="p-2.5 border-b border-slate-200">แผนก / วัตถุประสงค์</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-100 text-slate-600">
+                                ${filteredSchedule.map(b => `
+                                    <tr class="hover:bg-violet-50/40 transition cursor-pointer" onclick="setBotViewMode('cards'); if(!expandedBots.has('${b.id}')) toggleBotDetails('${b.id}');">
+                                        <td class="p-2.5 text-center font-semibold text-slate-500">${b.order}</td>
+                                        <td class="p-2.5 font-bold text-violet-900 whitespace-nowrap">${escapeBotHTML(b.name)}</td>
+                                        <td class="p-2.5 font-medium text-amber-800 whitespace-nowrap">${escapeBotHTML(b.schedule)}</td>
+                                        <td class="p-2.5 whitespace-nowrap">${escapeBotHTML(b.frequency)}</td>
+                                        <td class="p-2.5">${escapeBotHTML(b.runMethod)}</td>
+                                        <td class="p-2.5">${escapeBotHTML(b.department)}</td>
+                                    </tr>
+                                `).join('')}
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            `;
+            lucide.createIcons();
+        }
+
         // Modal Helpers
         function toggleInfoModal() {
             const modal = document.getElementById('info-modal');
@@ -1486,6 +2492,8 @@
                 modal.classList.remove('hidden');
                 modal.classList.add('modal-backdrop-anim');
                 card.classList.add('modal-card-anim');
+                renderBotCategoryPills();
+                renderBotCards();
             } else {
                 modal.classList.add('hidden');
                 modal.classList.remove('modal-backdrop-anim');
