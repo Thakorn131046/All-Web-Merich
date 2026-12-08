@@ -39,17 +39,17 @@
                     },
                     colors: {
                         brand: {
-                            50: '#FFF8CF',
-                            100: '#FBE6C2',
-                            200: '#E1F2D3',
-                            300: '#B2E09A',
-                            400: '#76C457',
-                            500: '#54A733',
-                            600: '#2A7C13',
-                            700: '#2A7C13',
-                            800: '#1F5F0D',
-                            900: '#164509',
-                            950: '#0D2B05',
+                            50: '#FFFFFF',
+                            100: '#E8F5E9',
+                            200: '#C8E6C9',
+                            300: '#A5D6A7',
+                            400: '#81C784',
+                            500: '#66BB6A',
+                            600: '#43A047',
+                            700: '#2E7D32',
+                            800: '#1B5E20',
+                            900: '#1B5E20',
+                            950: '#0D3B10',
                         }
                     }
                 }
@@ -58,18 +58,18 @@
     </script>
     <style>
         :root {
-            --nm-green: #2A7C13;
-            --nm-green-bright: #76C457;
-            --nm-cream: #FFF8CF;
-            --nm-sand: #FBE6C2;
-            --nm-canvas: #FBF0CC;
+            --nm-bg: #E8F5E9;
+            --nm-pastel: #A5D6A7;
+            --nm-accent: #66BB6A;
+            --nm-deep: #1B5E20;
+            --nm-white: #FFFFFF;
         }
 
         body {
             font-family: 'Sarabun', sans-serif;
-            background: linear-gradient(155deg, #FFF8CF 0%, #FCF0CE 48%, #FBE6C2 100%);
+            background: linear-gradient(155deg, #F3FAF4 0%, #E8F5E9 52%, #DFEFE1 100%);
             background-attachment: fixed;
-            color: #1A3A10;
+            color: #1B5E20;
         }
 
         h1,
@@ -82,124 +82,124 @@
             font-family: 'Prompt', sans-serif;
         }
 
-        /* Custom Scrollbar (Organic Neumorphic Cream & Green) */
+        /* Custom Scrollbar (Mint & Forest Neumorphic) */
         ::-webkit-scrollbar {
             width: 8px;
             height: 8px;
         }
 
         ::-webkit-scrollbar-track {
-            background: #FBE6C2;
+            background: #E8F5E9;
         }
 
         ::-webkit-scrollbar-thumb {
-            background: #76C457;
+            background: #A5D6A7;
             border-radius: 999px;
-            border: 2px solid #FBE6C2;
+            border: 2px solid #E8F5E9;
         }
 
         ::-webkit-scrollbar-thumb:hover {
-            background: #2A7C13;
+            background: #66BB6A;
         }
 
         .green-gradient-bg {
-            background: linear-gradient(135deg, #2A7C13 0%, #489C2B 55%, #76C457 100%);
+            background: linear-gradient(135deg, #1B5E20 0%, #2E7D32 52%, #66BB6A 100%);
         }
 
-        /* Minimal Soft Neumorphism Surface System */
+        /* Unified Pure Mint-White Minimal Neumorphism System */
         .neu-header {
-            background: rgba(255, 248, 207, 0.85);
+            background: rgba(255, 255, 255, 0.86);
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.65);
-            box-shadow: 0 8px 24px -6px rgba(182, 147, 88, 0.22);
+            border-bottom: 1px solid rgba(165, 214, 167, 0.45);
+            box-shadow: 0 8px 24px -8px rgba(27, 94, 32, 0.10);
         }
 
         .neu-card {
-            background: linear-gradient(145deg, #FFF8CF 0%, #FBE6C2 100%);
-            border: 1px solid rgba(255, 255, 255, 0.68);
+            background: linear-gradient(145deg, #FFFFFF 0%, #F2F9F3 58%, #E8F5E9 100%);
+            border: 1px solid rgba(255, 255, 255, 0.92);
             box-shadow:
-                7px 7px 16px rgba(186, 150, 92, 0.28),
-                -7px -7px 16px rgba(255, 254, 244, 0.88);
+                7px 7px 18px rgba(154, 198, 157, 0.34),
+                -7px -7px 18px rgba(255, 255, 255, 0.96);
         }
 
         .neu-card-flat {
-            background: #FCF1CE;
-            border: 1px solid rgba(255, 255, 255, 0.62);
+            background: #FFFFFF;
+            border: 1px solid rgba(165, 214, 167, 0.45);
             box-shadow:
-                6px 6px 14px rgba(186, 150, 92, 0.25),
-                -6px -6px 14px rgba(255, 254, 242, 0.85);
+                4px 4px 10px rgba(154, 198, 157, 0.28),
+                -4px -4px 10px rgba(255, 255, 255, 0.96);
         }
 
         .neu-inset {
-            background: #F9E3BA;
-            border: 1px solid rgba(255, 255, 255, 0.45);
+            background: #E1F1E3;
+            border: 1px solid rgba(165, 214, 167, 0.48);
             box-shadow:
-                inset 4px 4px 9px rgba(178, 142, 84, 0.30),
-                inset -4px -4px 9px rgba(255, 252, 236, 0.85);
+                inset 4px 4px 9px rgba(146, 191, 149, 0.38),
+                inset -4px -4px 9px rgba(255, 255, 255, 0.94);
         }
 
         .neu-inset-soft {
-            background: rgba(251, 230, 194, 0.72);
-            border: 1px solid rgba(255, 255, 255, 0.5);
+            background: rgba(232, 245, 233, 0.78);
+            border: 1px solid rgba(165, 214, 167, 0.42);
             box-shadow:
-                inset 3px 3px 7px rgba(180, 144, 86, 0.24),
-                inset -3px -3px 7px rgba(255, 253, 240, 0.82);
+                inset 3px 3px 7px rgba(146, 191, 149, 0.28),
+                inset -3px -3px 7px rgba(255, 255, 255, 0.90);
         }
 
         .neu-btn {
-            background: linear-gradient(145deg, #FFF8CF, #FBE6C2);
-            border: 1px solid rgba(255, 255, 255, 0.68);
+            background: linear-gradient(145deg, #FFFFFF, #E8F5E9);
+            border: 1px solid rgba(255, 255, 255, 0.95);
             box-shadow:
-                4px 4px 10px rgba(186, 150, 92, 0.25),
-                -4px -4px 10px rgba(255, 254, 244, 0.88);
+                4px 4px 11px rgba(154, 198, 157, 0.32),
+                -4px -4px 11px rgba(255, 255, 255, 0.96);
             transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
         }
 
         .neu-btn:hover {
             transform: translateY(-1px);
+            border-color: rgba(102, 187, 106, 0.65);
             box-shadow:
-                6px 6px 14px rgba(186, 150, 92, 0.32),
-                -5px -5px 12px rgba(255, 254, 246, 0.94);
-            border-color: rgba(118, 196, 87, 0.55);
+                6px 6px 14px rgba(146, 191, 149, 0.40),
+                -5px -5px 12px rgba(255, 255, 255, 0.98);
         }
 
         .neu-btn:active {
             transform: scale(0.97);
             box-shadow:
-                inset 3px 3px 6px rgba(180, 144, 86, 0.30),
-                inset -3px -3px 6px rgba(255, 253, 240, 0.85);
+                inset 3px 3px 6px rgba(146, 191, 149, 0.35),
+                inset -3px -3px 6px rgba(255, 255, 255, 0.90);
         }
 
         .neu-btn-primary {
-            background: linear-gradient(135deg, #2A7C13 0%, #52A734 55%, #76C457 100%);
-            color: #FFF8CF;
-            border: 1px solid rgba(118, 196, 87, 0.45);
+            background: linear-gradient(135deg, #1B5E20 0%, #2E7D32 52%, #66BB6A 100%);
+            color: #FFFFFF;
+            border: 1px solid rgba(165, 214, 167, 0.45);
             box-shadow:
-                5px 5px 14px rgba(42, 124, 19, 0.28),
-                -4px -4px 10px rgba(255, 254, 242, 0.85);
+                5px 5px 14px rgba(27, 94, 32, 0.24),
+                -4px -4px 10px rgba(255, 255, 255, 0.92);
             transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
         }
 
         .neu-btn-primary:hover {
-            background: linear-gradient(135deg, #236810 0%, #2A7C13 50%, #63B344 100%);
+            background: linear-gradient(135deg, #164D1A 0%, #1B5E20 50%, #55AB59 100%);
             transform: translateY(-1px);
             box-shadow:
-                7px 7px 18px rgba(42, 124, 19, 0.34),
-                -5px -5px 12px rgba(255, 254, 244, 0.92);
+                7px 7px 18px rgba(27, 94, 32, 0.30),
+                -5px -5px 12px rgba(255, 255, 255, 0.96);
         }
 
         .neu-btn-primary:active {
             transform: scale(0.97);
-            box-shadow: inset 3px 3px 8px rgba(13, 43, 5, 0.4);
+            box-shadow: inset 3px 3px 8px rgba(13, 59, 16, 0.45);
         }
 
         .neu-modal {
-            background: linear-gradient(155deg, #FFF9D8 0%, #FCF0CC 50%, #FBE6C2 100%);
-            border: 1.5px solid rgba(255, 255, 255, 0.78);
+            background: linear-gradient(155deg, #FFFFFF 0%, #F2F9F3 52%, #E8F5E9 100%);
+            border: 1.5px solid rgba(255, 255, 255, 0.95);
             box-shadow:
-                18px 18px 42px rgba(115, 92, 52, 0.28),
-                -10px -10px 28px rgba(255, 254, 246, 0.65);
+                16px 16px 38px rgba(27, 94, 32, 0.18),
+                -10px -10px 26px rgba(255, 255, 255, 0.78);
         }
 
         .green-card-hover {
@@ -208,11 +208,11 @@
 
         .green-card-hover:hover {
             transform: translateY(-5px);
-            border-color: rgba(118, 196, 87, 0.65);
+            border-color: rgba(102, 187, 106, 0.65);
             box-shadow:
-                11px 11px 24px rgba(182, 146, 88, 0.36),
-                -9px -9px 20px rgba(255, 254, 246, 0.94),
-                0 10px 22px -8px rgba(42, 124, 19, 0.16);
+                11px 11px 24px rgba(146, 191, 149, 0.42),
+                -9px -9px 20px rgba(255, 255, 255, 0.98),
+                0 10px 22px -8px rgba(27, 94, 32, 0.14);
         }
 
         /* Hide scrollbar for tabs */
@@ -230,12 +230,12 @@
             touch-action: none;
         }
         .drag-over-card {
-            border-color: #2A7C13 !important;
-            background: #FFF8CF !important;
+            border-color: #1B5E20 !important;
+            background: #FFFFFF !important;
             transform: scale(1.02);
             box-shadow:
-                inset 3px 3px 8px rgba(42, 124, 19, 0.18),
-                0 12px 26px -6px rgba(42, 124, 19, 0.25) !important;
+                inset 3px 3px 8px rgba(102, 187, 106, 0.25),
+                0 12px 26px -6px rgba(27, 94, 32, 0.24) !important;
         }
         .dragging-card {
             opacity: 0.45 !important;
@@ -362,17 +362,17 @@
     </style>
 </head>
 
-<body class="h-full text-[#1A3A10] antialiased flex flex-col min-h-screen">
+<body class="h-full text-[#1B5E20] antialiased flex flex-col min-h-screen">
 
     <!-- Notification Toast -->
     <div id="toast"
-        class="fixed bottom-6 right-6 transform translate-y-24 opacity-0 transition-all duration-300 z-50 bg-[#164509] text-[#FFF8CF] px-5 py-3.5 rounded-2xl shadow-[8px_8px_24px_rgba(22,69,9,0.35)] flex items-center space-x-3 border border-[#76C457]/40 pointer-events-none">
-        <div class="w-8 h-8 bg-[#76C457]/25 rounded-xl flex items-center justify-center shrink-0 text-[#76C457]">
+        class="fixed bottom-6 right-6 transform translate-y-24 opacity-0 transition-all duration-300 z-50 bg-[#1B5E20] text-[#FFFFFF] px-5 py-3.5 rounded-2xl shadow-[8px_8px_24px_rgba(27,94,32,0.30)] flex items-center space-x-3 border border-[#A5D6A7]/40 pointer-events-none">
+        <div class="w-8 h-8 bg-[#66BB6A]/25 rounded-xl flex items-center justify-center shrink-0 text-[#A5D6A7]">
             <i data-lucide="check-circle" class="w-5 h-5"></i>
         </div>
         <div>
-            <p id="toast-title" class="text-xs text-[#76C457] font-medium">สำเร็จ</p>
-            <p id="toast-message" class="text-sm font-semibold text-[#FFF8CF]">คัดลอกลิงก์เรียบร้อยแล้ว</p>
+            <p id="toast-title" class="text-xs text-[#A5D6A7] font-medium">สำเร็จ</p>
+            <p id="toast-message" class="text-sm font-semibold text-[#FFFFFF]">คัดลอกลิงก์เรียบร้อยแล้ว</p>
         </div>
     </div>
 
@@ -386,31 +386,31 @@
                     class="w-12 h-12 neu-card rounded-2xl flex items-center justify-center p-1.5 shrink-0 overflow-hidden hover:scale-105 hover:rotate-1 transition-transform duration-300 cursor-pointer">
                     <img src="pic/Logo-MR24.webp" alt="ME RICH TWENTY FOUR Logo" class="w-full h-full object-contain">
                 </div>
-                <div class="border-l border-[#2A7C13]/15 pl-3 sm:pl-4">
-                    <h1 class="text-base sm:text-lg font-bold text-[#1A3A10] leading-tight font-heading">
+                <div class="border-l border-[#A5D6A7]/70 pl-3 sm:pl-4">
+                    <h1 class="text-base sm:text-lg font-bold text-[#1B5E20] leading-tight font-heading">
                         ME RICH TWENTY FOUR CO., LTD.
                     </h1>
-                    <p class="text-xs text-[#2A7C13] font-medium">บริษัท มี ริช ทเวนตี้โฟร์ จำกัด • Internal Web Portal
+                    <p class="text-xs text-[#3D6F41] font-medium">บริษัท มี ริช ทเวนตี้โฟร์ จำกัด • Internal Web Portal
                     </p>
                 </div>
             </div>
 
             <!-- Header Info & Tools -->
             <div class="flex items-center space-x-3">
-                <div class="hidden md:flex flex-col items-end pr-4 border-r border-[#2A7C13]/15 text-right">
+                <div class="hidden md:flex flex-col items-end pr-4 border-r border-[#A5D6A7]/70 text-right">
                     <div class="flex items-center space-x-1.5">
-                        <span class="w-2 h-2 rounded-full bg-[#76C457] animate-pulse"></span>
-                        <span id="current-time" class="text-sm font-bold text-[#1A3A10] font-heading">00:00:00</span>
+                        <span class="w-2 h-2 rounded-full bg-[#66BB6A] animate-pulse"></span>
+                        <span id="current-time" class="text-sm font-bold text-[#1B5E20] font-heading">00:00:00</span>
                     </div>
-                    <span id="current-date" class="text-xs text-[#5B6B4F]">--/--/----</span>
+                    <span id="current-date" class="text-xs text-[#4D7851]">--/--/----</span>
                 </div>
                 <button onclick="window.location.reload(true)"
-                    class="p-2.5 neu-btn text-[#2A7C13] rounded-xl transition-all duration-300 active:rotate-180"
+                    class="p-2.5 neu-btn text-[#1B5E20] rounded-xl transition-all duration-300 active:rotate-180"
                     title="โหลดข้อมูลล่าสุด (Refresh)">
                     <i data-lucide="refresh-cw" class="w-5 h-5"></i>
                 </button>
                 <button onclick="toggleInfoModal()"
-                    class="p-2.5 neu-btn text-[#2A7C13] rounded-xl transition-all duration-200"
+                    class="p-2.5 neu-btn text-[#1B5E20] rounded-xl transition-all duration-200"
                     title="คู่มือการใช้งาน">
                     <i data-lucide="help-circle" class="w-5 h-5"></i>
                 </button>
@@ -423,14 +423,14 @@
 
         <!-- Company Banner -->
         <div
-            class="relative overflow-hidden rounded-3xl green-gradient-bg text-white p-6 sm:p-10 mb-8 shadow-[10px_10px_28px_rgba(42,124,19,0.22),-8px_-8px_22px_rgba(255,254,244,0.85)] border border-[#76C457]/35 animate-fade-up">
+            class="relative overflow-hidden rounded-3xl green-gradient-bg text-[#FFFFFF] p-6 sm:p-10 mb-8 shadow-[10px_10px_28px_rgba(27,94,32,0.22),-8px_-8px_22px_rgba(255,255,255,0.92)] border border-[#A5D6A7]/40 animate-fade-up">
             <!-- Ambient Glowing Orb -->
-            <div class="absolute -top-20 -left-20 w-72 h-72 bg-[#FFF8CF]/25 rounded-full blur-3xl pointer-events-none animate-pulse-slow"></div>
-            <div class="absolute -bottom-16 right-1/4 w-64 h-64 bg-[#76C457]/25 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute -top-20 -left-20 w-72 h-72 bg-[#E8F5E9]/20 rounded-full blur-3xl pointer-events-none animate-pulse-slow"></div>
+            <div class="absolute -bottom-16 right-1/4 w-64 h-64 bg-[#A5D6A7]/25 rounded-full blur-3xl pointer-events-none"></div>
 
             <!-- Decorative Vector Elements -->
             <div class="absolute right-0 bottom-0 opacity-15 translate-x-12 translate-y-12 pointer-events-none animate-float-slow">
-                <svg width="380" height="300" viewBox="0 0 400 320" fill="#FFF8CF">
+                <svg width="380" height="300" viewBox="0 0 400 320" fill="#FFFFFF">
                     <polygon points="40,280 160,30 200,30 80,280" />
                     <polygon points="90,280 210,30 250,30 130,280" />
                     <polygon points="140,280 290,30 360,280 310,280 270,190 230,280" />
@@ -439,14 +439,14 @@
 
             <div class="relative z-10 max-w-3xl">
                 <span
-                    class="inline-flex items-center px-3.5 py-1 rounded-full text-xs font-semibold bg-[#FFF8CF]/20 text-[#FFF8CF] backdrop-blur-md mb-3 border border-[#FFF8CF]/25 shadow-sm">
-                    <i data-lucide="shield-check" class="w-3.5 h-3.5 mr-1.5 text-[#FFF8CF]"></i>
+                    class="inline-flex items-center px-3.5 py-1 rounded-full text-xs font-semibold bg-[#FFFFFF]/15 text-[#FFFFFF] backdrop-blur-md mb-3 border border-[#A5D6A7]/40 shadow-sm">
+                    <i data-lucide="shield-check" class="w-3.5 h-3.5 mr-1.5 text-[#A5D6A7]"></i>
                     ศูนย์รวมระบบงานสำหรับพนักงานภายในองค์กร
                 </span>
-                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold font-heading mb-3 text-white leading-snug drop-shadow-sm">
+                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold font-heading mb-3 text-[#FFFFFF] leading-snug drop-shadow-sm">
                     ระบบบริหารจัดการงาน บริษัท มี ริช ทเวนตี้โฟร์
                 </h2>
-                <p class="text-[#FFF8CF]/95 text-sm sm:text-base font-light leading-relaxed max-w-2xl">
+                <p class="text-[#E8F5E9] text-sm sm:text-base font-light leading-relaxed max-w-2xl">
                     รวบรวมทางเข้าสู่ระบบสารสนเทศ คลังสินค้า การผลิต และฝ่ายขายไว้ในจุดเดียว เพื่อความสะดวก รวดเร็ว
                     และเป็นระบบ ปักหมุดรายการที่ใช้งานประจำเพื่อการใช้งานที่สะดวกยิ่งขึ้น
                 </p>
@@ -457,43 +457,43 @@
         <div class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-5 mb-8">
             <div class="neu-card p-4 rounded-2xl flex items-center space-x-3.5 green-card-hover group cursor-default animate-fade-up"
                 style="animation-delay: 0.05s;">
-                <div class="w-11 h-11 rounded-xl neu-inset text-[#2A7C13] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform duration-300">
+                <div class="w-11 h-11 rounded-xl neu-inset text-[#1B5E20] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform duration-300">
                     <i data-lucide="grid" class="w-5 h-5"></i>
                 </div>
                 <div>
-                    <p class="text-xs text-[#5B6B4F] font-medium">ระบบทั้งหมด</p>
-                    <p class="text-lg font-bold text-[#1A3A10] font-heading"><span id="stat-total-systems">15</span>
-                        <span class="text-xs font-normal text-[#5B6B4F]">ระบบ</span>
+                    <p class="text-xs text-[#4D7851] font-medium">ระบบทั้งหมด</p>
+                    <p class="text-lg font-bold text-[#1B5E20] font-heading"><span id="stat-total-systems">15</span>
+                        <span class="text-xs font-normal text-[#4D7851]">ระบบ</span>
                     </p>
                 </div>
             </div>
 
             <div class="neu-card p-4 rounded-2xl flex items-center space-x-3.5 green-card-hover group cursor-default animate-fade-up"
                 style="animation-delay: 0.1s;">
-                <div class="w-11 h-11 rounded-xl neu-inset text-[#B47010] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform duration-300">
+                <div class="w-11 h-11 rounded-xl neu-inset text-[#1B5E20] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform duration-300">
                     <i data-lucide="star" class="w-5 h-5"></i>
                 </div>
                 <div>
-                    <p class="text-xs text-[#5B6B4F] font-medium">รายการโปรด</p>
-                    <p id="stat-fav-count" class="text-lg font-bold text-[#1A3A10] font-heading">0 <span
-                            class="text-xs font-normal text-[#5B6B4F]">รายการ</span></p>
+                    <p class="text-xs text-[#4D7851] font-medium">รายการโปรด</p>
+                    <p id="stat-fav-count" class="text-lg font-bold text-[#1B5E20] font-heading">0 <span
+                            class="text-xs font-normal text-[#4D7851]">รายการ</span></p>
                 </div>
             </div>
 
             <div class="neu-card p-4 rounded-2xl flex items-center space-x-3.5 green-card-hover group cursor-default animate-fade-up"
                 style="animation-delay: 0.15s;">
                 <div
-                    class="w-11 h-11 rounded-xl neu-inset text-[#2A7C13] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform duration-300">
+                    class="w-11 h-11 rounded-xl neu-inset text-[#1B5E20] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform duration-300">
                     <i data-lucide="layers" class="w-5 h-5"></i>
                 </div>
                 <div>
-                    <p class="text-xs text-[#5B6B4F] font-medium">หมวดหมู่</p>
-                    <p class="text-lg font-bold text-[#1A3A10] font-heading"><span id="stat-total-categories">6</span> <span
-                            class="text-xs font-normal text-[#5B6B4F]">หมวด</span></p>
+                    <p class="text-xs text-[#4D7851] font-medium">หมวดหมู่</p>
+                    <p class="text-lg font-bold text-[#1B5E20] font-heading"><span id="stat-total-categories">6</span> <span
+                            class="text-xs font-normal text-[#4D7851]">หมวด</span></p>
                 </div>
             </div>
 
-            <!-- BOT Hub Card (Minimal Neumorphic Accent) -->
+            <!-- BOT Hub Card (Unified Mint-White Neumorphism Accent) -->
             <div onclick="toggleBotModal()"
                 class="neu-card p-4 rounded-2xl flex items-center justify-between cursor-pointer green-card-hover group animate-fade-up"
                 style="animation-delay: 0.2s;"
@@ -504,14 +504,14 @@
                         <i data-lucide="bot" class="w-5 h-5"></i>
                     </div>
                     <div>
-                        <p class="text-xs text-[#5B6B4F] font-medium">ข้อมูล BOT ทั้งหมด</p>
-                        <p class="text-sm font-bold text-[#2A7C13] font-heading flex items-center gap-1.5">
+                        <p class="text-xs text-[#4D7851] font-medium">ข้อมูล BOT ทั้งหมด</p>
+                        <p class="text-sm font-bold text-[#1B5E20] font-heading flex items-center gap-1.5">
                             <span>BOT HUB</span>
-                            <span class="text-[10px] font-semibold bg-[#76C457]/25 text-[#1E5D0D] px-2 py-0.5 rounded-full border border-[#76C457]/40">17 บอท</span>
+                            <span class="text-[10px] font-semibold bg-[#A5D6A7]/40 text-[#1B5E20] px-2 py-0.5 rounded-full border border-[#66BB6A]/45">17 บอท</span>
                         </p>
                     </div>
                 </div>
-                <div class="text-[#2A7C13]/60 group-hover:text-[#2A7C13] group-hover:translate-x-1 transition-transform duration-200">
+                <div class="text-[#66BB6A] group-hover:text-[#1B5E20] group-hover:translate-x-1 transition-transform duration-200">
                     <i data-lucide="chevron-right" class="w-5 h-5"></i>
                 </div>
             </div>
@@ -525,44 +525,66 @@
                 <!-- Dynamically Inserted -->
             </div>
 
-            <!-- Search Box & View Switcher -->
-            <div class="flex items-center gap-3">
+            <!-- Search Box, Custom Sort Dropdown & View Switcher -->
+            <div class="flex flex-wrap sm:flex-nowrap items-center gap-3">
                 <!-- Search Input (Neumorphic Inset) -->
-                <div class="relative flex-1 sm:w-72">
+                <div class="relative flex-1 sm:w-68 min-w-[180px]">
                     <i data-lucide="search"
-                        class="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 text-[#2A7C13]/65"></i>
+                        class="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 text-[#66BB6A]"></i>
                     <input type="text" id="search-input" placeholder="ค้นหาระบบงาน, คำอธิบาย..."
-                        class="w-full pl-10 pr-9 py-2.5 neu-inset rounded-2xl text-sm text-[#1A3A10] placeholder-[#6E7A5D] focus:outline-none focus:ring-2 focus:ring-[#76C457]/50 transition"
+                        class="w-full pl-10 pr-9 py-2.5 neu-inset rounded-2xl text-sm text-[#1B5E20] placeholder-[#5A835E] focus:outline-none focus:ring-2 focus:ring-[#66BB6A]/60 transition"
                         oninput="handleSearch()" onkeydown="handleSearchKey(event)">
                     <button id="clear-search" onclick="clearSearch()"
-                        class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-[#5B6B4F] hover:text-[#2A7C13]">
+                        class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-[#4D7851] hover:text-[#1B5E20]">
                         <i data-lucide="x" class="w-4 h-4"></i>
                     </button>
                 </div>
 
-                <!-- Sort / Reorder Selector -->
-                <div class="relative shrink-0">
-                    <select id="sort-selector" onchange="handleSortChange(this.value)"
-                        class="py-2.5 pl-3.5 pr-8 neu-btn rounded-2xl text-xs sm:text-sm font-medium text-[#1A3A10] focus:outline-none focus:ring-2 focus:ring-[#76C457]/50 cursor-pointer appearance-none"
-                        title="เลือกรูปแบบการจัดเรียงลำดับ">
-                        <option value="custom">📌 ลำดับกำหนดเอง (ลากย้ายได้)</option>
-                        <option value="name-asc">🔤 ชื่อระบบ (ก-ฮ / A-Z)</option>
-                        <option value="category">🗂️ แยกตามหมวดหมู่</option>
-                        <option value="default">🔢 ลำดับมาตรฐาน</option>
-                    </select>
-                    <div class="pointer-events-none absolute right-2.5 top-1/2 -translate-y-1/2 text-[#2A7C13]/70">
-                        <i data-lucide="arrow-down-up" class="w-3.5 h-3.5"></i>
+                <!-- Custom Neumorphic Sort Dropdown (Replaces Native Select Popup) -->
+                <div class="relative shrink-0" id="sort-dropdown-wrapper">
+                    <button id="sort-dropdown-btn" type="button" onclick="toggleSortDropdown(event)"
+                        class="py-2.5 pl-3.5 pr-3 neu-btn rounded-2xl text-xs sm:text-sm font-medium text-[#1B5E20] flex items-center gap-2 focus:outline-none focus:ring-2 focus:ring-[#66BB6A]/60"
+                        aria-haspopup="listbox" aria-expanded="false" title="เลือกรูปแบบการจัดเรียงลำดับ">
+                        <i id="sort-current-icon" data-lucide="pin" class="w-4 h-4 text-[#1B5E20] shrink-0"></i>
+                        <span id="sort-current-label" class="whitespace-nowrap">ลำดับกำหนดเอง (ลากย้ายได้)</span>
+                        <i id="sort-chevron" data-lucide="chevron-down" class="w-3.5 h-3.5 text-[#1B5E20]/70 transition-transform duration-200 shrink-0"></i>
+                    </button>
+
+                    <!-- Custom Neumorphic Dropdown Menu -->
+                    <div id="sort-dropdown-menu"
+                        class="hidden absolute right-0 mt-2 w-60 neu-modal rounded-2xl p-1.5 z-50 origin-top-right tab-fade-in"
+                        role="listbox">
+                        <button type="button" onclick="selectSortOption('custom')" data-sort-opt="custom"
+                            class="w-full px-3 py-2 rounded-xl text-xs sm:text-sm font-medium flex items-center gap-2.5 text-left transition-all">
+                            <i data-lucide="pin" class="w-4 h-4 shrink-0"></i>
+                            <span>ลำดับกำหนดเอง (ลากย้ายได้)</span>
+                        </button>
+                        <button type="button" onclick="selectSortOption('name-asc')" data-sort-opt="name-asc"
+                            class="w-full px-3 py-2 rounded-xl text-xs sm:text-sm font-medium flex items-center gap-2.5 text-left transition-all">
+                            <i data-lucide="arrow-down-a-z" class="w-4 h-4 shrink-0"></i>
+                            <span>ชื่อระบบ (ก-ฮ / A-Z)</span>
+                        </button>
+                        <button type="button" onclick="selectSortOption('category')" data-sort-opt="category"
+                            class="w-full px-3 py-2 rounded-xl text-xs sm:text-sm font-medium flex items-center gap-2.5 text-left transition-all">
+                            <i data-lucide="folder-kanban" class="w-4 h-4 shrink-0"></i>
+                            <span>แยกตามหมวดหมู่</span>
+                        </button>
+                        <button type="button" onclick="selectSortOption('default')" data-sort-opt="default"
+                            class="w-full px-3 py-2 rounded-xl text-xs sm:text-sm font-medium flex items-center gap-2.5 text-left transition-all">
+                            <i data-lucide="list-ordered" class="w-4 h-4 shrink-0"></i>
+                            <span>ลำดับมาตรฐาน</span>
+                        </button>
                     </div>
                 </div>
 
                 <!-- Toggle Grid / List View -->
                 <div class="flex neu-inset p-1 rounded-2xl shrink-0">
                     <button id="view-grid-btn" onclick="setViewMode('grid')"
-                        class="p-2 rounded-xl text-[#2A7C13] neu-card-flat transition" title="มุมมองการ์ด">
+                        class="p-2 rounded-xl text-[#1B5E20] neu-card-flat transition" title="มุมมองการ์ด">
                         <i data-lucide="grid" class="w-4 h-4"></i>
                     </button>
                     <button id="view-list-btn" onclick="setViewMode('list')"
-                        class="p-2 rounded-xl text-[#5B6B4F] hover:text-[#2A7C13] transition" title="มุมมองตาราง">
+                        class="p-2 rounded-xl text-[#4D7851] hover:text-[#1B5E20] transition" title="มุมมองตาราง">
                         <i data-lucide="list" class="w-4 h-4"></i>
                     </button>
                 </div>
@@ -572,8 +594,8 @@
         <!-- Pinned / Favorites Section -->
         <div id="favorites-container" class="mb-9 hidden">
             <div class="flex items-center space-x-2 mb-4">
-                <i data-lucide="star" class="w-4 h-4 text-[#C67D12] fill-[#C67D12]"></i>
-                <h3 class="text-xs font-bold uppercase tracking-wider text-[#2A7C13] font-heading">
+                <i data-lucide="star" class="w-4 h-4 text-[#1B5E20] fill-[#66BB6A]"></i>
+                <h3 class="text-xs font-bold uppercase tracking-wider text-[#1B5E20] font-heading">
                     ระบบที่ปักหมุดไว้ (Favorites)
                 </h3>
             </div>
@@ -586,24 +608,29 @@
         <div>
             <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
                 <div class="flex items-center space-x-2">
-                    <i data-lucide="layout-list" class="w-4 h-4 text-[#2A7C13]"></i>
+                    <i data-lucide="layout-list" class="w-4 h-4 text-[#1B5E20]"></i>
                     <h3 id="section-title"
-                        class="text-xs font-bold uppercase tracking-wider text-[#2A7C13] font-heading">
+                        class="text-xs font-bold uppercase tracking-wider text-[#1B5E20] font-heading">
                         รายการระบบงานทั้งหมด
                     </h3>
-                    <span class="hidden sm:inline-flex items-center text-[11px] text-[#5B6B4F] font-normal ml-1">
-                        (ลากไอคอน <i data-lucide="grip-vertical" class="w-3 h-3 inline text-[#5B6B4F] mx-0.5"></i> หรือกด 🔼🔽 เพื่อย้ายลำดับ)
+                    <span class="hidden sm:inline-flex items-center text-[11px] text-[#4D7851] font-normal ml-1 gap-1">
+                        <span>(ลากไอคอน</span>
+                        <span class="inline-flex items-center justify-center w-4 h-4 rounded bg-[#FFFFFF] border border-[#A5D6A7]/60 text-[#1B5E20]"><i data-lucide="grip-vertical" class="w-2.5 h-2.5"></i></span>
+                        <span>หรือกด</span>
+                        <span class="inline-flex items-center justify-center w-4 h-4 rounded bg-[#FFFFFF] border border-[#A5D6A7]/60 text-[#1B5E20]"><i data-lucide="chevron-up" class="w-2.5 h-2.5"></i></span>
+                        <span class="inline-flex items-center justify-center w-4 h-4 rounded bg-[#FFFFFF] border border-[#A5D6A7]/60 text-[#1B5E20]"><i data-lucide="chevron-down" class="w-2.5 h-2.5"></i></span>
+                        <span>เพื่อย้ายลำดับ)</span>
                     </span>
                 </div>
                 <div class="flex items-center space-x-2.5">
                     <button id="reset-order-btn" onclick="resetCustomOrder()"
-                        class="hidden text-xs text-[#2A7C13] neu-btn px-3 py-1 rounded-full font-medium items-center space-x-1"
+                        class="hidden text-xs text-[#1B5E20] neu-btn px-3 py-1 rounded-full font-medium items-center space-x-1"
                         title="คืนค่าเป็นลำดับมาตรฐานเริ่มต้น">
                         <i data-lucide="rotate-ccw" class="w-3 h-3"></i>
                         <span>คืนค่าลำดับ</span>
                     </button>
                     <span id="system-count"
-                        class="text-xs neu-inset-soft text-[#2A7C13] px-3.5 py-1 rounded-full font-semibold">15 รายการ</span>
+                        class="text-xs neu-inset-soft text-[#1B5E20] px-3.5 py-1 rounded-full font-semibold">15 รายการ</span>
                 </div>
             </div>
 
@@ -611,11 +638,11 @@
             <div id="empty-state"
                 class="hidden text-center py-16 neu-card rounded-3xl my-4">
                 <div
-                    class="w-16 h-16 neu-inset rounded-2xl flex items-center justify-center mx-auto mb-4 text-[#2A7C13]">
+                    class="w-16 h-16 neu-inset rounded-2xl flex items-center justify-center mx-auto mb-4 text-[#1B5E20]">
                     <i data-lucide="search-x" class="w-8 h-8"></i>
                 </div>
-                <h4 class="text-base font-bold text-[#1A3A10] font-heading">ไม่พบข้อมูลระบบงานที่คุณค้นหา</h4>
-                <p class="text-sm text-[#5B6B4F] mt-1">กรุณาตรวจสอบการพิมพ์คำค้นหา หรือเลือกหมวดหมู่อื่น</p>
+                <h4 class="text-base font-bold text-[#1B5E20] font-heading">ไม่พบข้อมูลระบบงานที่คุณค้นหา</h4>
+                <p class="text-sm text-[#4D7851] mt-1">กรุณาตรวจสอบการพิมพ์คำค้นหา หรือเลือกหมวดหมู่อื่น</p>
                 <button onclick="resetFilters()"
                     class="mt-4 px-5 py-2.5 neu-btn-primary rounded-2xl text-sm font-semibold">
                     แสดงระบบงานทั้งหมด
@@ -631,10 +658,10 @@
 
     <!-- Info Help Modal -->
     <div id="info-modal" onclick="handleModalBackdropClick(event)"
-        class="fixed inset-0 bg-[#164509]/40 backdrop-blur-sm z-50 flex items-center justify-center hidden p-4">
+        class="fixed inset-0 bg-[#1B5E20]/35 backdrop-blur-sm z-50 flex items-center justify-center hidden p-4">
         <div id="info-modal-card"
             class="neu-modal rounded-3xl max-w-md w-full p-6 sm:p-7 relative">
-            <button onclick="toggleInfoModal()" class="absolute top-5 right-5 neu-btn text-[#5B6B4F] hover:text-[#2A7C13] p-1.5 rounded-xl transition-all duration-200 hover:rotate-90"
+            <button onclick="toggleInfoModal()" class="absolute top-5 right-5 neu-btn text-[#4D7851] hover:text-[#1B5E20] p-1.5 rounded-xl transition-all duration-200 hover:rotate-90"
                 title="ปิด">
                 <i data-lucide="x" class="w-4 h-4"></i>
             </button>
@@ -643,33 +670,33 @@
                     <i data-lucide="info" class="w-5 h-5"></i>
                 </div>
                 <div>
-                    <h3 class="font-bold text-[#1A3A10] font-heading">แนะนำการใช้งาน</h3>
-                    <p class="text-xs text-[#5B6B4F]">ME RICH TWENTY FOUR Portal Guide</p>
+                    <h3 class="font-bold text-[#1B5E20] font-heading">แนะนำการใช้งาน</h3>
+                    <p class="text-xs text-[#4D7851]">ME RICH TWENTY FOUR Portal Guide</p>
                 </div>
             </div>
-            <div class="space-y-3 text-sm text-[#3F5234]">
+            <div class="space-y-3 text-sm text-[#2D5730]">
                 <div class="flex items-start space-x-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#2A7C13] shrink-0 mt-0.5"></i>
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#1B5E20] shrink-0 mt-0.5"></i>
                     <p><strong>บันทึกรายการโปรด:</strong> คลิกไอคอนดาว <i data-lucide="star"
-                            class="w-3.5 h-3.5 inline text-[#5B6B4F]"></i> ในระบบที่ใช้งานบ่อย
+                            class="w-3.5 h-3.5 inline text-[#66BB6A]"></i> ในระบบที่ใช้งานบ่อย
                         เพื่อปักหมุดไว้ที่ส่วนบนสุด</p>
                 </div>
                 <div class="flex items-start space-x-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#2A7C13] shrink-0 mt-0.5"></i>
-                    <p><strong>สลับและย้ายลำดับ:</strong> สามารถคลิกค้างแล้วลากการ์ด <i data-lucide="grip-vertical" class="w-3.5 h-3.5 inline text-[#5B6B4F]"></i> หรือกดปุ่ม 🔼🔽 เพื่อจัดเรียงลำดับระบบงานตามที่คุณต้องการได้เอง โดยระบบจะจดจำลำดับไว้ให้อัตโนมัติ หรือเลือกรูปแบบการจัดเรียงจากเมนูด้านบนได้</p>
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#1B5E20] shrink-0 mt-0.5"></i>
+                    <p><strong>สลับและย้ายลำดับ:</strong> สามารถคลิกค้างแล้วลากการ์ด <i data-lucide="grip-vertical" class="w-3.5 h-3.5 inline text-[#66BB6A]"></i> หรือกดปุ่ม <i data-lucide="chevron-up" class="w-3.5 h-3.5 inline text-[#66BB6A]"></i> <i data-lucide="chevron-down" class="w-3.5 h-3.5 inline text-[#66BB6A]"></i> เพื่อจัดเรียงลำดับระบบงานตามที่คุณต้องการได้เอง หรือเลือกรูปแบบการจัดเรียงจากเมนูด้านบนได้</p>
                 </div>
                 <div class="flex items-start space-x-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#2A7C13] shrink-0 mt-0.5"></i>
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#1B5E20] shrink-0 mt-0.5"></i>
                     <p><strong>คัดลอกลิงก์:</strong> กดปุ่มไอคอนคัดลอก <i data-lucide="copy"
-                            class="w-3.5 h-3.5 inline text-[#5B6B4F]"></i> เพื่อส่งต่อ URL ให้กับเพื่อนร่วมงาน</p>
+                            class="w-3.5 h-3.5 inline text-[#66BB6A]"></i> เพื่อส่งต่อ URL ให้กับเพื่อนร่วมงาน</p>
                 </div>
                 <div class="flex items-start space-x-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#2A7C13] shrink-0 mt-0.5"></i>
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#1B5E20] shrink-0 mt-0.5"></i>
                     <p><strong>การค้นหาแบบรวดเร็ว:</strong> ใช้ช่องค้นหาเพื่อค้นหาจากชื่อระบบ, คำย่อ (เช่น RP, AR, TS,
                         QC) หรือหน้าที่ของระบบได้ทันที</p>
                 </div>
                 <div class="flex items-start space-x-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#2A7C13] shrink-0 mt-0.5"></i>
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#1B5E20] shrink-0 mt-0.5"></i>
                     <p><strong>สลับมุมมอง:</strong> สามารถกดปุ่มสลับระหว่างมุมมองการ์ด (Grid) และมุมมองตาราง (List)
                         ได้ที่มุมบนขวา</p>
                 </div>
@@ -683,10 +710,10 @@
 
     <!-- BOT Hub Modal -->
     <div id="bot-modal" onclick="handleBotModalBackdrop(event)"
-        class="fixed inset-0 bg-[#164509]/45 backdrop-blur-sm z-50 flex items-center justify-center hidden p-3 sm:p-5">
+        class="fixed inset-0 bg-[#1B5E20]/35 backdrop-blur-sm z-50 flex items-center justify-center hidden p-3 sm:p-5">
         <div id="bot-modal-card"
             class="neu-modal rounded-3xl max-w-5xl w-full p-5 sm:p-7 relative max-h-[92vh] flex flex-col">
-            <button onclick="toggleBotModal()" class="absolute top-4 right-4 sm:top-5 sm:right-5 neu-btn text-[#5B6B4F] hover:text-[#2A7C13] p-1.5 rounded-xl transition-all duration-200 hover:rotate-90"
+            <button onclick="toggleBotModal()" class="absolute top-4 right-4 sm:top-5 sm:right-5 neu-btn text-[#4D7851] hover:text-[#1B5E20] p-1.5 rounded-xl transition-all duration-200 hover:rotate-90"
                 title="ปิด">
                 <i data-lucide="x" class="w-4 h-4"></i>
             </button>
@@ -698,12 +725,12 @@
                         <i data-lucide="bot" class="w-6 h-6"></i>
                     </div>
                     <div>
-                        <h3 class="font-bold text-base sm:text-lg text-[#1A3A10] font-heading flex flex-wrap items-center gap-2">
+                        <h3 class="font-bold text-base sm:text-lg text-[#1B5E20] font-heading flex flex-wrap items-center gap-2">
                             <span>ข้อมูล BOT ทั้งหมด</span>
-                            <span class="text-[11px] font-semibold bg-[#2A7C13]/10 text-[#2A7C13] border border-[#2A7C13]/25 px-2.5 py-0.5 rounded-full">ME RICH BOT HUB</span>
-                            <span class="text-[11px] font-semibold bg-[#76C457]/25 text-[#1F5F0D] border border-[#76C457]/45 px-2.5 py-0.5 rounded-full">17 บอท & เซอร์วิส</span>
+                            <span class="text-[11px] font-semibold bg-[#FFFFFF] text-[#1B5E20] border border-[#A5D6A7] px-2.5 py-0.5 rounded-full">ME RICH BOT HUB</span>
+                            <span class="text-[11px] font-semibold bg-[#A5D6A7]/40 text-[#1B5E20] border border-[#66BB6A]/50 px-2.5 py-0.5 rounded-full">17 บอท & เซอร์วิส</span>
                         </h3>
-                        <p class="text-xs text-[#5B6B4F]">คู่มือไทม์ไลน์ 24 ชม. ขั้นตอนการทำงาน Source / Filter / Storage และช่องทางแจ้งซ่อมบอท</p>
+                        <p class="text-xs text-[#4D7851]">คู่มือไทม์ไลน์ 24 ชม. ขั้นตอนการทำงาน Source / Filter / Storage และช่องทางแจ้งซ่อมบอท</p>
                     </div>
                 </div>
             </div>
@@ -711,16 +738,16 @@
             <!-- Segmented Control Tabs (BOT APP & BOT SUPPORT) -->
             <div class="flex neu-inset p-1.5 rounded-2xl mb-4 shrink-0 gap-1.5">
                 <button id="bot-tab-app-btn" onclick="switchBotTab('app')"
-                    class="flex-1 py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 flex items-center justify-center space-x-2 neu-card text-[#2A7C13]">
-                    <i data-lucide="cpu" class="w-4 h-4 text-[#2A7C13]"></i>
+                    class="flex-1 py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 flex items-center justify-center space-x-2 neu-card-flat text-[#1B5E20]">
+                    <i data-lucide="cpu" class="w-4 h-4 text-[#1B5E20]"></i>
                     <span>BOT APP</span>
-                    <span class="text-[10px] bg-[#76C457]/25 text-[#1F5F0D] px-2 py-0.5 rounded-full font-bold">ข้อมูลบอท & ตารางเวลา</span>
+                    <span class="text-[10px] bg-[#E8F5E9] text-[#1B5E20] border border-[#A5D6A7]/70 px-2 py-0.5 rounded-full font-bold">ข้อมูลบอท & ตารางเวลา</span>
                 </button>
                 <button id="bot-tab-support-btn" onclick="switchBotTab('support')"
-                    class="flex-1 py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 flex items-center justify-center space-x-2 text-[#5B6B4F] hover:text-[#2A7C13]">
-                    <i data-lucide="headphones" class="w-4 h-4 text-[#2A7C13]"></i>
+                    class="flex-1 py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 flex items-center justify-center space-x-2 text-[#4D7851] hover:text-[#1B5E20]">
+                    <i data-lucide="headphones" class="w-4 h-4 text-[#1B5E20]"></i>
                     <span>BOT SUPPORT</span>
-                    <span class="text-[10px] bg-[#FFF8CF] text-[#2A7C13] px-2 py-0.5 rounded-full font-bold border border-[#2A7C13]/15">แจ้งซ่อม & คู่มือ SOP</span>
+                    <span class="text-[10px] bg-[#FFFFFF] text-[#1B5E20] px-2 py-0.5 rounded-full font-bold border border-[#A5D6A7]/70">แจ้งซ่อม & คู่มือ SOP</span>
                 </button>
             </div>
 
@@ -733,12 +760,12 @@
                         <div class="flex flex-col sm:flex-row gap-2.5 items-stretch sm:items-center justify-between">
                             <!-- Search Bot Input -->
                             <div class="relative flex-1">
-                                <i data-lucide="search" class="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-[#2A7C13]/65"></i>
+                                <i data-lucide="search" class="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-[#66BB6A]"></i>
                                 <input type="text" id="bot-search-input" oninput="handleBotSearch()"
                                     placeholder="ค้นหาชื่อบอท, เวลาทำงาน, แผนก, Path (เช่น 22:00, JST, BC, OneCall)..."
-                                    class="w-full pl-9 pr-8 py-2 bg-[#FFF8CF]/90 border border-white/70 rounded-xl text-xs sm:text-sm text-[#1A3A10] placeholder-[#6E7A5D] focus:outline-none focus:ring-2 focus:ring-[#76C457]/50 shadow-inner transition">
+                                    class="w-full pl-9 pr-8 py-2 bg-[#FFFFFF]/90 border border-[#A5D6A7]/60 rounded-xl text-xs sm:text-sm text-[#1B5E20] placeholder-[#5A835E] focus:outline-none focus:ring-2 focus:ring-[#66BB6A]/60 shadow-inner transition">
                                 <button id="clear-bot-search" onclick="clearBotSearch()"
-                                    class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-[#5B6B4F] hover:text-[#2A7C13]">
+                                    class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-[#4D7851] hover:text-[#1B5E20]">
                                     <i data-lucide="x" class="w-3.5 h-3.5"></i>
                                 </button>
                             </div>
@@ -747,18 +774,18 @@
                             <div class="flex items-center gap-2 shrink-0">
                                 <div class="flex neu-inset p-1 rounded-xl gap-1">
                                     <button id="bot-view-cards-btn" onclick="setBotViewMode('cards')"
-                                        class="px-3 py-1.5 rounded-lg text-xs font-semibold neu-card-flat text-[#2A7C13] transition flex items-center gap-1.5">
+                                        class="px-3 py-1.5 rounded-lg text-xs font-semibold neu-card-flat text-[#1B5E20] transition flex items-center gap-1.5">
                                         <i data-lucide="layout-grid" class="w-3.5 h-3.5"></i>
                                         <span>รายละเอียดบอท</span>
                                     </button>
                                     <button id="bot-view-schedule-btn" onclick="setBotViewMode('schedule')"
-                                        class="px-3 py-1.5 rounded-lg text-xs font-semibold text-[#5B6B4F] hover:text-[#2A7C13] transition flex items-center gap-1.5">
+                                        class="px-3 py-1.5 rounded-lg text-xs font-semibold text-[#4D7851] hover:text-[#1B5E20] transition flex items-center gap-1.5">
                                         <i data-lucide="clock" class="w-3.5 h-3.5"></i>
                                         <span>ไทม์ไลน์ & ตารางเวลา</span>
                                     </button>
                                 </div>
                                 <button id="toggle-all-bots-btn" onclick="toggleAllBotDetails()"
-                                    class="px-3 py-2 neu-btn text-[#2A7C13] rounded-xl text-xs font-semibold flex items-center gap-1 shrink-0"
+                                    class="px-3 py-2 neu-btn text-[#1B5E20] rounded-xl text-xs font-semibold flex items-center gap-1 shrink-0"
                                     title="ขยายหรือย่อรายละเอียดบอททั้งหมด">
                                     <i data-lucide="chevrons-down" class="w-3.5 h-3.5"></i>
                                     <span class="hidden md:inline">ขยายทั้งหมด</span>
@@ -789,24 +816,26 @@
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                         <!-- LINE MR24-HELPDESK -->
                         <div class="neu-card rounded-2xl p-4 flex items-start space-x-3.5">
-                            <div class="w-10 h-10 rounded-xl bg-[#2A7C13] text-[#FFF8CF] flex items-center justify-center shrink-0 shadow-md">
+                            <div class="w-10 h-10 rounded-xl neu-btn-primary flex items-center justify-center shrink-0">
                                 <i data-lucide="message-circle" class="w-5 h-5"></i>
                             </div>
                             <div class="flex-1 min-w-0">
                                 <div class="flex items-center justify-between gap-2 mb-1">
-                                    <h4 class="font-bold text-[#1A3A10] text-sm font-heading">LINE แจ้งซ่อม MR24-HELPDESK</h4>
-                                    <span class="text-[10px] px-2 py-0.5 rounded-full bg-[#76C457]/25 text-[#1F5F0D] font-semibold border border-[#76C457]/40 shrink-0">BOT SUPPORT</span>
+                                    <h4 class="font-bold text-[#1B5E20] text-sm font-heading">LINE แจ้งซ่อม MR24-HELPDESK</h4>
+                                    <span class="text-[10px] px-2 py-0.5 rounded-full bg-[#A5D6A7]/35 text-[#1B5E20] font-semibold border border-[#66BB6A]/50 shrink-0">BOT SUPPORT</span>
                                 </div>
-                                <p class="text-xs text-[#4A5A40] leading-relaxed mb-3">LINE Official Account แจ้งซ่อมอุปกรณ์ ปัญหาเทคนิค และแจ้งบอทค้าง/รับผล Monitor ผ่าน LINE (LINE ID: <strong>@078hkdgk</strong>)</p>
+                                <p class="text-xs text-[#3D6F41] leading-relaxed mb-3">LINE Official Account แจ้งซ่อมอุปกรณ์ ปัญหาเทคนิค และแจ้งบอทค้าง/รับผล Monitor ผ่าน LINE (LINE ID: <strong>@078hkdgk</strong>)</p>
                                 <div class="flex flex-wrap items-center gap-2">
                                     <a href="https://line.me/R/ti/p/%40078hkdgk" target="_blank" rel="noopener noreferrer"
                                         class="px-3.5 py-1.5 neu-btn-primary rounded-xl text-xs font-semibold flex items-center space-x-1.5">
-                                        <span>💬 เพิ่มเพื่อน LINE</span>
-                                        <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                                        <i data-lucide="user-plus" class="w-3.5 h-3.5"></i>
+                                        <span>เพิ่มเพื่อน LINE</span>
+                                        <i data-lucide="external-link" class="w-3 h-3"></i>
                                     </a>
                                     <a href="https://booking.merich24.com/rp/line-guide/" target="_blank" rel="noopener noreferrer"
-                                        class="px-3 py-1.5 neu-btn text-[#2A7C13] rounded-xl text-xs font-semibold flex items-center space-x-1.5">
-                                        <span>📖 คู่มือการใช้งาน</span>
+                                        class="px-3 py-1.5 neu-btn text-[#1B5E20] rounded-xl text-xs font-semibold flex items-center space-x-1.5">
+                                        <i data-lucide="book-open" class="w-3.5 h-3.5"></i>
+                                        <span>คู่มือการใช้งาน</span>
                                     </a>
                                 </div>
                             </div>
@@ -814,24 +843,26 @@
 
                         <!-- IT Request & Repair Web -->
                         <div class="neu-card rounded-2xl p-4 flex items-start space-x-3.5">
-                            <div class="w-10 h-10 rounded-xl bg-[#76C457] text-[#164509] flex items-center justify-center shrink-0 shadow-md">
+                            <div class="w-10 h-10 rounded-xl bg-[#66BB6A] text-[#FFFFFF] flex items-center justify-center shrink-0 shadow-md border border-[#A5D6A7]">
                                 <i data-lucide="life-buoy" class="w-5 h-5"></i>
                             </div>
                             <div class="flex-1 min-w-0">
                                 <div class="flex items-center justify-between gap-2 mb-1">
-                                    <h4 class="font-bold text-[#1A3A10] text-sm font-heading">แจ้งซ่อมเว็บ RP & ขอสิทธิ์ IT</h4>
-                                    <span class="text-[10px] px-2 py-0.5 rounded-full bg-[#76C457]/25 text-[#1F5F0D] font-semibold border border-[#76C457]/40 shrink-0">BOT SUPPORT</span>
+                                    <h4 class="font-bold text-[#1B5E20] text-sm font-heading">แจ้งซ่อมเว็บ RP & ขอสิทธิ์ IT</h4>
+                                    <span class="text-[10px] px-2 py-0.5 rounded-full bg-[#A5D6A7]/35 text-[#1B5E20] font-semibold border border-[#66BB6A]/50 shrink-0">BOT SUPPORT</span>
                                 </div>
-                                <p class="text-xs text-[#4A5A40] leading-relaxed mb-3">แจ้งปัญหาระบบบอท เว็บ RP ขอสิทธิ์ Network Share หรือปรับแก้บัญชีผู้ใช้งาน ERP กับทีม IT</p>
+                                <p class="text-xs text-[#3D6F41] leading-relaxed mb-3">แจ้งปัญหาระบบบอท เว็บ RP ขอสิทธิ์ Network Share หรือปรับแก้บัญชีผู้ใช้งาน ERP กับทีม IT</p>
                                 <div class="flex flex-wrap items-center gap-2">
                                     <a href="https://booking.merich24.com/rp/index.php" target="_blank" rel="noopener noreferrer"
                                         class="px-3.5 py-1.5 neu-btn-primary rounded-xl text-xs font-semibold flex items-center space-x-1.5">
-                                        <span>🔧 แจ้งซ่อม (เว็บ RP)</span>
-                                        <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                                        <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+                                        <span>แจ้งซ่อม (เว็บ RP)</span>
+                                        <i data-lucide="external-link" class="w-3 h-3"></i>
                                     </a>
                                     <a href="https://booking.merich24.com/it/" target="_blank" rel="noopener noreferrer"
-                                        class="px-3 py-1.5 neu-btn text-[#2A7C13] rounded-xl text-xs font-semibold flex items-center space-x-1.5">
-                                        <span>🔑 ขอสิทธิ์ IT Request</span>
+                                        class="px-3 py-1.5 neu-btn text-[#1B5E20] rounded-xl text-xs font-semibold flex items-center space-x-1.5">
+                                        <i data-lucide="key-round" class="w-3.5 h-3.5"></i>
+                                        <span>ขอสิทธิ์ IT Request</span>
                                     </a>
                                 </div>
                             </div>
@@ -841,58 +872,58 @@
                     <!-- Troubleshooting SOP & Maintenance Section -->
                     <div class="neu-inset-soft rounded-2xl p-4 sm:p-5 space-y-3">
                         <div class="flex items-center justify-between">
-                            <h4 class="font-bold text-[#1A3A10] text-sm font-heading flex items-center gap-2">
-                                <i data-lucide="wrench" class="w-4 h-4 text-[#2A7C13]"></i>
+                            <h4 class="font-bold text-[#1B5E20] text-sm font-heading flex items-center gap-2">
+                                <i data-lucide="wrench" class="w-4 h-4 text-[#1B5E20]"></i>
                                 <span>คู่มือการแก้ไขปัญหาและการบำรุงรักษาบอท (Troubleshooting SOP)</span>
                             </h4>
-                            <span class="text-[10px] font-semibold bg-[#FFF8CF] text-[#2A7C13] border border-[#2A7C13]/20 px-2.5 py-0.5 rounded-full">IT & Operator Guide</span>
+                            <span class="text-[10px] font-semibold bg-[#FFFFFF] text-[#1B5E20] border border-[#A5D6A7] px-2.5 py-0.5 rounded-full">IT & Operator Guide</span>
                         </div>
 
                         <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 text-xs">
                             <!-- SOP 1 -->
                             <div class="neu-card rounded-xl p-3.5 space-y-1.5">
-                                <div class="font-bold text-[#2A7C13] flex items-center gap-1.5">
-                                    <i data-lucide="key-round" class="w-3.5 h-3.5 text-[#2A7C13]"></i>
+                                <div class="font-bold text-[#1B5E20] flex items-center gap-1.5">
+                                    <i data-lucide="key-round" class="w-3.5 h-3.5 text-[#66BB6A]"></i>
                                     <span>1. Session Business Central หมดอายุ (FAILED)</span>
                                 </div>
-                                <p class="text-[#4A5A40]"><strong>อาการ:</strong> บอท AR / Shipping / Outbound BC แจ้งเตือนเข้าหน้า Login</p>
-                                <p class="text-[#1A3A10] bg-[#FFF8CF]/90 p-2.5 rounded-xl border border-white/70">
-                                    <strong>วิธีแก้ไข:</strong> ดับเบิลคลิก <code class="font-mono font-semibold text-[#2A7C13]">Login-First-Time.bat</code> เพื่อล็อกอิน Microsoft Azure AD & OTP ครั้งเดียว แล้วปิดเบราว์เซอร์ ระบบจะอัปเดตไฟล์ <code class="font-mono">.auth/business-central.json</code> ให้อัตโนมัติ
+                                <p class="text-[#3D6F41]"><strong>อาการ:</strong> บอท AR / Shipping / Outbound BC แจ้งเตือนเข้าหน้า Login</p>
+                                <p class="text-[#1B5E20] bg-[#FFFFFF]/85 p-2.5 rounded-xl border border-[#A5D6A7]/50">
+                                    <strong>วิธีแก้ไข:</strong> ดับเบิลคลิก <code class="font-mono font-semibold text-[#1B5E20]">Login-First-Time.bat</code> เพื่อล็อกอิน Microsoft Azure AD & OTP ครั้งเดียว แล้วปิดเบราว์เซอร์ ระบบจะอัปเดตไฟล์ <code class="font-mono">.auth/business-central.json</code> ให้อัตโนมัติ
                                 </p>
                             </div>
 
                             <!-- SOP 2 -->
                             <div class="neu-card rounded-xl p-3.5 space-y-1.5">
-                                <div class="font-bold text-[#2A7C13] flex items-center gap-1.5">
-                                    <i data-lucide="network" class="w-3.5 h-3.5 text-[#2A7C13]"></i>
+                                <div class="font-bold text-[#1B5E20] flex items-center gap-1.5">
+                                    <i data-lucide="network" class="w-3.5 h-3.5 text-[#66BB6A]"></i>
                                     <span>2. สิทธิ์ Network Share หลุด (Permission Denied)</span>
                                 </div>
-                                <p class="text-[#4A5A40]"><strong>อาการ:</strong> บอทไม่สามารถเขียนไฟล์ลง Server หรืออ่านโฟลเดอร์แชร์</p>
-                                <p class="text-[#1A3A10] bg-[#FFF8CF]/90 p-2.5 rounded-xl border border-white/70">
-                                    <strong>วิธีแก้ไข:</strong> ตรวจสอบการเชื่อมต่อ LAN ไปยัง <code class="font-mono font-semibold text-[#2A7C13]">\\192.168.100.6</code> และ <code class="font-mono font-semibold text-[#2A7C13]">\\192.168.100.100</code> และบันทึกสิทธิ์ User Write/Modify ใน Windows Credential Manager
+                                <p class="text-[#3D6F41]"><strong>อาการ:</strong> บอทไม่สามารถเขียนไฟล์ลง Server หรืออ่านโฟลเดอร์แชร์</p>
+                                <p class="text-[#1B5E20] bg-[#FFFFFF]/85 p-2.5 rounded-xl border border-[#A5D6A7]/50">
+                                    <strong>วิธีแก้ไข:</strong> ตรวจสอบการเชื่อมต่อ LAN ไปยัง <code class="font-mono font-semibold text-[#1B5E20]">\\192.168.100.6</code> และ <code class="font-mono font-semibold text-[#1B5E20]">\\192.168.100.100</code> และบันทึกสิทธิ์ User Write/Modify ใน Windows Credential Manager
                                 </p>
                             </div>
 
                             <!-- SOP 3 -->
                             <div class="neu-card rounded-xl p-3.5 space-y-1.5">
-                                <div class="font-bold text-[#2A7C13] flex items-center gap-1.5">
-                                    <i data-lucide="bug" class="w-3.5 h-3.5 text-[#2A7C13]"></i>
+                                <div class="font-bold text-[#1B5E20] flex items-center gap-1.5">
+                                    <i data-lucide="bug" class="w-3.5 h-3.5 text-[#66BB6A]"></i>
                                     <span>3. หน้าเว็บ JST ERP ปรับเปลี่ยน / UI Timeout</span>
                                 </div>
-                                <p class="text-[#4A5A40]"><strong>อาการ:</strong> บอทหาปุ่ม Export หรือช่องวันที่ไม่พบหลังเว็บอัปเดต</p>
-                                <p class="text-[#1A3A10] bg-[#FFF8CF]/90 p-2.5 rounded-xl border border-white/70">
-                                    <strong>วิธีแก้ไข:</strong> ตรวจภาพแคปหน้าจอ Error ในโฟลเดอร์ <code class="font-mono font-semibold text-[#2A7C13]">debug/</code> (<code class="font-mono">.png</code>, <code class="font-mono">.html</code>) ปรับ UI Selector ในโค้ด แล้วรัน <code class="font-mono">build.bat</code> หรือ <code class="font-mono">npm run build</code>
+                                <p class="text-[#3D6F41]"><strong>อาการ:</strong> บอทหาปุ่ม Export หรือช่องวันที่ไม่พบหลังเว็บอัปเดต</p>
+                                <p class="text-[#1B5E20] bg-[#FFFFFF]/85 p-2.5 rounded-xl border border-[#A5D6A7]/50">
+                                    <strong>วิธีแก้ไข:</strong> ตรวจภาพแคปหน้าจอ Error ในโฟลเดอร์ <code class="font-mono font-semibold text-[#1B5E20]">debug/</code> (<code class="font-mono">.png</code>, <code class="font-mono">.html</code>) ปรับ UI Selector ในโค้ด แล้วรัน <code class="font-mono">build.bat</code> หรือ <code class="font-mono">npm run build</code>
                                 </p>
                             </div>
 
                             <!-- SOP 4 -->
                             <div class="neu-card rounded-xl p-3.5 space-y-1.5">
-                                <div class="font-bold text-[#2A7C13] flex items-center gap-1.5">
-                                    <i data-lucide="archive" class="w-3.5 h-3.5 text-[#2A7C13]"></i>
+                                <div class="font-bold text-[#1B5E20] flex items-center gap-1.5">
+                                    <i data-lucide="archive" class="w-3.5 h-3.5 text-[#66BB6A]"></i>
                                     <span>4. นโยบายเก็บไฟล์ & แจ้งเตือน (Retention & Alerts)</span>
                                 </div>
-                                <p class="text-[#4A5A40]"><strong>ระบบล้างไฟล์อัตโนมัติ:</strong></p>
-                                <ul class="text-[#1A3A10] bg-[#FFF8CF]/90 p-2.5 rounded-xl border border-white/70 space-y-0.5">
+                                <p class="text-[#3D6F41]"><strong>ระบบล้างไฟล์อัตโนมัติ:</strong></p>
+                                <ul class="text-[#1B5E20] bg-[#FFFFFF]/85 p-2.5 rounded-xl border border-[#A5D6A7]/50 space-y-0.5">
                                     <li>• <strong>Reconcile:</strong> เหลือล่าสุด 1 ไฟล์ | <strong>DailyWEB/EveryHour:</strong> ลบ > 7 วัน</li>
                                     <li>• <strong>Outbound Backlog:</strong> ลบ > 15 วัน | <strong>TrackingDrop JSON:</strong> เก็บ 30 วัน</li>
                                     <li>• <strong>dtac OneCall:</strong> ลบไฟล์เสียง > 6 เดือน (PDPA) | แจ้งผลผ่าน Telegram & LINE</li>
@@ -904,12 +935,12 @@
             </div>
 
             <!-- Footer note in modal -->
-            <div class="mt-4 pt-3 border-t border-[#2A7C13]/15 flex flex-wrap items-center justify-between gap-2 text-xs text-[#5B6B4F] shrink-0">
-                <span class="flex items-center gap-1.5 text-[#2A7C13] font-medium">
-                    <i data-lucide="sparkles" class="w-3.5 h-3.5 text-[#76C457]"></i>
+            <div class="mt-4 pt-3 border-t border-[#A5D6A7]/50 flex flex-wrap items-center justify-between gap-2 text-xs text-[#4D7851] shrink-0">
+                <span class="flex items-center gap-1.5 text-[#1B5E20] font-medium">
+                    <i data-lucide="sparkles" class="w-3.5 h-3.5 text-[#66BB6A]"></i>
                     ME RICH BOT Intelligence Hub • Enterprise RPA Ecosystem
                 </span>
-                <button onclick="toggleBotModal()" class="px-4 py-1.5 neu-btn text-[#1A3A10] rounded-xl font-medium">
+                <button onclick="toggleBotModal()" class="px-4 py-1.5 neu-btn text-[#1B5E20] rounded-xl font-medium">
                     ปิดหน้าต่าง
                 </button>
             </div>
@@ -917,18 +948,18 @@
     </div>
 
     <!-- Footer -->
-    <footer class="bg-[#FFF8CF]/75 backdrop-blur-sm border-t border-white/70 shadow-[0_-6px_20px_rgba(182,147,88,0.16)] mt-auto py-6">
+    <footer class="bg-[#FFFFFF]/85 backdrop-blur-sm border-t border-[#A5D6A7]/45 shadow-[0_-6px_20px_rgba(27,94,32,0.06)] mt-auto py-6">
         <div
-            class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-[#4A5A40]">
+            class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-[#3D6F41]">
             <div class="flex items-center space-x-2">
                 <span class="relative flex h-2 w-2">
-                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#76C457] opacity-75"></span>
-                    <span class="relative inline-flex rounded-full h-2 w-2 bg-[#2A7C13]"></span>
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#66BB6A] opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2 w-2 bg-[#1B5E20]"></span>
                 </span>
                 <p class="font-medium">© ME RICH TWENTY FOUR CO.,LTD. All rights reserved.</p>
             </div>
-            <p class="flex items-center gap-1.5 text-[#5B6B4F]">
-                <i data-lucide="shield-check" class="w-4 h-4 text-[#2A7C13]"></i>
+            <p class="flex items-center gap-1.5 text-[#4D7851]">
+                <i data-lucide="shield-check" class="w-4 h-4 text-[#1B5E20]"></i>
                 สงวนสิทธิ์การใช้งานสำหรับบุคลากรภายในบริษัท มี ริช ทเวนตี้โฟร์ จำกัด เท่านั้น
             </p>
         </div>
@@ -946,7 +977,7 @@
                 url: 'https://booking.merich24.com/nova-kpi/index.php',
                 description: 'ระบบประเมินผลการปฏิบัติงาน KPI และบริหารจัดการบุคลากร (ME RICH 24 KPI) เข้าสู่ระบบด้วยรหัสพนักงาน',
                 icon: 'award',
-                badgeColor: 'bg-[#FBE6C2] text-[#7D4B0C] border-[#DFB97C]/60'
+                badgeColor: 'bg-[#FFFFFF] text-[#1B5E20] border-[#A5D6A7]'
             },
             {
                 id: 'ebusiness-plus',
@@ -956,7 +987,7 @@
                 url: 'https://leave.merich24.com/Login/Login.aspx',
                 description: 'ระบบบริการพนักงานออนไลน์ ยื่นคำขอลางาน ลาป่วย ลากิจ ตรวจสอบสิทธิ์วันลา และข้อมูลสิทธิประโยชน์บุคลากร',
                 icon: 'calendar-check-2',
-                badgeColor: 'bg-[#FBE6C2] text-[#7D4B0C] border-[#DFB97C]/60'
+                badgeColor: 'bg-[#FFFFFF] text-[#1B5E20] border-[#A5D6A7]'
             },
             {
                 id: 'me24-it-portal',
@@ -966,7 +997,7 @@
                 url: 'https://intranet.merich24.com/protal/index.html',
                 description: 'ศูนย์รวมระบบ คู่มือ นโยบาย ระเบียบข้อบังคับ และบริการไอทีสำหรับพนักงาน มี ริช ทเวนตี้โฟร์',
                 icon: 'compass',
-                badgeColor: 'bg-[#76C457]/20 text-[#2A7C13] border-[#76C457]/45'
+                badgeColor: 'bg-[#E8F5E9] text-[#1B5E20] border-[#66BB6A]/60'
             },
             {
                 id: 'rp-system',
@@ -976,7 +1007,7 @@
                 url: 'https://booking.merich24.com/rp/index.php',
                 description: 'ระบบแจ้งซ่อมอุปกรณ์ ปัญหาเทคนิค และแจ้งปัญหาระบบงานออนไลน์',
                 icon: 'wrench',
-                badgeColor: 'bg-[#76C457]/20 text-[#2A7C13] border-[#76C457]/45'
+                badgeColor: 'bg-[#E8F5E9] text-[#1B5E20] border-[#66BB6A]/60'
             },
             {
                 id: 'nexrich-sale',
@@ -986,7 +1017,7 @@
                 url: 'https://booking.merich24.com/salesupport/',
                 description: 'ระบบสนับสนุนฝ่ายขาย ค้นหาข้อมูลสินค้า เอกสารการขาย และการประสานงาน',
                 icon: 'trending-up',
-                badgeColor: 'bg-[#FFF8CF] text-[#2A7C13] border-[#76C457]/50'
+                badgeColor: 'bg-[#A5D6A7]/30 text-[#1B5E20] border-[#66BB6A]/55'
             },
             {
                 id: 'wh-packing',
@@ -996,7 +1027,7 @@
                 url: 'https://booking.merich24.com/wh/packing.html',
                 description: 'ระบบคลังสินค้า การแพ็คสินค้า บรรจุภัณฑ์ และการจัดเตรียมสินค้า',
                 icon: 'package-check',
-                badgeColor: 'bg-[#2A7C13]/10 text-[#1F5F0D] border-[#2A7C13]/25'
+                badgeColor: 'bg-[#66BB6A]/20 text-[#1B5E20] border-[#66BB6A]/55'
             },
             {
                 id: 'planning-sys',
@@ -1006,7 +1037,7 @@
                 url: 'https://booking.merich24.com/planning/',
                 description: 'ระบบวางแผนการผลิต ตารางเวลาการทำงาน และการจัดสรรทรัพยากร',
                 icon: 'calendar-range',
-                badgeColor: 'bg-[#FFF8CF] text-[#2A7C13] border-[#76C457]/50'
+                badgeColor: 'bg-[#A5D6A7]/30 text-[#1B5E20] border-[#66BB6A]/55'
             },
             {
                 id: 'ar-system',
@@ -1016,7 +1047,7 @@
                 url: 'https://booking.merich24.com/ar/',
                 description: 'ระบบบัญชีลูกหนี้ (Accounts Receivable) ตรวจสอบยอดชำระและสถานะทางการเงิน',
                 icon: 'receipt',
-                badgeColor: 'bg-[#FFF8CF] text-[#6B5A0E] border-[#C9BA58]/55'
+                badgeColor: 'bg-[#F4FBF5] text-[#1B5E20] border-[#1B5E20]/25'
             },
             {
                 id: 'it-permission',
@@ -1026,7 +1057,7 @@
                 url: 'https://booking.merich24.com/it/',
                 description: 'ระบบยื่นคำขอสิทธิ์การใช้งานระบบสารสนเทศ บัญชีผู้ใช้ และสิทธิ์การเข้าถึง',
                 icon: 'user-check',
-                badgeColor: 'bg-[#76C457]/20 text-[#2A7C13] border-[#76C457]/45'
+                badgeColor: 'bg-[#E8F5E9] text-[#1B5E20] border-[#66BB6A]/60'
             },
             {
                 id: 'outbound-delivery',
@@ -1036,7 +1067,7 @@
                 url: 'https://booking.merich24.com/wh/ordercheck/',
                 description: 'ระบบตรวจสอบคำสั่งซื้อส่งออก ตรวจเช็คความถูกต้องก่อนส่งมอบสินค้า',
                 icon: 'truck',
-                badgeColor: 'bg-[#2A7C13]/10 text-[#1F5F0D] border-[#2A7C13]/25'
+                badgeColor: 'bg-[#66BB6A]/20 text-[#1B5E20] border-[#66BB6A]/55'
             },
             {
                 id: 'kanban-ts',
@@ -1046,7 +1077,7 @@
                 url: 'https://booking.merich24.com/ts/',
                 description: 'ระบบจัดการลำดับงานคัมบัง (Kanban System) ควบคุมการไหลของงานส่งมอบ',
                 icon: 'kanban',
-                badgeColor: 'bg-[#FFF8CF] text-[#2A7C13] border-[#76C457]/50'
+                badgeColor: 'bg-[#A5D6A7]/30 text-[#1B5E20] border-[#66BB6A]/55'
             },
             {
                 id: 'it-report',
@@ -1056,7 +1087,7 @@
                 url: 'https://booking.merich24.com/me24-headteam-report/public/index.php',
                 description: 'รายงานสรุปผลงานแผนก IT สถิติ และแดชบอร์ดสำหรับผู้บริหาร',
                 icon: 'bar-chart-3',
-                badgeColor: 'bg-[#76C457]/20 text-[#2A7C13] border-[#76C457]/45'
+                badgeColor: 'bg-[#E8F5E9] text-[#1B5E20] border-[#66BB6A]/60'
             },
             {
                 id: 'qc-cookie',
@@ -1066,7 +1097,7 @@
                 url: 'https://booking.merich24.com/qc',
                 description: 'ระบบควบคุมและตรวจสอบคุณภาพสินค้า (Quality Control) ตรวจสอบสเปกคุกกี้',
                 icon: 'check-circle-2',
-                badgeColor: 'bg-[#2A7C13]/10 text-[#1F5F0D] border-[#2A7C13]/25'
+                badgeColor: 'bg-[#66BB6A]/20 text-[#1B5E20] border-[#66BB6A]/55'
             },
             {
                 id: 'jst-erp',
@@ -1076,7 +1107,7 @@
                 url: 'https://asia-web.jsterp.com/Org/Account/Login/index',
                 description: 'ระบบจัดการร้านค้าออนไลน์ E-commerce ERP เชื่อมต่อ Shopee, Lazada, TikTok, Line จัดการคำสั่งซื้อและสต็อกสินค้า',
                 icon: 'shopping-bag',
-                badgeColor: 'bg-[#2A7C13]/15 text-[#174809] border-[#2A7C13]/35'
+                badgeColor: 'bg-[#1B5E20]/10 text-[#1B5E20] border-[#1B5E20]/30'
             },
             {
                 id: 'business-central',
@@ -1086,7 +1117,7 @@
                 url: 'https://businesscentral.dynamics.com/?noSignUpCheck=1',
                 description: 'ระบบ ERP จัดการบัญชี การเงิน การจัดซื้อ ซัพพลายเชน และการบริหารธุรกิจองค์กร (Microsoft Dynamics 365 Business Central)',
                 icon: 'landmark',
-                badgeColor: 'bg-[#2A7C13]/15 text-[#174809] border-[#2A7C13]/35'
+                badgeColor: 'bg-[#1B5E20]/10 text-[#1B5E20] border-[#1B5E20]/30'
             }
         ];
 
@@ -1109,14 +1140,21 @@
         let customOrder = JSON.parse(localStorage.getItem('m24_custom_order') || 'null');
         let favorites = JSON.parse(localStorage.getItem('m24_green_favs') || '[]');
 
+        // Sort Options Config
+        const sortOptionsMap = {
+            'custom': { label: 'ลำดับกำหนดเอง (ลากย้ายได้)', icon: 'pin' },
+            'name-asc': { label: 'ชื่อระบบ (ก-ฮ / A-Z)', icon: 'arrow-down-a-z' },
+            'category': { label: 'แยกตามหมวดหมู่', icon: 'folder-kanban' },
+            'default': { label: 'ลำดับมาตรฐาน', icon: 'list-ordered' }
+        };
+
         // Initialize App
         document.addEventListener('DOMContentLoaded', () => {
             const statTotalSystems = document.getElementById('stat-total-systems');
             if (statTotalSystems) statTotalSystems.innerText = systemsData.length;
             const statTotalCategories = document.getElementById('stat-total-categories');
             if (statTotalCategories) statTotalCategories.innerText = categories.length - 1;
-            const sortSelector = document.getElementById('sort-selector');
-            if (sortSelector) sortSelector.value = currentSort;
+            syncSortDropdownUI(currentSort);
 
             renderCategories();
             renderSystems();
@@ -1125,12 +1163,24 @@
             setInterval(updateTime, 1000);
             lucide.createIcons();
 
+            // Close custom dropdown when clicking outside
+            document.addEventListener('click', (e) => {
+                const wrapper = document.getElementById('sort-dropdown-wrapper');
+                const menu = document.getElementById('sort-dropdown-menu');
+                if (wrapper && menu && !wrapper.contains(e.target) && !menu.classList.contains('hidden')) {
+                    closeSortDropdown();
+                }
+            });
+
             // Keyboard shortcut for Esc
             document.addEventListener('keydown', (e) => {
                 if (e.key === 'Escape') {
+                    const sortMenu = document.getElementById('sort-dropdown-menu');
                     const botModal = document.getElementById('bot-modal');
                     const modal = document.getElementById('info-modal');
-                    if (botModal && !botModal.classList.contains('hidden')) {
+                    if (sortMenu && !sortMenu.classList.contains('hidden')) {
+                        closeSortDropdown();
+                    } else if (botModal && !botModal.classList.contains('hidden')) {
                         toggleBotModal();
                     } else if (modal && !modal.classList.contains('hidden')) {
                         toggleInfoModal();
@@ -1140,6 +1190,54 @@
                 }
             });
         });
+
+        function toggleSortDropdown(event) {
+            if (event) event.stopPropagation();
+            const menu = document.getElementById('sort-dropdown-menu');
+            const chevron = document.getElementById('sort-chevron');
+            const btn = document.getElementById('sort-dropdown-btn');
+            if (!menu) return;
+            const isHidden = menu.classList.contains('hidden');
+            if (isHidden) {
+                menu.classList.remove('hidden');
+                if (chevron) chevron.classList.add('rotate-180');
+                if (btn) btn.setAttribute('aria-expanded', 'true');
+            } else {
+                closeSortDropdown();
+            }
+        }
+
+        function closeSortDropdown() {
+            const menu = document.getElementById('sort-dropdown-menu');
+            const chevron = document.getElementById('sort-chevron');
+            const btn = document.getElementById('sort-dropdown-btn');
+            if (menu) menu.classList.add('hidden');
+            if (chevron) chevron.classList.remove('rotate-180');
+            if (btn) btn.setAttribute('aria-expanded', 'false');
+        }
+
+        function selectSortOption(mode) {
+            closeSortDropdown();
+            handleSortChange(mode);
+        }
+
+        function syncSortDropdownUI(mode) {
+            const cfg = sortOptionsMap[mode] || sortOptionsMap['custom'];
+            const labelEl = document.getElementById('sort-current-label');
+            const iconEl = document.getElementById('sort-current-icon');
+            if (labelEl) labelEl.innerText = cfg.label;
+            if (iconEl) iconEl.setAttribute('data-lucide', cfg.icon);
+
+            document.querySelectorAll('[data-sort-opt]').forEach(btn => {
+                const isSelected = btn.getAttribute('data-sort-opt') === mode;
+                if (isSelected) {
+                    btn.className = 'w-full px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-2.5 text-left transition-all neu-btn-primary text-[#FFFFFF]';
+                } else {
+                    btn.className = 'w-full px-3 py-2 rounded-xl text-xs sm:text-sm font-medium flex items-center gap-2.5 text-left transition-all text-[#1B5E20] hover:bg-[#E8F5E9]';
+                }
+            });
+            lucide.createIcons();
+        }
 
         // Realtime Clock
         function updateTime() {
@@ -1161,12 +1259,12 @@
                     : systemsData.filter(s => s.catKey === cat.id).length;
 
                 const activeClass = isActive
-                    ? 'neu-btn-primary text-[#FFF8CF] font-semibold'
-                    : 'neu-btn text-[#3F5234] hover:text-[#2A7C13] font-medium';
+                    ? 'neu-btn-primary text-[#FFFFFF] font-semibold'
+                    : 'neu-btn text-[#3D6F41] hover:text-[#1B5E20] font-medium';
 
                 const badgeClass = isActive
-                    ? 'bg-[#FFF8CF]/20 text-[#FFF8CF]'
-                    : 'bg-[#FBE6C2] text-[#2A7C13] border border-[#2A7C13]/15';
+                    ? 'bg-[#FFFFFF]/20 text-[#FFFFFF]'
+                    : 'bg-[#E8F5E9] text-[#1B5E20] border border-[#A5D6A7]/70';
 
                 return `
                     <button 
@@ -1254,11 +1352,11 @@
             const listBtn = document.getElementById('view-list-btn');
 
             if (mode === 'grid') {
-                gridBtn.className = 'p-2 rounded-xl text-[#2A7C13] neu-card-flat transition';
-                listBtn.className = 'p-2 rounded-xl text-[#5B6B4F] hover:text-[#2A7C13] transition';
+                gridBtn.className = 'p-2 rounded-xl text-[#1B5E20] neu-card-flat transition';
+                listBtn.className = 'p-2 rounded-xl text-[#4D7851] hover:text-[#1B5E20] transition';
             } else {
-                listBtn.className = 'p-2 rounded-xl text-[#2A7C13] neu-card-flat transition';
-                gridBtn.className = 'p-2 rounded-xl text-[#5B6B4F] hover:text-[#2A7C13] transition';
+                listBtn.className = 'p-2 rounded-xl text-[#1B5E20] neu-card-flat transition';
+                gridBtn.className = 'p-2 rounded-xl text-[#4D7851] hover:text-[#1B5E20] transition';
             }
 
             renderSystems();
@@ -1356,7 +1454,7 @@
             const statFavCount = document.getElementById('stat-fav-count');
 
             systemCount.innerText = `${filtered.length} รายการ`;
-            statFavCount.innerHTML = `${favorites.length} <span class="text-xs font-normal text-[#5B6B4F]">รายการ</span>`;
+            statFavCount.innerHTML = `${favorites.length} <span class="text-xs font-normal text-[#4D7851]">รายการ</span>`;
 
             // Toggle Reset Order Button Visibility
             const resetBtn = document.getElementById('reset-order-btn');
@@ -1406,7 +1504,7 @@
         // Card Template Generator
         function createCardHTML(item, isFavSection, index) {
             const isFav = favorites.includes(item.id);
-            const pinColor = isFav ? 'text-[#C67D12] fill-[#C67D12]' : 'text-[#7A846B] hover:text-[#C67D12]';
+            const pinColor = isFav ? 'text-[#1B5E20] fill-[#66BB6A]' : 'text-[#5A835E] hover:text-[#1B5E20]';
             const pinTitle = isFav ? 'ยกเลิกการปักหมุด' : 'ปักหมุดไว้ที่ส่วนบน';
             const animDelay = Math.min((index || 0) * 0.035, 0.45);
 
@@ -1425,34 +1523,34 @@
                         style="animation: fadeInUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) both; animation-delay: ${animDelay}s;"
                         class="group neu-card green-card-hover rounded-2xl p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
                         <div class="flex items-center space-x-3 sm:space-x-4 min-w-0">
-                            <div class="cursor-grab active:cursor-grabbing text-[#6E7A5D] hover:text-[#2A7C13] p-1.5 rounded-xl neu-inset-soft transition-colors drag-handle shrink-0" title="คลิกค้างแล้วลากเพื่อสลับลำดับ">
+                            <div class="cursor-grab active:cursor-grabbing text-[#5A835E] hover:text-[#1B5E20] p-1.5 rounded-xl neu-inset-soft transition-colors drag-handle shrink-0" title="คลิกค้างแล้วลากเพื่อสลับลำดับ">
                                 <i data-lucide="grip-vertical" class="w-4 h-4"></i>
                             </div>
-                            <div class="w-11 h-11 rounded-2xl neu-inset text-[#2A7C13] flex items-center justify-center shrink-0 group-hover:bg-gradient-to-br group-hover:from-[#2A7C13] group-hover:to-[#76C457] group-hover:text-[#FFF8CF] group-hover:scale-105 group-hover:-rotate-3 transition-all duration-300">
+                            <div class="w-11 h-11 rounded-2xl neu-inset text-[#1B5E20] flex items-center justify-center shrink-0 group-hover:bg-gradient-to-br group-hover:from-[#1B5E20] group-hover:to-[#66BB6A] group-hover:text-[#FFFFFF] group-hover:scale-105 group-hover:-rotate-3 transition-all duration-300">
                                 <i data-lucide="${item.icon}" class="w-5 h-5"></i>
                             </div>
                             <div class="min-w-0">
                                 <div class="flex items-center space-x-2">
-                                    <h4 class="font-bold text-[#1A3A10] text-base font-heading truncate group-hover:text-[#2A7C13] transition-colors">${item.name}</h4>
+                                    <h4 class="font-bold text-[#1B5E20] text-base font-heading truncate">${item.name}</h4>
                                     <span class="text-[11px] px-2.5 py-0.5 rounded-full border font-semibold ${item.badgeColor} shrink-0">
                                         ${item.category}
                                     </span>
                                 </div>
-                                <p class="text-xs text-[#5B6B4F] truncate mt-0.5">${item.description}</p>
+                                <p class="text-xs text-[#4D7851] truncate mt-0.5">${item.description}</p>
                             </div>
                         </div>
 
-                        <div class="flex items-center space-x-1.5 w-full sm:w-auto justify-end border-t sm:border-t-0 pt-3 sm:pt-0 border-[#2A7C13]/10 shrink-0">
-                            <button onclick="moveSystem('${item.id}', -1, event)" class="p-1.5 text-[#6E7A5D] hover:text-[#2A7C13] hover:bg-[#FFF8CF] rounded-xl transition-all duration-150" title="เลื่อนขึ้น">
+                        <div class="flex items-center space-x-1.5 w-full sm:w-auto justify-end border-t sm:border-t-0 pt-3 sm:pt-0 border-[#A5D6A7]/40 shrink-0">
+                            <button onclick="moveSystem('${item.id}', -1, event)" class="p-1.5 text-[#5A835E] hover:text-[#1B5E20] hover:bg-[#FFFFFF] rounded-xl transition-all duration-150" title="เลื่อนขึ้น">
                                 <i data-lucide="chevron-up" class="w-3.5 h-3.5"></i>
                             </button>
-                            <button onclick="moveSystem('${item.id}', 1, event)" class="p-1.5 text-[#6E7A5D] hover:text-[#2A7C13] hover:bg-[#FFF8CF] rounded-xl transition-all duration-150" title="เลื่อนลง">
+                            <button onclick="moveSystem('${item.id}', 1, event)" class="p-1.5 text-[#5A835E] hover:text-[#1B5E20] hover:bg-[#FFFFFF] rounded-xl transition-all duration-150" title="เลื่อนลง">
                                 <i data-lucide="chevron-down" class="w-3.5 h-3.5"></i>
                             </button>
-                            <button onclick="toggleFavorite('${item.id}', event)" class="p-2 rounded-xl hover:bg-[#FFF8CF] transition-all duration-150" title="${pinTitle}">
+                            <button onclick="toggleFavorite('${item.id}', event)" class="p-2 rounded-xl hover:bg-[#FFFFFF] transition-all duration-150" title="${pinTitle}">
                                 <i data-lucide="star" class="w-4 h-4 ${pinColor}"></i>
                             </button>
-                            <button onclick="copyToClipboard('${item.url}', event)" class="p-2 text-[#6E7A5D] hover:text-[#2A7C13] rounded-xl hover:bg-[#FFF8CF] transition-all duration-150" title="คัดลอกลิงก์">
+                            <button onclick="copyToClipboard('${item.url}', event)" class="p-2 text-[#5A835E] hover:text-[#1B5E20] rounded-xl hover:bg-[#FFFFFF] transition-all duration-150" title="คัดลอกลิงก์">
                                 <i data-lucide="copy" class="w-4 h-4"></i>
                             </button>
                             <a href="${item.url}" target="_blank" rel="noopener noreferrer" 
@@ -1484,25 +1582,25 @@
                         <div class="flex items-start justify-between mb-3.5">
                             <div class="flex items-center space-x-2">
                                 ${!isFavSection ? `
-                                <div class="cursor-grab active:cursor-grabbing text-[#6E7A5D] hover:text-[#2A7C13] p-1.5 rounded-xl hover:bg-[#FFF8CF]/80 transition-colors drag-handle" title="คลิกค้างแล้วลากเพื่อสลับลำดับ">
+                                <div class="cursor-grab active:cursor-grabbing text-[#5A835E] hover:text-[#1B5E20] p-1.5 rounded-xl hover:bg-[#FFFFFF]/85 transition-colors drag-handle" title="คลิกค้างแล้วลากเพื่อสลับลำดับ">
                                     <i data-lucide="grip-vertical" class="w-4 h-4"></i>
                                 </div>` : ''}
-                                <div class="w-12 h-12 rounded-2xl neu-inset text-[#2A7C13] flex items-center justify-center group-hover:bg-gradient-to-br group-hover:from-[#2A7C13] group-hover:to-[#76C457] group-hover:text-[#FFF8CF] group-hover:scale-110 group-hover:-rotate-3 transition-all duration-300">
+                                <div class="w-12 h-12 rounded-2xl neu-inset text-[#1B5E20] flex items-center justify-center group-hover:bg-gradient-to-br group-hover:from-[#1B5E20] group-hover:to-[#66BB6A] group-hover:text-[#FFFFFF] group-hover:scale-110 group-hover:-rotate-3 transition-all duration-300">
                                     <i data-lucide="${item.icon}" class="w-6 h-6"></i>
                                 </div>
                             </div>
                             <div class="flex items-center space-x-1">
                                 ${!isFavSection ? `
-                                <button onclick="moveSystem('${item.id}', -1, event)" class="p-1 text-[#6E7A5D] hover:text-[#2A7C13] hover:bg-[#FFF8CF] rounded-lg hover:scale-110 active:scale-90 transition-all duration-150" title="เลื่อนขึ้น">
+                                <button onclick="moveSystem('${item.id}', -1, event)" class="p-1 text-[#5A835E] hover:text-[#1B5E20] hover:bg-[#FFFFFF] rounded-lg hover:scale-110 active:scale-90 transition-all duration-150" title="เลื่อนขึ้น">
                                     <i data-lucide="chevron-up" class="w-3.5 h-3.5"></i>
                                 </button>
-                                <button onclick="moveSystem('${item.id}', 1, event)" class="p-1 text-[#6E7A5D] hover:text-[#2A7C13] hover:bg-[#FFF8CF] rounded-lg hover:scale-110 active:scale-90 transition-all duration-150" title="เลื่อนลง">
+                                <button onclick="moveSystem('${item.id}', 1, event)" class="p-1 text-[#5A835E] hover:text-[#1B5E20] hover:bg-[#FFFFFF] rounded-lg hover:scale-110 active:scale-90 transition-all duration-150" title="เลื่อนลง">
                                     <i data-lucide="chevron-down" class="w-3.5 h-3.5"></i>
                                 </button>` : ''}
-                                <button onclick="toggleFavorite('${item.id}', event)" class="p-1.5 rounded-lg hover:bg-[#FFF8CF] hover:scale-110 active:scale-90 transition-all duration-150" title="${pinTitle}">
+                                <button onclick="toggleFavorite('${item.id}', event)" class="p-1.5 rounded-lg hover:bg-[#FFFFFF] hover:scale-110 active:scale-90 transition-all duration-150" title="${pinTitle}">
                                     <i data-lucide="star" class="w-4 h-4 ${pinColor}"></i>
                                 </button>
-                                <button onclick="copyToClipboard('${item.url}', event)" class="p-1.5 text-[#6E7A5D] hover:text-[#2A7C13] rounded-lg hover:bg-[#FFF8CF] hover:scale-110 active:scale-90 transition-all duration-150" title="คัดลอกลิงก์">
+                                <button onclick="copyToClipboard('${item.url}', event)" class="p-1.5 text-[#5A835E] hover:text-[#1B5E20] rounded-lg hover:bg-[#FFFFFF] hover:scale-110 active:scale-90 transition-all duration-150" title="คัดลอกลิงก์">
                                     <i data-lucide="copy" class="w-4 h-4"></i>
                                 </button>
                             </div>
@@ -1514,20 +1612,20 @@
                         </span>
 
                         <!-- Name & Description -->
-                        <h4 class="font-bold text-[#1A3A10] text-base mb-1.5 font-heading group-hover:text-[#2A7C13] transition-colors">
+                        <h4 class="font-bold text-[#1B5E20] text-base mb-1.5 font-heading transition-colors">
                             <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="hover:underline">
                                 ${item.name}
                             </a>
                         </h4>
-                        <p class="text-xs text-[#5B6B4F] leading-relaxed line-clamp-2 mb-4">
+                        <p class="text-xs text-[#4D7851] leading-relaxed line-clamp-2 mb-4">
                             ${item.description}
                         </p>
                     </div>
 
                     <!-- Open Button -->
-                    <div class="pt-3 border-t border-[#2A7C13]/10">
+                    <div class="pt-3 border-t border-[#A5D6A7]/40">
                         <a href="${item.url}" target="_blank" rel="noopener noreferrer" 
-                           class="w-full py-2.5 px-4 neu-btn text-[#2A7C13] group-hover:bg-gradient-to-r group-hover:from-[#2A7C13] group-hover:to-[#76C457] group-hover:text-[#FFF8CF] group-hover:border-transparent rounded-2xl text-xs font-semibold flex items-center justify-center space-x-2 group/btn active:scale-[0.98]">
+                           class="w-full py-2.5 px-4 neu-btn text-[#1B5E20] group-hover:bg-gradient-to-r group-hover:from-[#1B5E20] group-hover:to-[#66BB6A] group-hover:text-[#FFFFFF] group-hover:border-transparent rounded-2xl text-xs font-semibold flex items-center justify-center space-x-2 group/btn active:scale-[0.98]">
                             <span>เข้าสู่เว็บระบบ</span>
                             <i data-lucide="arrow-right" class="w-4 h-4 transform group-hover/btn:translate-x-1.5 transition-transform duration-200"></i>
                         </a>
@@ -1631,8 +1729,7 @@
             localStorage.setItem('m24_custom_order', JSON.stringify(customOrder));
             localStorage.setItem('m24_sort_mode', 'custom');
 
-            const selector = document.getElementById('sort-selector');
-            if (selector) selector.value = 'custom';
+            syncSortDropdownUI('custom');
 
             if (toastMsg) showToast(toastMsg);
             renderSystems();
@@ -1641,6 +1738,7 @@
         function handleSortChange(sortMode) {
             currentSort = sortMode;
             localStorage.setItem('m24_sort_mode', sortMode);
+            syncSortDropdownUI(sortMode);
             renderSystems();
             showToast('ปรับการเรียงลำดับแล้ว');
         }
@@ -1651,8 +1749,7 @@
             localStorage.removeItem('m24_custom_order');
             localStorage.setItem('m24_sort_mode', 'default');
 
-            const selector = document.getElementById('sort-selector');
-            if (selector) selector.value = 'default';
+            syncSortDropdownUI('default');
 
             showToast('คืนค่าลำดับเริ่มต้นเรียบร้อยแล้ว');
             renderSystems();
@@ -2191,20 +2288,20 @@
         ];
 
         const botTimelineItems = [
-            { time: '00:05 น.', title: 'BOT_JST_Return', desc: 'รันซ้ำทุก 1 ชั่วโมง ที่นาทีที่ :05 ตลอด 24 ชม. (Aftersale / คืนสินค้า)', color: 'bg-[#76C457]', badge: 'ทุก 1 ชม.' },
-            { time: '08:00 - 08:30 น.', title: 'BOT_BC_Shipping', desc: 'ดึงค่าขนส่งย้อนหลัง 14 วันจาก Business Central Page 516 ก่อนเริ่มงาน', color: 'bg-[#2A7C13]', badge: 'DailyWEB' },
-            { time: '08:00 - 08:45 น.', title: 'BOT_NEXTRICH', desc: 'ดึงคำสั่งซื้อเมื่อวานจาก JST ERP เข้าเว็บ salesupport', color: 'bg-[#54A733]', badge: 'DailyWEB' },
-            { time: '08:55 น.', title: 'BOT Outbound Delivery Backlog', desc: 'ดึงออเดอร์สะสมทั้งหมดจาก JST ERP (ลบไฟล์เก่า > 15 วัน)', color: 'bg-[#76C457]', badge: 'Fixed Task' },
-            { time: '09:00 - 10:00 น.', title: 'Posted Sales Invoice (09:00) & SaleOrderOutbound (09:10)', desc: 'ดึง Invoice Backlog และคำสั่งขายจาก Business Central Cloud', color: 'bg-[#2A7C13]', badge: 'Daily Shift' },
-            { time: '09:00 น. / 17:30 น.', title: 'BOT_Stock', desc: 'อัปเดตสต็อกคงเหลือเปิดกะเช้า (09:00) และสรุปปิดกะเย็น (17:30)', color: 'bg-[#54A733]', badge: 'วันละ 2 รอบ' },
-            { time: '10:00 น. / 14:00 น.', title: 'BOT_JST_Packing', desc: 'ดึงบิลรอจัดส่ง 35 คอลัมน์ตามรอบตัดกะแพ็กของเช้า-บ่าย เข้า D:\\MT', color: 'bg-[#2A7C13]', badge: 'วันละ 2 รอบ' },
-            { time: '13:00 - 15:00 น.', title: 'BOT_NEXTRICH_Raconcile ⭐', desc: 'ดึงออเดอร์ "รอดึงข้อมูลขนส่ง" + "สินค้าหมด" ไปกระทบยอด Reconcile', color: 'bg-[#76C457]', badge: 'Daily Shift' },
-            { time: '16:00 - 17:00 น.', title: 'BOT_INPUTSTOCK', desc: 'สรุปใบรับสินค้าเข้าคลัง 59, 61, 75 ประจำวันส่ง Planning & Sale Support', color: 'bg-[#54A733]', badge: 'EveryHour' },
-            { time: '17:30 - 18:00 น.', title: 'BOT_OneCallVoiceRecord', desc: 'ดึงไฟล์เสียง dtac OneCall ทั้งบัญชี CS และ TELESALE หลังปิดกะ', color: 'bg-[#2A7C13]', badge: 'PDPA 6 ด.' },
-            { time: '19:00 น.', title: 'COD Receipt Bot v16', desc: 'นำเข้ายอดเงิน COD (MR / PP9) เข้าสมุดรายวันรับเงิน BC (Monitor 19:10 น.)', color: 'bg-[#76C457]', badge: 'Fixed Task' },
-            { time: '22:00 น.', title: 'BusinessCentralBot (AR BC Bot)', desc: 'ดึงยอดลูกหนี้คงค้าง AR จาก BC Page 25 เข้า Dashboard ตอน 22:30 น.', color: 'bg-[#164509]', badge: 'Fixed Task' },
-            { time: 'ประจำวัน (IT Audit)', title: 'BOT Daily JOB v2.0.0 & TrackingDrop', desc: 'ตรวจสุขภาพ 46 ระบบ + CCTV 11 จุดขึ้น SharePoint และย้ายไฟล์คืน 6 ขนส่ง', color: 'bg-[#2A7C13]', badge: 'Audit & NAS' },
-            { time: 'ตลอดเวลา (Realtime)', title: 'BOT_GOT (0.5s / F9) & BOT_ACCEPT_TASK (1s / F10)', desc: 'ผู้ช่วยบนหน้าจอ คอยกด Submit และสลับห้องรับงาน Proceed อัตโนมัติ', color: 'bg-[#76C457]', badge: 'Realtime' }
+            { time: '00:05 น.', title: 'BOT_JST_Return', desc: 'รันซ้ำทุก 1 ชั่วโมง ที่นาทีที่ :05 ตลอด 24 ชม. (Aftersale / คืนสินค้า)', color: 'bg-[#66BB6A]', badge: 'ทุก 1 ชม.' },
+            { time: '08:00 - 08:30 น.', title: 'BOT_BC_Shipping', desc: 'ดึงค่าขนส่งย้อนหลัง 14 วันจาก Business Central Page 516 ก่อนเริ่มงาน', color: 'bg-[#1B5E20]', badge: 'DailyWEB' },
+            { time: '08:00 - 08:45 น.', title: 'BOT_NEXTRICH', desc: 'ดึงคำสั่งซื้อเมื่อวานจาก JST ERP เข้าเว็บ salesupport', color: 'bg-[#2E7D32]', badge: 'DailyWEB' },
+            { time: '08:55 น.', title: 'BOT Outbound Delivery Backlog', desc: 'ดึงออเดอร์สะสมทั้งหมดจาก JST ERP (ลบไฟล์เก่า > 15 วัน)', color: 'bg-[#66BB6A]', badge: 'Fixed Task' },
+            { time: '09:00 - 10:00 น.', title: 'Posted Sales Invoice (09:00) & SaleOrderOutbound (09:10)', desc: 'ดึง Invoice Backlog และคำสั่งขายจาก Business Central Cloud', color: 'bg-[#1B5E20]', badge: 'Daily Shift' },
+            { time: '09:00 น. / 17:30 น.', title: 'BOT_Stock', desc: 'อัปเดตสต็อกคงเหลือเปิดกะเช้า (09:00) และสรุปปิดกะเย็น (17:30)', color: 'bg-[#2E7D32]', badge: 'วันละ 2 รอบ' },
+            { time: '10:00 น. / 14:00 น.', title: 'BOT_JST_Packing', desc: 'ดึงบิลรอจัดส่ง 35 คอลัมน์ตามรอบตัดกะแพ็กของเช้า-บ่าย เข้า D:\\MT', color: 'bg-[#1B5E20]', badge: 'วันละ 2 รอบ' },
+            { time: '13:00 - 15:00 น.', title: 'BOT_NEXTRICH_Raconcile ⭐', desc: 'ดึงออเดอร์ "รอดึงข้อมูลขนส่ง" + "สินค้าหมด" ไปกระทบยอด Reconcile', color: 'bg-[#66BB6A]', badge: 'Daily Shift' },
+            { time: '16:00 - 17:00 น.', title: 'BOT_INPUTSTOCK', desc: 'สรุปใบรับสินค้าเข้าคลัง 59, 61, 75 ประจำวันส่ง Planning & Sale Support', color: 'bg-[#2E7D32]', badge: 'EveryHour' },
+            { time: '17:30 - 18:00 น.', title: 'BOT_OneCallVoiceRecord', desc: 'ดึงไฟล์เสียง dtac OneCall ทั้งบัญชี CS และ TELESALE หลังปิดกะ', color: 'bg-[#1B5E20]', badge: 'PDPA 6 ด.' },
+            { time: '19:00 น.', title: 'COD Receipt Bot v16', desc: 'นำเข้ายอดเงิน COD (MR / PP9) เข้าสมุดรายวันรับเงิน BC (Monitor 19:10 น.)', color: 'bg-[#66BB6A]', badge: 'Fixed Task' },
+            { time: '22:00 น.', title: 'BusinessCentralBot (AR BC Bot)', desc: 'ดึงยอดลูกหนี้คงค้าง AR จาก BC Page 25 เข้า Dashboard ตอน 22:30 น.', color: 'bg-[#1B5E20]', badge: 'Fixed Task' },
+            { time: 'ประจำวัน (IT Audit)', title: 'BOT Daily JOB v2.0.0 & TrackingDrop', desc: 'ตรวจสุขภาพ 46 ระบบ + CCTV 11 จุดขึ้น SharePoint และย้ายไฟล์คืน 6 ขนส่ง', color: 'bg-[#2E7D32]', badge: 'Audit & NAS' },
+            { time: 'ตลอดเวลา (Realtime)', title: 'BOT_GOT (0.5s / F9) & BOT_ACCEPT_TASK (1s / F10)', desc: 'ผู้ช่วยบนหน้าจอ คอยกด Submit และสลับห้องรับงาน Proceed อัตโนมัติ', color: 'bg-[#66BB6A]', badge: 'Realtime' }
         ];
 
         // BOT Hub State
@@ -2233,9 +2330,9 @@
                 const isActive = botCurrentCategory === cat.id;
                 const count = cat.id === 'all' ? botsData.length : botsData.filter(b => b.catKey === cat.id).length;
                 const activeCls = isActive
-                    ? 'neu-btn-primary text-[#FFF8CF] font-semibold'
-                    : 'neu-btn text-[#3F5234] hover:text-[#2A7C13] font-medium';
-                const badgeCls = isActive ? 'bg-[#FFF8CF]/20 text-[#FFF8CF]' : 'bg-[#FBE6C2] text-[#2A7C13] border border-[#2A7C13]/15';
+                    ? 'neu-btn-primary text-[#FFFFFF] font-semibold'
+                    : 'neu-btn text-[#3D6F41] hover:text-[#1B5E20] font-medium';
+                const badgeCls = isActive ? 'bg-[#FFFFFF]/20 text-[#FFFFFF]' : 'bg-[#E8F5E9] text-[#1B5E20] border border-[#A5D6A7]/70';
                 return `
                     <button onclick="setBotCategory('${cat.id}')"
                         class="px-3 py-1.5 rounded-xl text-xs whitespace-nowrap transition-all flex items-center gap-1.5 shrink-0 ${activeCls}">
@@ -2289,16 +2386,16 @@
                 scheduleView.classList.add('hidden');
                 pills.classList.remove('hidden');
                 if (toggleAllBtn) toggleAllBtn.classList.remove('hidden');
-                cardsBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold neu-card-flat text-[#2A7C13] transition flex items-center gap-1.5';
-                scheduleBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold text-[#5B6B4F] hover:text-[#2A7C13] transition flex items-center gap-1.5';
+                cardsBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold neu-card-flat text-[#1B5E20] transition flex items-center gap-1.5';
+                scheduleBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold text-[#4D7851] hover:text-[#1B5E20] transition flex items-center gap-1.5';
                 renderBotCards();
             } else {
                 cardsView.classList.add('hidden');
                 scheduleView.classList.remove('hidden');
                 pills.classList.add('hidden');
                 if (toggleAllBtn) toggleAllBtn.classList.add('hidden');
-                scheduleBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold neu-card-flat text-[#2A7C13] transition flex items-center gap-1.5';
-                cardsBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold text-[#5B6B4F] hover:text-[#2A7C13] transition flex items-center gap-1.5';
+                scheduleBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold neu-card-flat text-[#1B5E20] transition flex items-center gap-1.5';
+                cardsBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold text-[#4D7851] hover:text-[#1B5E20] transition flex items-center gap-1.5';
                 renderBotScheduleView();
             }
             lucide.createIcons();
@@ -2353,8 +2450,8 @@
             if (filtered.length === 0) {
                 container.innerHTML = `
                     <div class="text-center py-12 neu-card rounded-2xl">
-                        <i data-lucide="bot" class="w-10 h-10 text-[#2A7C13]/60 mx-auto mb-2"></i>
-                        <p class="text-sm font-semibold text-[#1A3A10]">ไม่พบข้อมูลบอทที่ตรงกับคำค้นหา "${escapeBotHTML(botSearchQuery)}"</p>
+                        <i data-lucide="bot" class="w-10 h-10 text-[#66BB6A] mx-auto mb-2"></i>
+                        <p class="text-sm font-semibold text-[#1B5E20]">ไม่พบข้อมูลบอทที่ตรงกับคำค้นหา "${escapeBotHTML(botSearchQuery)}"</p>
                         <button onclick="clearBotSearch()" class="mt-3 px-4 py-1.5 neu-btn-primary rounded-xl text-xs font-semibold">ล้างการค้นหา</button>
                     </div>
                 `;
@@ -2366,38 +2463,38 @@
                 const isExpanded = expandedBots.has(bot.id);
                 const destRaw = bot.destination.replace(/&lt;/g, '<').replace(/&gt;/g, '>');
                 return `
-                    <div class="neu-card ${isExpanded ? 'ring-2 ring-[#76C457]/60' : ''} rounded-2xl overflow-hidden transition-all duration-200">
+                    <div class="neu-card ${isExpanded ? 'ring-2 ring-[#66BB6A]/70' : ''} rounded-2xl overflow-hidden transition-all duration-200">
                         <!-- Card Summary Header (Clickable) -->
-                        <div onclick="toggleBotDetails('${bot.id}')" class="p-4 cursor-pointer flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-[#FFF8CF]/50 transition">
+                        <div onclick="toggleBotDetails('${bot.id}')" class="p-4 cursor-pointer flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-[#FFFFFF]/60 transition">
                             <div class="flex items-start space-x-3.5 min-w-0">
                                 <div class="w-10 h-10 rounded-xl neu-btn-primary flex items-center justify-center shrink-0 mt-0.5">
                                     <i data-lucide="${bot.icon}" class="w-5 h-5"></i>
                                 </div>
                                 <div class="min-w-0 flex-1">
                                     <div class="flex flex-wrap items-center gap-1.5 mb-1">
-                                        <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-[#FBE6C2] text-[#2A7C13] border border-[#2A7C13]/20">#${bot.order}</span>
-                                        <h4 class="font-bold text-[#1A3A10] text-sm font-heading">${escapeBotHTML(bot.name)}</h4>
-                                        <span class="text-[10px] px-2 py-0.5 rounded-full font-semibold border bg-[#76C457]/20 text-[#1F5F0D] border-[#76C457]/45">${escapeBotHTML(bot.groupType)}</span>
+                                        <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-[#E8F5E9] text-[#1B5E20] border border-[#A5D6A7]">#${bot.order}</span>
+                                        <h4 class="font-bold text-[#1B5E20] text-sm font-heading">${escapeBotHTML(bot.name)}</h4>
+                                        <span class="text-[10px] px-2 py-0.5 rounded-full font-semibold border bg-[#A5D6A7]/35 text-[#1B5E20] border-[#66BB6A]/55">${escapeBotHTML(bot.groupType)}</span>
                                     </div>
-                                    <p class="text-xs text-[#4A5A40]">${escapeBotHTML(bot.department)}</p>
+                                    <p class="text-xs text-[#3D6F41]">${escapeBotHTML(bot.department)}</p>
                                     <div class="flex flex-wrap items-center gap-2 mt-2 text-[11px]">
-                                        <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-[#FFF8CF] text-[#7D4B0C] border border-[#DFB97C]/60 font-medium">
-                                            <i data-lucide="clock" class="w-3 h-3 text-[#B47010]"></i>
+                                        <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-[#FFFFFF] text-[#1B5E20] border border-[#A5D6A7]/80 font-medium">
+                                            <i data-lucide="clock" class="w-3 h-3 text-[#66BB6A]"></i>
                                             ${escapeBotHTML(bot.schedule)}
                                         </span>
-                                        <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-[#76C457]/20 text-[#2A7C13] border border-[#76C457]/40 font-medium">
-                                            <i data-lucide="repeat" class="w-3 h-3"></i>
+                                        <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-[#E8F5E9] text-[#1B5E20] border border-[#66BB6A]/50 font-medium">
+                                            <i data-lucide="repeat" class="w-3 h-3 text-[#1B5E20]"></i>
                                             ${escapeBotHTML(bot.frequency)}
                                         </span>
-                                        <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-[#FBE6C2]/90 text-[#3F5234] border border-white/60 font-medium">
-                                            <i data-lucide="terminal" class="w-3 h-3 text-[#2A7C13]"></i>
+                                        <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-[#F4FBF5] text-[#3D6F41] border border-[#A5D6A7]/60 font-medium">
+                                            <i data-lucide="terminal" class="w-3 h-3 text-[#1B5E20]"></i>
                                             ${escapeBotHTML(bot.runMethod)}
                                         </span>
                                     </div>
                                 </div>
                             </div>
                             <div class="flex items-center justify-end shrink-0">
-                                <span class="inline-flex items-center gap-1 text-xs font-semibold px-3 py-1.5 rounded-xl ${isExpanded ? 'neu-btn-primary text-[#FFF8CF]' : 'neu-btn text-[#2A7C13]'} transition">
+                                <span class="inline-flex items-center gap-1 text-xs font-semibold px-3 py-1.5 rounded-xl ${isExpanded ? 'neu-btn-primary text-[#FFFFFF]' : 'neu-btn text-[#1B5E20]'} transition">
                                     <span>${isExpanded ? 'ซ่อนรายละเอียด' : 'ดูขั้นตอน & Path'}</span>
                                     <i data-lucide="${isExpanded ? 'chevron-up' : 'chevron-down'}" class="w-3.5 h-3.5"></i>
                                 </span>
@@ -2405,24 +2502,24 @@
                         </div>
 
                         <!-- Collapsible Full Details Drawer -->
-                        <div class="${isExpanded ? 'block' : 'hidden'} border-t border-[#2A7C13]/15 neu-inset-soft p-4 space-y-3 text-xs tab-fade-in">
+                        <div class="${isExpanded ? 'block' : 'hidden'} border-t border-[#A5D6A7]/45 neu-inset-soft p-4 space-y-3 text-xs tab-fade-in">
                             <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
                                 <!-- Left Col: Source & Filters -->
                                 <div class="space-y-2.5">
-                                    <div class="bg-[#FFF8CF]/90 p-3 rounded-xl border border-white/70 shadow-sm">
-                                        <div class="font-bold text-[#1A3A10] mb-1 flex items-center gap-1.5">
-                                            <i data-lucide="globe" class="w-3.5 h-3.5 text-[#2A7C13]"></i>
+                                    <div class="bg-[#FFFFFF]/90 p-3 rounded-xl border border-[#A5D6A7]/50 shadow-sm">
+                                        <div class="font-bold text-[#1B5E20] mb-1 flex items-center gap-1.5">
+                                            <i data-lucide="globe" class="w-3.5 h-3.5 text-[#66BB6A]"></i>
                                             <span>แหล่งข้อมูลต้นทาง (Source)</span>
                                         </div>
-                                        <p class="text-[#3F5234] leading-relaxed break-words">${bot.source}</p>
+                                        <p class="text-[#3D6F41] leading-relaxed break-words">${bot.source}</p>
                                     </div>
 
-                                    <div class="bg-[#FFF8CF]/90 p-3 rounded-xl border border-white/70 shadow-sm">
-                                        <div class="font-bold text-[#1A3A10] mb-1 flex items-center gap-1.5">
-                                            <i data-lucide="filter" class="w-3.5 h-3.5 text-[#B47010]"></i>
+                                    <div class="bg-[#FFFFFF]/90 p-3 rounded-xl border border-[#A5D6A7]/50 shadow-sm">
+                                        <div class="font-bold text-[#1B5E20] mb-1 flex items-center gap-1.5">
+                                            <i data-lucide="filter" class="w-3.5 h-3.5 text-[#66BB6A]"></i>
                                             <span>การฟิลเตอร์ / เงื่อนไขกรองข้อมูล</span>
                                         </div>
-                                        <ul class="space-y-1 text-[#3F5234] list-disc list-inside">
+                                        <ul class="space-y-1 text-[#3D6F41] list-disc list-inside">
                                             ${bot.filters.map(f => `<li>${escapeBotHTML(f)}</li>`).join('')}
                                         </ul>
                                     </div>
@@ -2430,43 +2527,43 @@
 
                                 <!-- Right Col: Destination & Storage Location -->
                                 <div class="space-y-2.5">
-                                    <div class="bg-[#FFF8CF]/90 p-3 rounded-xl border border-white/70 shadow-sm">
+                                    <div class="bg-[#FFFFFF]/90 p-3 rounded-xl border border-[#A5D6A7]/50 shadow-sm">
                                         <div class="flex items-center justify-between gap-2 mb-1">
-                                            <span class="font-bold text-[#1A3A10] flex items-center gap-1.5">
-                                                <i data-lucide="folder-output" class="w-3.5 h-3.5 text-[#2A7C13]"></i>
+                                            <span class="font-bold text-[#1B5E20] flex items-center gap-1.5">
+                                                <i data-lucide="folder-output" class="w-3.5 h-3.5 text-[#66BB6A]"></i>
                                                 <span>ไฟล์ & ปลายทางจัดเก็บ (Destination)</span>
                                             </span>
                                             <button onclick="copyBotPath(this.dataset.path, event)" data-path="${escapeBotHTML(destRaw)}"
-                                                class="text-[11px] px-2.5 py-0.5 rounded-lg neu-btn text-[#2A7C13] font-semibold transition flex items-center gap-1 shrink-0"
+                                                class="text-[11px] px-2.5 py-0.5 rounded-lg neu-btn text-[#1B5E20] font-semibold transition flex items-center gap-1 shrink-0"
                                                 title="คัดลอก Path ปลายทาง">
                                                 <i data-lucide="copy" class="w-3 h-3"></i>
                                                 <span>คัดลอก</span>
                                             </button>
                                         </div>
-                                        <p class="font-mono text-[11px] bg-[#164509] text-[#FFF8CF] p-2.5 rounded-lg break-all select-all border border-[#76C457]/30">${bot.destination}</p>
-                                        <p class="text-[#3F5234] mt-1.5 leading-relaxed"><strong>ต่อยอด / แจ้งเตือน:</strong> ${escapeBotHTML(bot.postProcess)}</p>
+                                        <p class="font-mono text-[11px] bg-[#1B5E20] text-[#FFFFFF] p-2.5 rounded-lg break-all select-all border border-[#A5D6A7]/40">${bot.destination}</p>
+                                        <p class="text-[#3D6F41] mt-1.5 leading-relaxed"><strong>ต่อยอด / แจ้งเตือน:</strong> ${escapeBotHTML(bot.postProcess)}</p>
                                     </div>
 
-                                    <div class="bg-[#FFF8CF]/90 p-3 rounded-xl border border-white/70 shadow-sm">
-                                        <div class="font-bold text-[#1A3A10] mb-1 flex items-center gap-1.5">
-                                            <i data-lucide="hard-drive" class="w-3.5 h-3.5 text-[#2A7C13]"></i>
+                                    <div class="bg-[#FFFFFF]/90 p-3 rounded-xl border border-[#A5D6A7]/50 shadow-sm">
+                                        <div class="font-bold text-[#1B5E20] mb-1 flex items-center gap-1.5">
+                                            <i data-lucide="hard-drive" class="w-3.5 h-3.5 text-[#66BB6A]"></i>
                                             <span>ที่เก็บบอท & เทคโนโลยี (${escapeBotHTML(bot.tech)})</span>
                                         </div>
-                                        <p class="font-mono text-[11px] text-[#1A3A10] bg-[#FBE6C2]/80 p-2 rounded-lg break-all select-all border border-white/60">${escapeBotHTML(bot.location)}</p>
+                                        <p class="font-mono text-[11px] text-[#1B5E20] bg-[#E8F5E9] p-2 rounded-lg break-all select-all border border-[#A5D6A7]/50">${escapeBotHTML(bot.location)}</p>
                                     </div>
                                 </div>
                             </div>
 
                             <!-- Step-by-Step Workflow -->
-                            <div class="bg-[#FFF8CF]/95 p-3.5 rounded-xl border border-[#76C457]/35 shadow-sm">
-                                <div class="font-bold text-[#2A7C13] mb-2 flex items-center gap-1.5">
-                                    <i data-lucide="list-ordered" class="w-4 h-4 text-[#2A7C13]"></i>
+                            <div class="bg-[#FFFFFF]/95 p-3.5 rounded-xl border border-[#A5D6A7]/60 shadow-sm">
+                                <div class="font-bold text-[#1B5E20] mb-2 flex items-center gap-1.5">
+                                    <i data-lucide="list-ordered" class="w-4 h-4 text-[#66BB6A]"></i>
                                     <span>ขั้นตอนการทำงาน (Step-by-Step)</span>
                                 </div>
-                                <ol class="space-y-1.5 text-[#1A3A10]">
+                                <ol class="space-y-1.5 text-[#2D5730]">
                                     ${bot.steps.map((step, i) => `
                                         <li class="flex items-start gap-2">
-                                            <span class="w-5 h-5 rounded-full bg-[#2A7C13] text-[#FFF8CF] font-bold text-[10px] flex items-center justify-center shrink-0 mt-0.5">${i + 1}</span>
+                                            <span class="w-5 h-5 rounded-full bg-[#1B5E20] text-[#FFFFFF] font-bold text-[10px] flex items-center justify-center shrink-0 mt-0.5">${i + 1}</span>
                                             <span class="leading-relaxed">${escapeBotHTML(step)}</span>
                                         </li>
                                     `).join('')}
@@ -2493,44 +2590,44 @@
                 <!-- 3 Execution Patterns Summary -->
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 text-xs">
                     <div class="neu-card rounded-2xl p-4">
-                        <div class="font-bold text-[#2A7C13] mb-1.5 flex items-center gap-1.5">
-                            <i data-lucide="calendar-clock" class="w-4 h-4 text-[#2A7C13]"></i>
+                        <div class="font-bold text-[#1B5E20] mb-1.5 flex items-center gap-1.5">
+                            <i data-lucide="calendar-clock" class="w-4 h-4 text-[#66BB6A]"></i>
                             <span>1. Fixed Scheduled Tasks (4 บอท)</span>
                         </div>
-                        <p class="text-[#3F5234] leading-relaxed">รันตรงเวลาเป๊ะทุกวันผ่าน Task Scheduler: <strong>BOT_JST_Return</strong> (:05 ทุกชม.), <strong>Outbound Backlog</strong> (08:55), <strong>COD Receipt v16</strong> (19:00), <strong>BusinessCentralBot</strong> (22:00)</p>
+                        <p class="text-[#3D6F41] leading-relaxed">รันตรงเวลาเป๊ะทุกวันผ่าน Task Scheduler: <strong>BOT_JST_Return</strong> (:05 ทุกชม.), <strong>Outbound Backlog</strong> (08:55), <strong>COD Receipt v16</strong> (19:00), <strong>BusinessCentralBot</strong> (22:00)</p>
                     </div>
                     <div class="neu-card rounded-2xl p-4">
-                        <div class="font-bold text-[#2A7C13] mb-1.5 flex items-center gap-1.5">
-                            <i data-lucide="sunrise" class="w-4 h-4 text-[#76C457]"></i>
+                        <div class="font-bold text-[#1B5E20] mb-1.5 flex items-center gap-1.5">
+                            <i data-lucide="sunrise" class="w-4 h-4 text-[#66BB6A]"></i>
                             <span>2. Daily Shifts & Suites (11 บอท/ระบบ)</span>
                         </div>
-                        <p class="text-[#3F5234] leading-relaxed">รันตามกะงานเช้า-บ่าย-เย็น: <strong>DailyWEB</strong> (Shipping, NEXTRICH), <strong>EveryHour</strong> (Packing, Stock, INPUTSTOCK), <strong>Reconcile</strong>, <strong>OneCall</strong>, <strong>TrackingDrop</strong> และ <strong>DailyJOB v2</strong></p>
+                        <p class="text-[#3D6F41] leading-relaxed">รันตามกะงานเช้า-บ่าย-เย็น: <strong>DailyWEB</strong> (Shipping, NEXTRICH), <strong>EveryHour</strong> (Packing, Stock, INPUTSTOCK), <strong>Reconcile</strong>, <strong>OneCall</strong>, <strong>TrackingDrop</strong> และ <strong>DailyJOB v2</strong></p>
                     </div>
                     <div class="neu-card rounded-2xl p-4">
-                        <div class="font-bold text-[#2A7C13] mb-1.5 flex items-center gap-1.5">
-                            <i data-lucide="monitor-play" class="w-4 h-4 text-[#2A7C13]"></i>
+                        <div class="font-bold text-[#1B5E20] mb-1.5 flex items-center gap-1.5">
+                            <i data-lucide="monitor-play" class="w-4 h-4 text-[#66BB6A]"></i>
                             <span>3. Realtime Assistants (2 บอท)</span>
                         </div>
-                        <p class="text-[#3F5234] leading-relaxed">ทำงานเบื้องหลังตลอดเวลา: <strong>BOT_GOT</strong> (สแกนทุก 0.5s กด Submit / คีย์ลัด F9) และ <strong>BOT_ACCEPT_TASK</strong> (สแกนทุก 1s สลับห้องกด Proceed / คีย์ลัด F10)</p>
+                        <p class="text-[#3D6F41] leading-relaxed">ทำงานเบื้องหลังตลอดเวลา: <strong>BOT_GOT</strong> (สแกนทุก 0.5s กด Submit / คีย์ลัด F9) และ <strong>BOT_ACCEPT_TASK</strong> (สแกนทุก 1s สลับห้องกด Proceed / คีย์ลัด F10)</p>
                     </div>
                 </div>
 
                 <!-- 24-Hour Schedule Timeline -->
                 <div class="neu-card rounded-2xl p-4 sm:p-5">
-                    <h4 class="font-bold text-[#1A3A10] text-sm font-heading mb-3.5 flex items-center gap-2">
-                        <i data-lucide="clock" class="w-4 h-4 text-[#2A7C13]"></i>
+                    <h4 class="font-bold text-[#1B5E20] text-sm font-heading mb-3.5 flex items-center gap-2">
+                        <i data-lucide="clock" class="w-4 h-4 text-[#66BB6A]"></i>
                         <span>ไทม์ไลน์การทำงานตลอดวัน (24-Hour Schedule Timeline)</span>
                     </h4>
-                    <div class="relative pl-5 border-l-2 border-[#76C457]/60 space-y-3 text-xs">
+                    <div class="relative pl-5 border-l-2 border-[#A5D6A7] space-y-3 text-xs">
                         ${botTimelineItems.map(item => `
                             <div class="relative">
-                                <span class="w-3 h-3 rounded-full ${item.color} ring-4 ring-[#FFF8CF] absolute -left-[27px] top-1"></span>
+                                <span class="w-3 h-3 rounded-full ${item.color} ring-4 ring-[#FFFFFF] absolute -left-[27px] top-1"></span>
                                 <div class="flex flex-wrap items-baseline gap-2">
-                                    <span class="font-mono font-bold text-[#2A7C13] bg-[#FFF8CF] px-2 py-0.5 rounded-md border border-[#76C457]/40">${escapeBotHTML(item.time)}</span>
-                                    <span class="font-bold text-[#1A3A10]">${escapeBotHTML(item.title)}</span>
-                                    <span class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-[#FBE6C2] text-[#3F5234] border border-white/60">${escapeBotHTML(item.badge)}</span>
+                                    <span class="font-mono font-bold text-[#1B5E20] bg-[#FFFFFF] px-2 py-0.5 rounded-md border border-[#A5D6A7]">${escapeBotHTML(item.time)}</span>
+                                    <span class="font-bold text-[#1B5E20]">${escapeBotHTML(item.title)}</span>
+                                    <span class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-[#E8F5E9] text-[#1B5E20] border border-[#A5D6A7]/70">${escapeBotHTML(item.badge)}</span>
                                 </div>
-                                <p class="text-[#4A5A40] mt-0.5">${escapeBotHTML(item.desc)}</p>
+                                <p class="text-[#3D6F41] mt-0.5">${escapeBotHTML(item.desc)}</p>
                             </div>
                         `).join('')}
                     </div>
@@ -2538,31 +2635,31 @@
 
                 <!-- Master Schedule Table -->
                 <div class="neu-card rounded-2xl overflow-hidden">
-                    <div class="px-4 py-3 bg-[#FFF8CF]/75 border-b border-[#2A7C13]/15 flex items-center justify-between">
-                        <h4 class="font-bold text-[#1A3A10] text-sm font-heading flex items-center gap-2">
-                            <i data-lucide="table" class="w-4 h-4 text-[#2A7C13]"></i>
+                    <div class="px-4 py-3 bg-[#FFFFFF]/80 border-b border-[#A5D6A7]/45 flex items-center justify-between">
+                        <h4 class="font-bold text-[#1B5E20] text-sm font-heading flex items-center gap-2">
+                            <i data-lucide="table" class="w-4 h-4 text-[#66BB6A]"></i>
                             <span>ตารางสรุปเวลาทำงานของบอททั้งหมด (Master Schedule Table)</span>
                         </h4>
-                        <span class="text-[11px] font-semibold text-[#2A7C13] bg-[#76C457]/20 px-2.5 py-0.5 rounded-full">${filteredSchedule.length} รายการ</span>
+                        <span class="text-[11px] font-semibold text-[#1B5E20] bg-[#E8F5E9] border border-[#A5D6A7]/70 px-2.5 py-0.5 rounded-full">${filteredSchedule.length} รายการ</span>
                     </div>
                     <div class="overflow-x-auto">
                         <table class="w-full text-left text-xs border-collapse">
-                            <thead class="bg-[#FBE6C2]/80 text-[#1A3A10] font-heading">
+                            <thead class="bg-[#E8F5E9] text-[#1B5E20] font-heading">
                                 <tr>
-                                    <th class="p-2.5 border-b border-[#2A7C13]/15 text-center w-10">#</th>
-                                    <th class="p-2.5 border-b border-[#2A7C13]/15">ชื่อ BOT</th>
-                                    <th class="p-2.5 border-b border-[#2A7C13]/15">เวลาทำงาน / ช่วงเวลารัน</th>
-                                    <th class="p-2.5 border-b border-[#2A7C13]/15">ความถี่</th>
-                                    <th class="p-2.5 border-b border-[#2A7C13]/15">รูปแบบการสั่งรัน</th>
-                                    <th class="p-2.5 border-b border-[#2A7C13]/15">แผนก / วัตถุประสงค์</th>
+                                    <th class="p-2.5 border-b border-[#A5D6A7]/50 text-center w-10">#</th>
+                                    <th class="p-2.5 border-b border-[#A5D6A7]/50">ชื่อ BOT</th>
+                                    <th class="p-2.5 border-b border-[#A5D6A7]/50">เวลาทำงาน / ช่วงเวลารัน</th>
+                                    <th class="p-2.5 border-b border-[#A5D6A7]/50">ความถี่</th>
+                                    <th class="p-2.5 border-b border-[#A5D6A7]/50">รูปแบบการสั่งรัน</th>
+                                    <th class="p-2.5 border-b border-[#A5D6A7]/50">แผนก / วัตถุประสงค์</th>
                                 </tr>
                             </thead>
-                            <tbody class="divide-y divide-[#2A7C13]/10 text-[#3F5234]">
+                            <tbody class="divide-y divide-[#A5D6A7]/30 text-[#3D6F41]">
                                 ${filteredSchedule.map(b => `
-                                    <tr class="hover:bg-[#FFF8CF]/80 transition cursor-pointer" onclick="setBotViewMode('cards'); if(!expandedBots.has('${b.id}')) toggleBotDetails('${b.id}');">
-                                        <td class="p-2.5 text-center font-semibold text-[#5B6B4F]">${b.order}</td>
-                                        <td class="p-2.5 font-bold text-[#2A7C13] whitespace-nowrap">${escapeBotHTML(b.name)}</td>
-                                        <td class="p-2.5 font-medium text-[#7D4B0C] whitespace-nowrap">${escapeBotHTML(b.schedule)}</td>
+                                    <tr class="hover:bg-[#FFFFFF]/85 transition cursor-pointer" onclick="setBotViewMode('cards'); if(!expandedBots.has('${b.id}')) toggleBotDetails('${b.id}');">
+                                        <td class="p-2.5 text-center font-semibold text-[#4D7851]">${b.order}</td>
+                                        <td class="p-2.5 font-bold text-[#1B5E20] whitespace-nowrap">${escapeBotHTML(b.name)}</td>
+                                        <td class="p-2.5 font-medium text-[#2E7D32] whitespace-nowrap">${escapeBotHTML(b.schedule)}</td>
                                         <td class="p-2.5 whitespace-nowrap">${escapeBotHTML(b.frequency)}</td>
                                         <td class="p-2.5">${escapeBotHTML(b.runMethod)}</td>
                                         <td class="p-2.5">${escapeBotHTML(b.department)}</td>
@@ -2630,15 +2727,15 @@
             const contentSupport = document.getElementById('bot-tab-support');
 
             if (tab === 'app') {
-                tabAppBtn.className = 'flex-1 py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 flex items-center justify-center space-x-2 neu-card text-[#2A7C13]';
-                tabSupportBtn.className = 'flex-1 py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 flex items-center justify-center space-x-2 text-[#5B6B4F] hover:text-[#2A7C13]';
+                tabAppBtn.className = 'flex-1 py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 flex items-center justify-center space-x-2 neu-card-flat text-[#1B5E20]';
+                tabSupportBtn.className = 'flex-1 py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 flex items-center justify-center space-x-2 text-[#4D7851] hover:text-[#1B5E20]';
                 contentApp.classList.remove('hidden');
                 contentApp.classList.add('tab-fade-in');
                 contentSupport.classList.add('hidden');
                 contentSupport.classList.remove('tab-fade-in');
             } else {
-                tabSupportBtn.className = 'flex-1 py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 flex items-center justify-center space-x-2 neu-card text-[#2A7C13]';
-                tabAppBtn.className = 'flex-1 py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 flex items-center justify-center space-x-2 text-[#5B6B4F] hover:text-[#2A7C13]';
+                tabSupportBtn.className = 'flex-1 py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 flex items-center justify-center space-x-2 neu-card-flat text-[#1B5E20]';
+                tabAppBtn.className = 'flex-1 py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 flex items-center justify-center space-x-2 text-[#4D7851] hover:text-[#1B5E20]';
                 contentSupport.classList.remove('hidden');
                 contentSupport.classList.add('tab-fade-in');
                 contentApp.classList.add('hidden');
