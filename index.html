@@ -586,8 +586,8 @@
         <!-- Filter & Search Controls Bar (2-Tier Responsive Bar) -->
         <div class="flex flex-col gap-3.5 sm:gap-4 mb-6 sm:mb-7">
 
-            <!-- Category Filter Tabs (Horizontal Scroll + Snap on Mobile, Multi-line Wrap on Tablet/Desktop) -->
-            <div class="flex items-center gap-2 sm:gap-2.5 overflow-x-auto sm:flex-wrap py-1.5 px-1 no-scrollbar snap-x snap-mandatory" id="category-tabs">
+            <!-- Category Filter Tabs (Neumorphic Balanced Dock: Scroll on Mobile, Symmetric Grid on Tablet, 1 Balanced Row on Desktop) -->
+            <div class="neu-inset-soft rounded-2xl p-1.5 flex items-center gap-1.5 sm:gap-2 overflow-x-auto sm:overflow-visible sm:flex-wrap md:grid md:grid-cols-4 md:gap-2 lg:flex lg:flex-nowrap lg:overflow-x-auto xl:overflow-visible lg:gap-1 xl:gap-2 no-scrollbar snap-x snap-mandatory" id="category-tabs">
                 <!-- Dynamically Inserted -->
             </div>
 
@@ -1370,18 +1370,20 @@
 
                 const activeClass = isActive
                     ? 'neu-btn-primary text-[#FFFFFF] font-semibold'
-                    : 'neu-btn text-[#3D6F41] hover:text-[#1B5E20] font-medium';
+                    : 'neu-card-flat text-[#3D6F41] hover:text-[#1B5E20] hover:border-[#66BB6A]/70 font-medium';
 
                 const badgeClass = isActive
                     ? 'bg-[#FFFFFF]/20 text-[#FFFFFF]'
                     : 'bg-[#E8F5E9] text-[#1B5E20] border border-[#A5D6A7]/70';
 
+                const spanClass = cat.id === 'all' ? 'md:col-span-2 lg:col-span-1' : '';
+
                 return `
                     <button 
                         onclick="setCategory('${cat.id}')"
                         type="button"
-                        class="snap-start px-3.5 sm:px-4 py-2 rounded-2xl text-xs sm:text-sm whitespace-nowrap transition-all duration-200 flex items-center space-x-1.5 sm:space-x-2 shrink-0 ${activeClass}">
-                        <i data-lucide="${cat.icon}" class="w-4 h-4 shrink-0"></i>
+                        class="snap-start shrink-0 sm:flex-auto lg:flex-auto ${spanClass} px-3.5 sm:px-3 lg:px-2 xl:px-3.5 py-2 rounded-xl text-xs lg:text-[11.5px] xl:text-[13px] whitespace-nowrap transition-all duration-200 flex items-center justify-center gap-1.5 lg:gap-1 xl:gap-1.5 ${activeClass}">
+                        <i data-lucide="${cat.icon}" class="w-3.5 h-3.5 xl:w-4 xl:h-4 shrink-0"></i>
                         <span>${cat.label}</span>
                         <span class="text-[10px] px-1.5 py-0.5 rounded-full ${badgeClass} transition-colors">${count}</span>
                     </button>
