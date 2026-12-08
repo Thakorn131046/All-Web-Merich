@@ -1,0 +1,26 @@
+{
+  "name": "ME RICH 24 - Internal Web Portal",
+  "short_name": "MR24 Portal",
+  "description": "ศูนย์รวมระบบงานสารสนเทศ คลังสินค้า การผลิต บัญชี และฝ่ายขาย สำหรับบุคลากร บริษัท มี ริช ทเวนตี้โฟร์ จำกัด",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#E8F5E9",
+  "theme_color": "#1B5E20",
+  "lang": "th",
+  "icons": [
+    {
+      "src": "pic/Logo-MR24.webp",
+      "sizes": "192x192",
+      "type": "image/webp",
+      "purpose": "any"
+    },
+    {
+      "src": "pic/Logo-MR24.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ]
+}
