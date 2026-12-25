@@ -594,7 +594,7 @@
                 <div class="min-w-0 flex-1">
                     <p class="text-[11px] sm:text-xs text-[#4D7851] font-medium truncate">หมวดหมู่</p>
                     <p class="text-base sm:text-lg font-bold text-[#1B5E20] font-heading"><span
-                            id="stat-total-categories">6</span> <span
+                            id="stat-total-categories">5</span> <span
                             class="text-[11px] sm:text-xs font-normal text-[#4D7851]">หมวด</span></p>
                 </div>
             </div>
@@ -629,8 +629,8 @@
         <!-- Filter & Search Controls Bar (2-Tier Responsive Bar) -->
         <div class="flex flex-col gap-3.5 sm:gap-4 mb-6 sm:mb-7">
 
-            <!-- Category Filter Tabs (Neumorphic Balanced Dock: Scroll on Mobile, Symmetric Grid on Tablet, 1 Balanced Row on Desktop) -->
-            <div class="neu-inset-soft rounded-2xl p-1.5 flex items-center gap-1.5 sm:gap-2 overflow-x-auto sm:overflow-visible sm:flex-wrap md:grid md:grid-cols-4 md:gap-2 lg:flex lg:flex-nowrap lg:overflow-x-auto xl:overflow-visible lg:gap-1 xl:gap-2 no-scrollbar snap-x snap-mandatory"
+            <!-- Category Filter Tabs (Neumorphic Balanced Dock: Scroll on Mobile, 3x2 Grid on Tablet, 1 Balanced Row on Desktop) -->
+            <div class="neu-inset-soft rounded-2xl p-1.5 flex items-center gap-1.5 sm:gap-2 overflow-x-auto sm:overflow-visible sm:grid sm:grid-cols-3 md:gap-2 lg:flex lg:flex-nowrap lg:overflow-x-auto xl:overflow-visible lg:gap-1.5 xl:gap-2 no-scrollbar snap-x snap-mandatory"
                 id="category-tabs">
                 <!-- Dynamically Inserted -->
             </div>
@@ -1156,16 +1156,6 @@
         // System Data Source (14 Systems)
         const systemsData = [
             {
-                id: 'ebusiness-plus',
-                name: 'E-Business Plus (ระบบลางานออนไลน์)',
-                category: 'ฝ่ายบุคคล & HR',
-                catKey: 'hr',
-                url: 'https://leave.merich24.com/Login/Login.aspx',
-                description: 'ระบบบริการพนักงานออนไลน์ ยื่นคำขอลางาน ลาป่วย ลากิจ ตรวจสอบสิทธิ์วันลา และข้อมูลสิทธิประโยชน์บุคลากร',
-                icon: 'calendar-check-2',
-                badgeColor: 'bg-[#FFFFFF] text-[#1B5E20] border-[#A5D6A7]'
-            },
-            {
                 id: 'me24-it-portal',
                 name: 'IT Portal (แนะนำระบบ & นโยบาย)',
                 category: 'IT & แจ้งซ่อม',
@@ -1197,11 +1187,11 @@
             },
             {
                 id: 'wh-packing',
-                name: 'WH Packing (การแพ็คสินค้า)',
+                name: 'NPD',
                 category: 'คลังสินค้า & QC',
                 catKey: 'warehouse',
                 url: 'https://booking.merich24.com/wh/packing.html',
-                description: 'ระบบคลังสินค้า การแพ็คสินค้า บรรจุภัณฑ์ และการจัดเตรียมสินค้า',
+                description: 'ระบบคลังสินค้า บันทึกแพ็คสินค้า ชั่งน้ำหนัก บรรจุภัณฑ์ และงาน NPD',
                 icon: 'package-check',
                 badgeColor: 'bg-[#66BB6A]/20 text-[#1B5E20] border-[#66BB6A]/55'
             },
@@ -1223,6 +1213,16 @@
                 url: 'https://booking.merich24.com/ar/',
                 description: 'ระบบบัญชีลูกหนี้ (Accounts Receivable) ตรวจสอบยอดชำระและสถานะทางการเงิน',
                 icon: 'receipt',
+                badgeColor: 'bg-[#F4FBF5] text-[#1B5E20] border-[#1B5E20]/25'
+            },
+            {
+                id: 'ar-center',
+                name: 'ศูนย์ตามงานลูกหนี้ (AR Center)',
+                category: 'บัญชี & การเงิน',
+                catKey: 'finance',
+                url: 'https://booking.merich24.com/ar/center/#m=all&g=normal',
+                description: 'ศูนย์รวมติดตามยอดลูกหนี้คงค้างจาก BC เทียบ NEXRICH Return แบบเรียลไทม์ ตรวจสอบสถานะการทำงานร่วมกันทั้งทีม',
+                icon: 'clipboard-check',
                 badgeColor: 'bg-[#F4FBF5] text-[#1B5E20] border-[#1B5E20]/25'
             },
             {
@@ -1301,7 +1301,6 @@
         const categories = [
             { id: 'all', label: 'ทั้งหมด', icon: 'layout-grid' },
             { id: 'erp', label: 'ระบบ ERP', icon: 'database' },
-            { id: 'hr', label: 'ฝ่ายบุคคล & HR', icon: 'users' },
             { id: 'it', label: 'IT & แจ้งซ่อม', icon: 'laptop' },
             { id: 'sales', label: 'ฝ่ายขาย & วางแผน', icon: 'trending-up' },
             { id: 'warehouse', label: 'คลังสินค้า & QC', icon: 'package' },
@@ -1497,13 +1496,11 @@
                     ? 'bg-[#FFFFFF]/20 text-[#FFFFFF]'
                     : 'bg-[#E8F5E9] text-[#1B5E20] border border-[#A5D6A7]/70';
 
-                const spanClass = cat.id === 'all' ? 'md:col-span-2 lg:col-span-1' : '';
-
                 return `
                     <button 
                         onclick="setCategory('${cat.id}')"
                         type="button"
-                        class="snap-start shrink-0 sm:flex-auto lg:flex-auto ${spanClass} px-3.5 sm:px-3 lg:px-2 xl:px-3.5 py-2 rounded-xl text-xs lg:text-[11.5px] xl:text-[13px] whitespace-nowrap transition-all duration-200 flex items-center justify-center gap-1.5 lg:gap-1 xl:gap-1.5 ${activeClass}">
+                        class="snap-start shrink-0 sm:w-full lg:w-auto lg:flex-auto px-3.5 sm:px-3 lg:px-2.5 xl:px-3.5 py-2 rounded-xl text-xs lg:text-xs xl:text-[13px] whitespace-nowrap transition-all duration-200 flex items-center justify-center gap-1.5 ${activeClass}">
                         <i data-lucide="${cat.icon}" class="w-3.5 h-3.5 xl:w-4 xl:h-4 shrink-0"></i>
                         <span>${cat.label}</span>
                         <span class="text-[10px] px-1.5 py-0.5 rounded-full ${badgeClass} transition-colors">${count}</span>
