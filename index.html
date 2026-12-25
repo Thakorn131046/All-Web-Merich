@@ -566,7 +566,7 @@
                 <div class="min-w-0 flex-1">
                     <p class="text-[11px] sm:text-xs text-[#4D7851] font-medium truncate">ระบบทั้งหมด</p>
                     <p class="text-base sm:text-lg font-bold text-[#1B5E20] font-heading"><span
-                            id="stat-total-systems">14</span>
+                            id="stat-total-systems">11</span>
                         <span class="text-[11px] sm:text-xs font-normal text-[#4D7851]">ระบบ</span>
                     </p>
                 </div>
@@ -594,7 +594,7 @@
                 <div class="min-w-0 flex-1">
                     <p class="text-[11px] sm:text-xs text-[#4D7851] font-medium truncate">หมวดหมู่</p>
                     <p class="text-base sm:text-lg font-bold text-[#1B5E20] font-heading"><span
-                            id="stat-total-categories">5</span> <span
+                            id="stat-total-categories">4</span> <span
                             class="text-[11px] sm:text-xs font-normal text-[#4D7851]">หมวด</span></p>
                 </div>
             </div>
@@ -629,8 +629,8 @@
         <!-- Filter & Search Controls Bar (2-Tier Responsive Bar) -->
         <div class="flex flex-col gap-3.5 sm:gap-4 mb-6 sm:mb-7">
 
-            <!-- Category Filter Tabs (Neumorphic Balanced Dock: Scroll on Mobile, 3x2 Grid on Tablet, 1 Balanced Row on Desktop) -->
-            <div class="neu-inset-soft rounded-2xl p-1.5 flex items-center gap-1.5 sm:gap-2 overflow-x-auto sm:overflow-visible sm:grid sm:grid-cols-3 md:gap-2 lg:flex lg:flex-nowrap lg:overflow-x-auto xl:overflow-visible lg:gap-1.5 xl:gap-2 no-scrollbar snap-x snap-mandatory"
+            <!-- Category Filter Tabs (Neumorphic Balanced Dock: Scroll on Mobile, Symmetric 3+2 Grid on Tablet, 1 Balanced Row on Desktop) -->
+            <div class="neu-inset-soft rounded-2xl p-1.5 flex items-center gap-1.5 sm:gap-2 overflow-x-auto sm:overflow-visible sm:grid sm:grid-cols-6 md:gap-2 lg:flex lg:flex-nowrap lg:overflow-x-auto xl:overflow-visible lg:gap-1.5 xl:gap-2 no-scrollbar snap-x snap-mandatory"
                 id="category-tabs">
                 <!-- Dynamically Inserted -->
             </div>
@@ -757,7 +757,7 @@
                         <span>คืนค่าลำดับ</span>
                     </button>
                     <span id="system-count"
-                        class="text-xs neu-inset-soft text-[#1B5E20] px-3 sm:px-3.5 py-1 rounded-full font-semibold">14
+                        class="text-xs neu-inset-soft text-[#1B5E20] px-3 sm:px-3.5 py-1 rounded-full font-semibold">11
                         รายการ</span>
                 </div>
             </div>
@@ -1153,18 +1153,8 @@
 
     <!-- JavaScript Business Logic -->
     <script>
-        // System Data Source (14 Systems)
+        // System Data Source (11 Systems)
         const systemsData = [
-            {
-                id: 'me24-it-portal',
-                name: 'IT Portal (แนะนำระบบ & นโยบาย)',
-                category: 'IT & แจ้งซ่อม',
-                catKey: 'it',
-                url: 'https://intranet.merich24.com/protal/index.html',
-                description: 'ศูนย์รวมระบบ คู่มือ นโยบาย ระเบียบข้อบังคับ และบริการไอทีสำหรับพนักงาน มี ริช ทเวนตี้โฟร์',
-                icon: 'compass',
-                badgeColor: 'bg-[#E8F5E9] text-[#1B5E20] border-[#66BB6A]/60'
-            },
             {
                 id: 'rp-system',
                 name: 'TECH ONE-M ( RP แจ้งซ่อมออนไลน์)',
@@ -1267,40 +1257,19 @@
             },
             {
                 id: 'qc-cookie',
-                name: 'เว็บ QC (ตรวจสอบคุกกี้)',
+                name: 'QC ระบบแชท',
                 category: 'คลังสินค้า & QC',
                 catKey: 'warehouse',
                 url: 'https://booking.merich24.com/qc',
-                description: 'ระบบควบคุมและตรวจสอบคุณภาพสินค้า (Quality Control) ตรวจสอบสเปกคุกกี้',
-                icon: 'check-circle-2',
+                description: 'ระบบควบคุมและตรวจสอบคุณภาพการบริการ (คุยดี-แชทเยี่ยม) ดูแชท ฟังสาย และตรวจคุณภาพในที่เดียว',
+                icon: 'message-circle',
                 badgeColor: 'bg-[#66BB6A]/20 text-[#1B5E20] border-[#66BB6A]/55'
-            },
-            {
-                id: 'jst-erp',
-                name: 'JST ERP (ระบบจัดการ E-commerce)',
-                category: 'ระบบ ERP',
-                catKey: 'erp',
-                url: 'https://asia-web.jsterp.com/Org/Account/Login/index',
-                description: 'ระบบจัดการร้านค้าออนไลน์ E-commerce ERP เชื่อมต่อ Shopee, Lazada, TikTok, Line จัดการคำสั่งซื้อและสต็อกสินค้า',
-                icon: 'shopping-bag',
-                badgeColor: 'bg-[#1B5E20]/10 text-[#1B5E20] border-[#1B5E20]/30'
-            },
-            {
-                id: 'business-central',
-                name: 'Business Central (Dynamics 365 ERP)',
-                category: 'ระบบ ERP',
-                catKey: 'erp',
-                url: 'https://businesscentral.dynamics.com/?noSignUpCheck=1',
-                description: 'ระบบ ERP จัดการบัญชี การเงิน การจัดซื้อ ซัพพลายเชน และการบริหารธุรกิจองค์กร (Microsoft Dynamics 365 Business Central)',
-                icon: 'landmark',
-                badgeColor: 'bg-[#1B5E20]/10 text-[#1B5E20] border-[#1B5E20]/30'
             }
         ];
 
         // Categories Configurations
         const categories = [
             { id: 'all', label: 'ทั้งหมด', icon: 'layout-grid' },
-            { id: 'erp', label: 'ระบบ ERP', icon: 'database' },
             { id: 'it', label: 'IT & แจ้งซ่อม', icon: 'laptop' },
             { id: 'sales', label: 'ฝ่ายขาย & วางแผน', icon: 'trending-up' },
             { id: 'warehouse', label: 'คลังสินค้า & QC', icon: 'package' },
@@ -1482,7 +1451,7 @@
         // Render Category Filter Buttons
         function renderCategories() {
             const container = document.getElementById('category-tabs');
-            container.innerHTML = categories.map(cat => {
+            container.innerHTML = categories.map((cat, idx) => {
                 const isActive = currentCategory === cat.id;
                 const count = cat.id === 'all'
                     ? systemsData.length
@@ -1496,11 +1465,13 @@
                     ? 'bg-[#FFFFFF]/20 text-[#FFFFFF]'
                     : 'bg-[#E8F5E9] text-[#1B5E20] border border-[#A5D6A7]/70';
 
+                const spanClass = idx < 3 ? 'sm:col-span-2 lg:col-span-1' : 'sm:col-span-3 lg:col-span-1';
+
                 return `
                     <button 
                         onclick="setCategory('${cat.id}')"
                         type="button"
-                        class="snap-start shrink-0 sm:w-full lg:w-auto lg:flex-auto px-3.5 sm:px-3 lg:px-2.5 xl:px-3.5 py-2 rounded-xl text-xs lg:text-xs xl:text-[13px] whitespace-nowrap transition-all duration-200 flex items-center justify-center gap-1.5 ${activeClass}">
+                        class="snap-start shrink-0 sm:w-full lg:w-auto lg:flex-auto ${spanClass} px-3.5 sm:px-3 lg:px-2.5 xl:px-3.5 py-2 rounded-xl text-xs lg:text-xs xl:text-[13px] whitespace-nowrap transition-all duration-200 flex items-center justify-center gap-1.5 ${activeClass}">
                         <i data-lucide="${cat.icon}" class="w-3.5 h-3.5 xl:w-4 xl:h-4 shrink-0"></i>
                         <span>${cat.label}</span>
                         <span class="text-[10px] px-1.5 py-0.5 rounded-full ${badgeClass} transition-colors">${count}</span>
