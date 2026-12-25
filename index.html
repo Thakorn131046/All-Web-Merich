@@ -566,7 +566,7 @@
                 <div class="min-w-0 flex-1">
                     <p class="text-[11px] sm:text-xs text-[#4D7851] font-medium truncate">ระบบทั้งหมด</p>
                     <p class="text-base sm:text-lg font-bold text-[#1B5E20] font-heading"><span
-                            id="stat-total-systems">15</span>
+                            id="stat-total-systems">14</span>
                         <span class="text-[11px] sm:text-xs font-normal text-[#4D7851]">ระบบ</span>
                     </p>
                 </div>
@@ -757,7 +757,7 @@
                         <span>คืนค่าลำดับ</span>
                     </button>
                     <span id="system-count"
-                        class="text-xs neu-inset-soft text-[#1B5E20] px-3 sm:px-3.5 py-1 rounded-full font-semibold">15
+                        class="text-xs neu-inset-soft text-[#1B5E20] px-3 sm:px-3.5 py-1 rounded-full font-semibold">14
                         รายการ</span>
                 </div>
             </div>
@@ -1153,18 +1153,8 @@
 
     <!-- JavaScript Business Logic -->
     <script>
-        // System Data Source (15 Systems)
+        // System Data Source (14 Systems)
         const systemsData = [
-            {
-                id: 'nova-hr',
-                name: 'NOVA-HR (ระบบประเมิน KPI)',
-                category: 'ฝ่ายบุคคล & HR',
-                catKey: 'hr',
-                url: 'https://booking.merich24.com/nova-kpi/index.php',
-                description: 'ระบบประเมินผลการปฏิบัติงาน KPI และบริหารจัดการบุคลากร (ME RICH 24 KPI) เข้าสู่ระบบด้วยรหัสพนักงาน',
-                icon: 'award',
-                badgeColor: 'bg-[#FFFFFF] text-[#1B5E20] border-[#A5D6A7]'
-            },
             {
                 id: 'ebusiness-plus',
                 name: 'E-Business Plus (ระบบลางานออนไลน์)',
@@ -1325,6 +1315,27 @@
         let currentSort = localStorage.getItem('m24_sort_mode') || 'custom';
         let customOrder = JSON.parse(localStorage.getItem('m24_custom_order') || 'null');
         let favorites = JSON.parse(localStorage.getItem('m24_green_favs') || '[]');
+
+        // Remove stale system IDs saved in localStorage when systems are retired
+        const validSystemIds = new Set(systemsData.map(s => s.id));
+        if (Array.isArray(customOrder)) {
+            const cleanedOrder = customOrder.filter(id => validSystemIds.has(id));
+            if (cleanedOrder.length !== customOrder.length) {
+                customOrder = cleanedOrder;
+                localStorage.setItem('m24_custom_order', JSON.stringify(customOrder));
+            }
+        } else {
+            customOrder = null;
+        }
+        if (Array.isArray(favorites)) {
+            const cleanedFavs = favorites.filter(id => validSystemIds.has(id));
+            if (cleanedFavs.length !== favorites.length) {
+                favorites = cleanedFavs;
+                localStorage.setItem('m24_green_favs', JSON.stringify(favorites));
+            }
+        } else {
+            favorites = [];
+        }
 
         // Sort Options Config
         const sortOptionsMap = {
@@ -1991,6 +2002,8 @@
         function initCustomOrderIfNeeded() {
             if (!customOrder || !Array.isArray(customOrder)) {
                 customOrder = systemsData.map(s => s.id);
+            } else {
+                customOrder = customOrder.filter(id => validSystemIds.has(id));
             }
             systemsData.forEach(s => {
                 if (!customOrder.includes(s.id)) customOrder.push(s.id);
